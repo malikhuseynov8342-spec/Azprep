@@ -1,0 +1,458 @@
+@@ Principles of Microeconomics
+## guide
+# Topics in study order
+1. Scarcity, opportunity cost and the production possibilities frontier
+2. Demand, supply and market equilibrium
+3. Elasticity
+4. Government intervention: price controls and taxes
+5. Consumer choice and utility
+6. Production and costs
+7. Perfect competition
+8. Monopoly
+9. Monopolistic competition and oligopoly
+10. Market failure: externalities and public goods
+# Core concepts
+- Resources are scarce, so every choice has an **opportunity cost**: the next best alternative given up.
+- Markets reach **equilibrium** where quantity demanded equals quantity supplied.
+- A change in price moves *along* a curve; a change in other factors (income, tastes, input costs) *shifts* the curve.
+- Firms maximise profit where **marginal revenue = marginal cost (MR = MC)**.
+- Markets can fail when there are externalities, public goods, market power or information problems.
+# Key terms, formulas and models
+- **Price elasticity of demand** = % change in quantity demanded / % change in price; |E| > 1 elastic, < 1 inelastic.
+- **Total revenue** = P × Q; with elastic demand, a price cut raises revenue.
+- **Consumer surplus**: what buyers are willing to pay minus what they pay; **producer surplus**: price received minus minimum acceptable price.
+- **Deadweight loss**: lost total surplus from taxes, price controls or monopoly.
+- **Costs**: TC = FC + VC; ATC = TC/Q; MC = ΔTC/ΔQ.
+- **Shutdown rule** (short run): shut down if price < average variable cost.
+# Theories, cases and evidence
+- A binding **price ceiling** (rent control) causes shortages; a binding **price floor** (minimum wage) can cause surpluses.
+- Tax burden falls more on the side of the market that is **less elastic**.
+- Pigouvian tax on a negative externality (pollution) can move output to the social optimum.
+- Prisoner's dilemma explains why oligopolists find it hard to keep collusion.
+# Exam traps and nuances
+- "Demand increased" (curve shifts) is not the same as "quantity demanded increased" (movement along).
+- In perfect competition, long-run economic profit is zero.
+- A monopoly produces less and charges more than a competitive market, creating deadweight loss.
+# Check yourself
+- Show on a diagram the effect of a rise in input costs on equilibrium price and quantity.
+- Price rises 10% and quantity falls 20%. Is demand elastic, and what happens to revenue?
+- Explain why public goods are under-provided by markets.
+## cards
+What is opportunity cost? :: The value of the next best alternative given up when making a choice.
+Formula for price elasticity of demand? :: % change in quantity demanded ÷ % change in price.
+When is demand elastic? :: When the absolute value of elasticity is greater than 1.
+Profit-maximising rule for firms? :: Produce where marginal revenue equals marginal cost (MR = MC).
+What does a binding price ceiling cause? :: A shortage.
+What is deadweight loss? :: The loss of total surplus caused by a market distortion.
+When should a firm shut down in the short run? :: When price is below average variable cost.
+What is a negative externality? :: A cost imposed on third parties who are not part of the transaction, e.g. pollution.
+What two features define a public good? :: Non-excludable and non-rival.
+Who bears more of a tax? :: The side of the market with the less elastic curve.
+## quiz
+Income rises and the good is normal. What happens? | Movement along demand | *Demand shifts right | Supply shifts left | Nothing || Higher income increases demand for normal goods.
+Price falls 10%, quantity rises 5%. Demand is? | Elastic | *Inelastic | Unit elastic | Perfectly elastic || |5/10| = 0.5 < 1.
+A rent control set below equilibrium causes? | Surplus | *Shortage | No effect | Higher prices || Quantity demanded exceeds quantity supplied.
+In long-run perfect competition, economic profit is? | Positive | Negative | *Zero | Maximised || Free entry competes profits away.
+Pollution from a factory is? | Positive externality | *Negative externality | Public good | Price floor || Third parties bear costs.
+A monopolist compared with a competitive market? | Higher output, lower price | *Lower output, higher price | Same output | Zero profit || Market power restricts output to raise price.
+
+@@ Principles of Macroeconomics
+## guide
+# Topics in study order
+1. Measuring the economy: GDP and its components
+2. Inflation and price indices
+3. Unemployment
+4. Economic growth and productivity
+5. Saving, investment and the financial system
+6. Money, banks and money creation
+7. Aggregate demand and aggregate supply
+8. Fiscal policy
+9. Monetary policy and central banks
+10. Open economy: exchange rates and the balance of payments
+# Core concepts
+- **GDP** is the market value of all final goods and services produced in a country in a period.
+- **Real GDP** adjusts for inflation; growth in real GDP measures rising output.
+- Short-run fluctuations are explained by shifts in **aggregate demand** and **aggregate supply**.
+- **Fiscal policy** uses government spending and taxes; **monetary policy** uses interest rates and money supply.
+- Long-run growth depends on productivity: capital, labour skills, technology and institutions.
+# Key terms, formulas and models
+- **GDP = C + I + G + (X − M)**.
+- **Inflation rate** = (CPI this year − CPI last year)/CPI last year × 100.
+- **Unemployment rate** = unemployed / labour force × 100.
+- **Real interest rate** ≈ nominal rate − inflation (Fisher equation).
+- **Money multiplier** = 1 / reserve ratio (simple model).
+- **Quantity theory of money**: MV = PY.
+# Theories, cases and evidence
+- Keynesian view: in recessions, higher government spending can raise output (multiplier effect).
+- Monetarists (Friedman): inflation is "always and everywhere a monetary phenomenon" in the long run.
+- The Central Bank of the Republic of Azerbaijan sets the refinancing rate and manages monetary policy.
+- Azerbaijan's economy depends heavily on oil and gas exports, so oil prices strongly affect its GDP and budget.
+# Exam traps and nuances
+- Intermediate goods are not counted in GDP, to avoid double counting.
+- Discouraged workers are not counted in the labour force, which can lower the measured unemployment rate.
+- An appreciation of the domestic currency makes exports more expensive for foreigners.
+# Check yourself
+- Calculate GDP from given C, I, G, X and M.
+- Explain how a central bank raising interest rates affects inflation.
+- Show a negative supply shock on an AD-AS diagram.
+## cards
+GDP expenditure formula? :: GDP = C + I + G + (X − M).
+Real vs nominal GDP? :: Real GDP is adjusted for price changes; nominal GDP uses current prices.
+Unemployment rate formula? :: Unemployed ÷ labour force × 100.
+Fisher equation (approximate)? :: Real interest rate ≈ nominal interest rate − inflation.
+What is fiscal policy? :: Government use of spending and taxation to influence the economy.
+What is monetary policy? :: Central bank control of interest rates and money supply.
+What is the quantity theory equation? :: MV = PY.
+Simple money multiplier? :: 1 ÷ reserve ratio.
+Why are intermediate goods excluded from GDP? :: To avoid counting the same value twice.
+What is stagflation? :: High inflation together with high unemployment and weak growth.
+## quiz
+C = 500, I = 150, G = 200, X = 100, M = 120. GDP = ? | 1070 | *830 | 950 | 730 || 500 + 150 + 200 + (100 − 120) = 830.
+To reduce inflation, a central bank would usually? | Cut interest rates | *Raise interest rates | Print more money | Raise government spending || Higher rates reduce borrowing and demand.
+Which is fiscal policy? | Changing the reserve ratio | *Cutting income tax | Buying bonds | Setting the refinancing rate || Taxes and spending are fiscal tools.
+Nominal rate 8%, inflation 5%. Real rate ≈ ? | 13% | *3% | 1.6% | −3% || 8 − 5 = 3.
+A negative supply shock in AD-AS causes? | Lower prices, higher output | *Higher prices, lower output | No change | Lower prices, lower output || Stagflation-type outcome.
+With a 10% reserve ratio, the simple money multiplier is? | 1 | *10 | 0.1 | 100 || 1 / 0.1 = 10.
+
+@@ Introduction to Statistics
+## guide
+# Topics in study order
+1. Types of data and levels of measurement
+2. Sampling methods and study design
+3. Describing data: tables and graphs
+4. Measures of centre: mean, median, mode
+5. Measures of spread: range, variance, standard deviation, IQR
+6. Probability basics
+7. Discrete distributions: binomial
+8. The normal distribution and z-scores
+9. Sampling distributions and confidence intervals
+10. Hypothesis testing, correlation and simple regression
+# Core concepts
+- Statistics turns data into evidence while measuring uncertainty.
+- A good sample is **random** and **representative**; bias can't be fixed by a larger sample.
+- The mean is sensitive to outliers; the median is robust.
+- By the **Central Limit Theorem**, sample means are roughly normal for large samples.
+- A hypothesis test asks whether data are surprising if the null hypothesis is true.
+# Key terms, formulas and models
+- **Mean** x̄ = Σx/n; **sample variance** s² = Σ(x − x̄)²/(n − 1).
+- **z-score** = (x − μ)/σ.
+- **Empirical rule**: about 68%, 95% and 99.7% of a normal distribution lie within 1, 2 and 3 SD of the mean.
+- **95% CI for a mean** ≈ x̄ ± 1.96 × σ/√n (z) or with t for small samples.
+- **p-value**: probability of results at least this extreme if H₀ is true; reject H₀ if p < α (often 0.05).
+- **Correlation r**: from −1 to +1, measures linear association.
+# Theories, cases and evidence
+- Type I error: rejecting a true H₀ (probability α); Type II error: failing to reject a false H₀.
+- Simple regression: ŷ = a + bx, fitted by least squares.
+- Simpson's paradox: a trend in groups can reverse when groups are combined.
+# Exam traps and nuances
+- Correlation does not prove causation.
+- A p-value is not the probability that H₀ is true.
+- Use n − 1 for sample variance, n for population variance.
+# Check yourself
+- Find mean, median and SD of 4, 8, 6, 5, 7.
+- Scores are N(70, 10). What share scored above 90?
+- Interpret a 95% confidence interval of (12.1, 15.3).
+## cards
+Formula for a z-score? :: z = (x − μ) / σ.
+State the empirical rule. :: About 68%, 95% and 99.7% of values lie within 1, 2 and 3 standard deviations of the mean.
+Which measure of centre resists outliers? :: The median.
+What is a p-value? :: The probability of data at least as extreme as observed, assuming the null hypothesis is true.
+What is a Type I error? :: Rejecting a true null hypothesis.
+What is a Type II error? :: Failing to reject a false null hypothesis.
+What does the Central Limit Theorem say? :: For large samples, the distribution of sample means is approximately normal.
+Range of the correlation coefficient r? :: From −1 to +1.
+Why divide by n − 1 for sample variance? :: To correct bias when estimating the population variance from a sample.
+Does correlation imply causation? :: No.
+## quiz
+Mean of 2, 4, 6, 8, 10? | 5 | *6 | 7 | 8 || 30 / 5 = 6.
+For N(100, 15), the z-score of 130 is? | 1 | *2 | 3 | 1.5 || (130 − 100)/15 = 2.
+If p = 0.03 and α = 0.05, you? | Accept H₀ as true | *Reject H₀ | Fail to reject H₀ | Increase α || p < α leads to rejection.
+About what share of normal data lies within 2 SD? | 68% | *95% | 99.7% | 50% || The empirical rule gives about 95%.
+r = −0.9 indicates? | No relationship | Weak positive | *Strong negative linear relationship | Causation || Close to −1 means strong negative association.
+Which is most affected by an outlier? | Median | Mode | *Mean | IQR || The mean uses every value's size.
+
+@@ Economic History
+## guide
+# Topics in study order
+1. Why economic history matters
+2. Pre-industrial economies and the Malthusian trap
+3. Trade routes, the Silk Road and the Caucasus
+4. Mercantilism and the age of exploration
+5. The Industrial Revolution in Britain
+6. Industrialisation of Europe, the USA and Japan
+7. The first globalisation and the gold standard (1870-1914)
+8. The Great Depression and the interwar economy
+9. Soviet planned economy and post-war growth
+10. Oil, transition after 1991, and globalisation today
+# Core concepts
+- For most of history incomes barely grew; the Industrial Revolution started sustained growth per person.
+- Institutions (property rights, rule of law), technology and trade explain why some regions grew faster.
+- Global crises (1929, 2008) show how finance, policy and trade spread shocks.
+- Planned economies achieved fast heavy industrialisation but struggled with efficiency and consumer goods.
+- Baku's oil boom made it one of the world's main oil producers around 1900.
+# Key terms, formulas and models
+- **Malthusian trap**: population growth absorbs income gains, keeping living standards near subsistence.
+- **Mercantilism**: belief that wealth comes from trade surpluses and gold.
+- **Gold standard**: currencies fixed to gold, limiting monetary policy.
+- **New Economic Policy (NEP)**: limited market reforms in Soviet Russia (1921-1928).
+- **Bretton Woods (1944)**: fixed exchange rates linked to the US dollar; created the IMF and World Bank.
+- **Shock therapy vs gradualism**: approaches to post-Soviet market transition.
+# Theories, cases and evidence
+- Adam Smith's *Wealth of Nations* (1776) argued for division of labour and free trade.
+- Keynes's ideas shaped policy after the Great Depression.
+- The Nobel brothers and other investors developed Baku's oil industry from the 1870s.
+- The "Contract of the Century" (1994) opened Azerbaijan's offshore oil fields to international companies; the BTC pipeline opened in 2006.
+# Exam traps and nuances
+- The Industrial Revolution was gradual, not a single event.
+- Bretton Woods ended in the early 1970s when the US ended dollar convertibility to gold (1971).
+- Correlation in history (e.g. trade and growth) still needs careful causal reasoning.
+# Check yourself
+- Why did the Industrial Revolution begin in Britain?
+- Compare responses to the Great Depression and the 2008 crisis.
+- Explain the role of oil in Azerbaijan's economy since 1994.
+## cards
+What is the Malthusian trap? :: Population growth absorbs income gains, keeping most people near subsistence.
+When was The Wealth of Nations published? :: 1776, by Adam Smith.
+What is mercantilism? :: A doctrine that national wealth comes from trade surpluses and accumulating gold and silver.
+What did Bretton Woods (1944) establish? :: Fixed exchange rates linked to the dollar, plus the IMF and World Bank.
+When did Bretton Woods break down? :: In the early 1970s; the USA ended dollar-gold convertibility in 1971.
+What was the NEP? :: Lenin's New Economic Policy (1921-1928), allowing limited private trade.
+What was the "Contract of the Century"? :: A 1994 agreement opening Azerbaijan's offshore oil fields to international companies.
+When did the BTC pipeline open? :: 2006.
+When did the Great Depression begin? :: 1929, with the Wall Street crash.
+Whose ideas shaped policy after the Great Depression? :: John Maynard Keynes.
+## quiz
+Where did the Industrial Revolution start? | France | *Britain | Germany | USA || Britain led from the late 18th century.
+The gold standard mainly limited? | Trade | *Independent monetary policy | Population growth | Taxation || Money supply was tied to gold reserves.
+Bretton Woods created? | The EU and NATO | *The IMF and World Bank | The WTO only | OPEC || Both institutions came from the 1944 conference.
+The "Contract of the Century" was signed in? | 1991 | *1994 | 2001 | 2006 || It was signed in September 1994.
+Which policy introduced limited markets in Soviet Russia? | Perestroika | *NEP | Five-Year Plan | Collectivisation || The NEP ran from 1921 to 1928.
+The Malthusian trap describes? | Fast growth | *Income gains offset by population growth | Inflation | Free trade || Living standards stayed near subsistence.
+
+@@ Financial Accounting
+## guide
+# Topics in study order
+1. Purpose of accounting and its users
+2. The accounting equation
+3. Double-entry bookkeeping: debits and credits
+4. Journals, ledgers and the trial balance
+5. Accruals, prepayments and adjusting entries
+6. Inventory and cost of goods sold
+7. Non-current assets and depreciation
+8. Receivables, payables and bad debts
+9. Preparing financial statements
+10. Basic ratio analysis and IFRS principles
+# Core concepts
+- Financial accounting reports a business's performance and position to outsiders (investors, lenders, tax authorities).
+- Every transaction affects at least two accounts, keeping **Assets = Liabilities + Equity** in balance.
+- The **accrual basis** records revenue when earned and expenses when incurred, not when cash moves.
+- Three main statements: **statement of financial position (balance sheet)**, **income statement**, **cash flow statement**.
+- International Financial Reporting Standards (IFRS) are used in many countries, including for Azerbaijani public-interest entities.
+# Key terms, formulas and models
+- **Accounting equation**: Assets = Liabilities + Equity.
+- **Debit** increases assets and expenses; **credit** increases liabilities, equity and revenue.
+- **Net profit** = Revenue − Expenses.
+- **Straight-line depreciation** = (Cost − Residual value) / Useful life.
+- **Cost of goods sold** = Opening inventory + Purchases − Closing inventory.
+- **Current ratio** = current assets / current liabilities.
+# Theories, cases and evidence
+- Example: buying equipment on credit increases assets (Dr Equipment) and liabilities (Cr Payables).
+- Accrued expense: electricity used in December but billed in January is recorded in December.
+- Going concern assumption: the business will continue operating for the foreseeable future.
+# Exam traps and nuances
+- Drawings by the owner reduce equity; they are not an expense.
+- Depreciation spreads cost; it does not provide cash.
+- A trial balance can balance and still contain errors (e.g. omitted transactions).
+# Check yourself
+- Record the double entry for a cash sale and a credit sale.
+- Machine cost 12,000, residual 2,000, life 5 years: annual depreciation?
+- Prepare a simple income statement from a trial balance.
+## cards
+State the accounting equation. :: Assets = Liabilities + Equity.
+What does a debit increase? :: Assets and expenses (and drawings).
+What does a credit increase? :: Liabilities, equity and revenue.
+What is the accrual basis? :: Recording revenue when earned and expenses when incurred, regardless of cash timing.
+Straight-line depreciation formula? :: (Cost − Residual value) ÷ Useful life.
+Cost of goods sold formula? :: Opening inventory + Purchases − Closing inventory.
+Name the three main financial statements. :: Statement of financial position, income statement and statement of cash flows.
+What is the going concern assumption? :: The business is expected to continue operating for the foreseeable future.
+Are owner's drawings an expense? :: No, they reduce equity directly.
+Current ratio formula? :: Current assets ÷ current liabilities.
+## quiz
+Buying inventory on credit affects? | Assets up, equity up | *Assets up, liabilities up | Assets down, liabilities up | Only equity || Inventory rises and payables rise.
+Machine 12,000, residual 2,000, life 5 years. Annual depreciation? | 2,400 | *2,000 | 2,800 | 1,000 || (12,000 − 2,000)/5 = 2,000.
+Which account normally has a credit balance? | Cash | Rent expense | *Bank loan | Inventory || Liabilities increase with credits.
+Rent paid in advance is recorded as? | An expense immediately | *A prepayment (asset) | A liability | Revenue || It is an asset until the period it covers.
+Opening inventory 5,000, purchases 20,000, closing inventory 7,000. COGS = ? | 32,000 | *18,000 | 22,000 | 15,000 || 5,000 + 20,000 − 7,000.
+Which statement shows financial position at a point in time? | Income statement | *Balance sheet | Cash flow statement | Notes || The balance sheet is a snapshot.
+
+@@ Business Mathematics
+## guide
+# Topics in study order
+1. Percentages, ratios and proportions
+2. Linear equations and their business uses
+3. Break-even analysis
+4. Simple and compound interest
+5. Annuities and loan repayments
+6. Present value and net present value
+7. Depreciation methods
+8. Index numbers
+9. Matrices for business problems
+10. Introduction to linear programming
+# Core concepts
+- Business maths turns real decisions (pricing, loans, investment) into calculations.
+- Money has a **time value**: a manat today is worth more than a manat in a year.
+- Break-even is where total revenue equals total cost; above it, the firm makes profit.
+- Compound interest grows faster than simple interest because interest earns interest.
+- Linear programming finds the best outcome under constraints (limited labour, materials, budget).
+# Key terms, formulas and models
+- **Percentage change** = (new − old)/old × 100.
+- **Simple interest**: I = P × r × t. **Compound amount**: A = P(1 + r/m)^(mt).
+- **Present value**: PV = FV / (1 + r)ⁿ.
+- **Break-even quantity** = Fixed costs / (Price − Variable cost per unit).
+- **Annuity PV** = PMT × [1 − (1 + r)⁻ⁿ]/r.
+- **Profit** = Revenue − Total cost = (P − VC)Q − FC.
+# Theories, cases and evidence
+- Example: FC = 10,000, price 50, VC 30: break-even = 10,000/20 = 500 units.
+- Effective annual rate = (1 + r/m)^m − 1; monthly compounding at 12% gives about 12.68%.
+- Laspeyres price index uses base-year quantities as weights.
+# Exam traps and nuances
+- A 20% rise followed by a 20% fall does not return to the start (100 → 120 → 96).
+- Use the interest rate per period that matches the payment period.
+- Contribution margin (P − VC) is per unit, not total.
+# Check yourself
+- 5,000 invested at 8% compounded quarterly for 3 years: final amount?
+- What is the PV of 1,000 received in 2 years at 10%?
+- Find the break-even point if FC = 24,000, P = 80, VC = 50.
+## cards
+Simple interest formula? :: I = P × r × t.
+Compound amount formula? :: A = P(1 + r/m)^(mt).
+Present value formula? :: PV = FV / (1 + r)ⁿ.
+Break-even quantity formula? :: Fixed costs ÷ (Price − Variable cost per unit).
+What is contribution margin per unit? :: Price minus variable cost per unit.
+Effective annual rate formula? :: (1 + r/m)^m − 1.
+Percentage change formula? :: (New − Old) ÷ Old × 100.
+What is the time value of money? :: Money today is worth more than the same amount later because it can earn interest.
+Present value of an annuity? :: PMT × [1 − (1 + r)⁻ⁿ] ÷ r.
+What does linear programming do? :: Finds the best value of an objective subject to linear constraints.
+## quiz
+FC = 24,000, P = 80, VC = 50. Break-even quantity? | 300 | *800 | 480 | 1,200 || 24,000 / (80 − 50) = 800.
+PV of 1,000 in 2 years at 10%? | 800 | *826.45 | 900 | 1,210 || 1,000 / 1.21 ≈ 826.45.
+100 rises 20% then falls 20%. Result? | 100 | *96 | 104 | 80 || 120 × 0.8 = 96.
+Simple interest on 2,000 at 5% for 3 years? | 100 | *300 | 315 | 600 || 2,000 × 0.05 × 3 = 300.
+Which grows faster over time? | Simple interest | *Compound interest | Both equal | Neither || Compounding adds interest on interest.
+12% nominal, compounded monthly. Effective rate ≈ ? | 12% | *12.68% | 13.5% | 11.5% || (1.01)¹² − 1 ≈ 0.1268.
+
+@@ Calculus for Business
+## guide
+# Topics in study order
+1. Functions in business: cost, revenue, profit, demand
+2. Linear and quadratic models
+3. Exponential and logarithmic functions (growth and decay)
+4. Limits and continuity
+5. The derivative and rates of change
+6. Marginal analysis: marginal cost, revenue and profit
+7. Optimisation: maximising profit, minimising cost
+8. Elasticity of demand with calculus
+9. Integration and accumulation (total cost from marginal cost)
+10. Consumer and producer surplus with integrals
+# Core concepts
+- Business calculus focuses on **change at the margin**: what one more unit adds to cost, revenue or profit.
+- Profit is maximised where **marginal revenue = marginal cost** and the profit function turns down.
+- Exponential functions model compound growth, depreciation and population change.
+- Integrals turn rates (like marginal cost) back into totals.
+- Elasticity measured with derivatives tells how revenue responds to price changes.
+# Key terms, formulas and models
+- **Profit**: π(q) = R(q) − C(q); **marginal profit**: π′(q) = R′(q) − C′(q).
+- **Revenue**: R = p × q; if p = a − bq, then R = aq − bq² and MR = a − 2bq.
+- **Average cost**: AC(q) = C(q)/q; minimised where MC = AC.
+- **Point elasticity**: E = (dq/dp) × (p/q).
+- **Continuous compounding**: A = Pe^(rt).
+- **Consumer surplus** = ∫₀^Q D(q) dq − P × Q.
+# Theories, cases and evidence
+- Example: C(q) = 100 + 4q, p = 20 − 0.5q. R = 20q − 0.5q², MR = 20 − q. Set MR = MC: 20 − q = 4 → q = 16, p = 12.
+- Second derivative check: π″(q) < 0 confirms a maximum.
+- Revenue is maximised where |E| = 1.
+# Exam traps and nuances
+- Marginal cost is the derivative of total cost, not of average cost.
+- Check that the optimum is within the allowed range (q ≥ 0, capacity limits).
+- Don't confuse price elasticity's sign: demand elasticity is usually negative.
+# Check yourself
+- Given C(q) = 50 + 2q + 0.1q², find the marginal cost at q = 10.
+- Find the output that maximises profit for R(q) = 30q − q² and C(q) = 6q + 20.
+- Calculate consumer surplus for D(q) = 40 − 2q at q = 10.
+## cards
+What is marginal cost? :: The derivative of total cost, C′(q): the cost of one more unit.
+Profit-maximising condition? :: Marginal revenue = marginal cost, with π″(q) < 0.
+If p = a − bq, what is marginal revenue? :: MR = a − 2bq.
+Where is average cost minimised? :: Where marginal cost equals average cost.
+Point elasticity of demand formula? :: E = (dq/dp) × (p/q).
+Continuous compounding formula? :: A = Pe^(rt).
+How do you get total cost from marginal cost? :: Integrate marginal cost and add fixed cost.
+Where is revenue maximised? :: Where demand is unit elastic (|E| = 1), i.e. MR = 0.
+Consumer surplus formula with an integral? :: ∫₀^Q D(q)dq − P·Q.
+How do you confirm a maximum? :: The second derivative is negative at that point.
+## quiz
+C(q) = 50 + 2q + 0.1q². Marginal cost at q = 10? | 3 | *4 | 12 | 2 || C′(q) = 2 + 0.2q = 4.
+R(q) = 30q − q², C(q) = 6q + 20. Profit-maximising q? | 15 | *12 | 6 | 24 || MR = 30 − 2q = 6 → q = 12.
+p = 20 − 0.5q. MR equals? | 20 − 0.5q | *20 − q | 20 − 2q | 0.5q || R = 20q − 0.5q², so MR = 20 − q.
+Revenue is maximised when demand elasticity is? | 0 | *−1 (unit elastic) | −2 | Infinite || MR = 0 at unit elasticity.
+1,000 at 5% continuously compounded for 2 years ≈ ? | 1,100 | *1,105.17 | 1,102.50 | 1,050 || 1,000·e^0.1 ≈ 1,105.17.
+Integrating marginal revenue gives? | Marginal cost | *Total revenue | Average cost | Elasticity || Integration accumulates the rate into a total.
+
+@@ Introduction to Finance
+## guide
+# Topics in study order
+1. What finance is: personal, corporate and public finance
+2. The financial system: markets, institutions and regulators
+3. Time value of money
+4. Interest rates and their determinants
+5. Bonds and their valuation
+6. Stocks and their valuation
+7. Risk and return
+8. Diversification and portfolio basics
+9. Capital budgeting: NPV and IRR
+10. Introduction to financial statements and ratios
+# Core concepts
+- Finance is about allocating money over time under uncertainty.
+- Higher expected return comes with higher risk; investors demand compensation for risk.
+- Diversification reduces **unsystematic (specific) risk**, but not **systematic (market) risk**.
+- A project creates value if its **NPV > 0**.
+- Bond prices move opposite to interest rates.
+# Key terms, formulas and models
+- **Future value**: FV = PV(1 + r)ⁿ; **present value**: PV = FV/(1 + r)ⁿ.
+- **NPV** = −initial investment + Σ CFₜ/(1 + r)ᵗ.
+- **IRR**: the discount rate that makes NPV = 0.
+- **Bond price** = Σ coupon/(1 + y)ᵗ + face value/(1 + y)ⁿ.
+- **Gordon growth model**: P₀ = D₁/(r − g).
+- **CAPM**: E(R) = R_f + β(E(R_m) − R_f).
+# Theories, cases and evidence
+- When market rates rise above a bond's coupon rate, the bond trades at a discount.
+- Beta measures sensitivity to the market: β = 1 moves with the market, β > 1 is more volatile.
+- The Baku Stock Exchange is Azerbaijan's main exchange; the Central Bank of Azerbaijan regulates its financial markets.
+# Exam traps and nuances
+- IRR can mislead for non-conventional cash flows or when comparing projects of different size; prefer NPV.
+- Nominal vs real returns: subtract inflation to get real return (approximately).
+- Dividends are not guaranteed; bond coupons usually are contractual.
+# Check yourself
+- Calculate the NPV of a project costing 1,000 with cash flows of 400 for 3 years at 10%.
+- A stock pays D₁ = 2, r = 10%, g = 4%: what is its price?
+- Explain why a portfolio of 30 stocks is less risky than one stock.
+## cards
+NPV decision rule? :: Accept projects with NPV greater than zero.
+What is IRR? :: The discount rate at which a project's NPV equals zero.
+Future value formula? :: FV = PV(1 + r)ⁿ.
+How do bond prices react when interest rates rise? :: They fall.
+Gordon growth model formula? :: P₀ = D₁ ÷ (r − g).
+CAPM formula? :: E(R) = R_f + β(E(R_m) − R_f).
+What risk does diversification remove? :: Unsystematic (company-specific) risk.
+What does a beta of 1.5 mean? :: The stock tends to move 1.5 times as much as the market.
+What is systematic risk? :: Market-wide risk that cannot be diversified away.
+Approximate real return formula? :: Nominal return − inflation.
+## quiz
+Project cost 1,000; cash flows 400 for 3 years; r = 10%. NPV ≈ ? | 200 | *−5 | 105 | 0 || PV of flows ≈ 994.7, so NPV ≈ −5.3.
+D₁ = 2, r = 10%, g = 4%. Price? | 20 | *33.33 | 50 | 12.5 || 2 / (0.10 − 0.04) = 33.33.
+Market rates rise. Existing bond prices? | Rise | *Fall | Stay the same | Become zero || Fixed coupons are worth less when new bonds pay more.
+R_f = 3%, β = 1.2, market return 8%. CAPM expected return? | 9.6% | *9% | 11% | 8% || 3 + 1.2 × 5 = 9.
+Which risk remains in a well-diversified portfolio? | Specific risk | *Market risk | Company risk | Default risk of one firm || Systematic risk affects all assets.
+The rate that makes NPV = 0 is the? | Coupon rate | *IRR | Risk-free rate | Beta || IRR is defined this way.

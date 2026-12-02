@@ -1,0 +1,397 @@
+@@ Programming Fundamentals
+## guide
+# Topics in study order
+1. How programs run: source code, compilers and interpreters
+2. Variables, data types and expressions
+3. Input, output and string handling
+4. Conditionals and boolean logic
+5. Loops and iteration
+6. Functions, parameters and scope
+7. Arrays and lists
+8. Debugging and testing
+9. Recursion
+10. Introduction to objects and files
+# Core concepts
+- A program is a precise sequence of instructions; the computer does exactly what you write.
+- Break problems into small steps (decomposition) and reusable functions.
+- Control flow decides which code runs: **sequence, selection (if), repetition (loops)**.
+- Data types define which values and operations are allowed (int, float, string, boolean).
+- Testing and debugging are part of programming, not something extra at the end.
+# Key terms, formulas and models
+- **Variable**: a named storage location for a value.
+- **Function**: a named block of code that takes parameters and may return a value.
+- **Scope**: where a variable is visible (local vs global).
+- **Off-by-one error**: a loop that runs one time too many or too few.
+- **Recursion**: a function that calls itself, needing a **base case** to stop.
+- **Pseudocode**: plain-language steps that describe an algorithm before coding.
+# Theories, cases and evidence
+- Example: sum of a list: set total = 0; for each x in list: total = total + x; return total.
+- Factorial recursively: fact(0) = 1; fact(n) = n × fact(n − 1).
+- Common data errors: integer division (7 / 2 = 3 in some languages), floating-point rounding (0.1 + 0.2 ≠ 0.3 exactly).
+# Exam traps and nuances
+- = assigns a value; == compares values.
+- Lists and arrays usually start at index 0, so the last index is length − 1.
+- A missing base case causes infinite recursion and a stack overflow.
+# Check yourself
+- Write pseudocode that finds the largest number in a list.
+- Trace the values of i and total in a loop that sums 1 to 5.
+- Rewrite a recursive factorial function as a loop.
+## cards
+What is a variable? :: A named storage location that holds a value.
+Compiler vs interpreter? :: A compiler translates the whole program before running; an interpreter translates and runs it line by line.
+What are the three basic control structures? :: Sequence, selection (if/else) and repetition (loops).
+Difference between = and ==? :: = assigns a value; == tests for equality.
+What is a function's scope? :: The part of the program where its variables can be accessed.
+What is the index of the first element in most arrays? :: 0.
+What is an off-by-one error? :: A loop or index that goes one step too far or stops one step short.
+What does every recursive function need? :: A base case that stops the recursion.
+What is pseudocode? :: A plain-language description of an algorithm's steps.
+Why can 0.1 + 0.2 differ from 0.3 in code? :: Floating-point numbers are stored in binary and cannot represent some decimals exactly.
+## quiz
+A list has 10 elements. What is the index of the last one? | 10 | *9 | 11 | 1 || Indexing starts at 0, so the last index is length − 1.
+Which statement best describes a while loop? | Runs exactly once | *Repeats while a condition is true | Runs a fixed number of times always | Never ends || It checks the condition before each repetition.
+What happens if a recursive function has no base case? | It returns 0 | *It recurses until a stack overflow | It runs once | The compiler fixes it || Without a stop condition, calls keep stacking up.
+Which type stores true or false? | Integer | String | *Boolean | Float || Booleans hold logical values.
+What does fact(3) return if fact(n) = n × fact(n−1) and fact(0) = 1? | 3 | 9 | *6 | 0 || 3 × 2 × 1 × 1 = 6.
+A variable created inside a function is usually? | Global | *Local to that function | Visible everywhere | Constant || Local variables exist only within the function's scope.
+
+@@ Discrete Mathematics
+## guide
+# Topics in study order
+1. Propositional logic and truth tables
+2. Predicate logic and quantifiers
+3. Proof techniques: direct, contradiction, contrapositive, induction
+4. Sets and set operations
+5. Relations and their properties
+6. Functions: injective, surjective, bijective
+7. Counting: permutations, combinations, pigeonhole principle
+8. Recurrence relations
+9. Graph theory basics
+10. Trees and introduction to number theory
+# Core concepts
+- Discrete maths studies separate, countable structures that underpin computer science.
+- Logic gives the rules of correct reasoning; proofs show a statement is true for all cases.
+- Mathematical induction proves statements for all natural numbers: base case + inductive step.
+- Counting principles tell you how many ways things can happen without listing them.
+- Graphs model networks: vertices (nodes) joined by edges.
+# Key terms, formulas and models
+- **Implication** p → q is false only when p is true and q is false.
+- **De Morgan's laws**: ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q.
+- **Permutations**: P(n, r) = n!/(n − r)!; **combinations**: C(n, r) = n!/(r!(n − r)!).
+- **Equivalence relation**: reflexive, symmetric and transitive.
+- **Handshaking lemma**: the sum of all vertex degrees = 2 × number of edges.
+- A **tree** with n vertices has n − 1 edges.
+# Theories, cases and evidence
+- Pigeonhole principle: if n + 1 items go into n boxes, one box has at least two items.
+- Euler: a connected graph has an Euler circuit if and only if every vertex has even degree.
+- Proof by induction example: 1 + 2 + … + n = n(n + 1)/2.
+# Exam traps and nuances
+- The contrapositive (¬q → ¬p) is equivalent to p → q; the converse (q → p) is not.
+- Order matters in permutations, not in combinations.
+- In induction, you must use the assumption for n = k when proving n = k + 1.
+# Check yourself
+- Build the truth table for (p → q) ∧ (q → p).
+- How many 3-person committees can be chosen from 10 people?
+- Prove by induction that 2ⁿ > n for all n ≥ 1.
+## cards
+When is p → q false? :: Only when p is true and q is false.
+State De Morgan's laws. :: ¬(p ∧ q) ≡ ¬p ∨ ¬q and ¬(p ∨ q) ≡ ¬p ∧ ¬q.
+Formula for combinations C(n, r)? :: n! / (r!(n − r)!).
+What are the two steps of mathematical induction? :: Prove the base case, then prove that if it holds for k it holds for k + 1.
+What three properties define an equivalence relation? :: Reflexive, symmetric and transitive.
+What is a bijection? :: A function that is both injective (one-to-one) and surjective (onto).
+State the pigeonhole principle. :: If n + 1 objects go into n boxes, at least one box contains two or more objects.
+What is the handshaking lemma? :: The sum of the degrees of all vertices equals twice the number of edges.
+How many edges does a tree with n vertices have? :: n − 1.
+Which statement is equivalent to p → q: converse or contrapositive? :: The contrapositive, ¬q → ¬p.
+## quiz
+How many ways can you choose 2 people from 5? | 20 | *10 | 25 | 5 || C(5,2) = 10.
+Which is logically equivalent to p → q? | q → p | ¬p → ¬q | *¬q → ¬p | p ∧ q || The contrapositive is equivalent.
+A graph has degrees 3, 3, 2, 2. How many edges? | 10 | *5 | 4 | 6 || Sum of degrees is 10, so edges = 10/2.
+A function that is one-to-one but not onto is? | Bijective | *Injective | Surjective | Not a function || Injective means distinct inputs map to distinct outputs.
+How many arrangements of 3 books out of 5 on a shelf? | 10 | *60 | 15 | 120 || P(5,3) = 5 × 4 × 3 = 60.
+13 people are in a room. What must be true? | Two share a birthday date | *At least two were born in the same month | All differ in birth month | Nothing || 13 people into 12 months forces a repeat.
+
+@@ Calculus I
+## guide
+# Topics in study order
+1. Functions and their graphs
+2. Limits and continuity
+3. The derivative as a rate of change and slope
+4. Differentiation rules: power, product, quotient, chain
+5. Derivatives of exponential, logarithmic and trigonometric functions
+6. Applications: tangent lines, related rates, linear approximation
+7. Maxima, minima and curve sketching
+8. Optimisation problems
+9. Antiderivatives and the definite integral
+10. The Fundamental Theorem of Calculus and basic integration
+# Core concepts
+- A **limit** describes what a function approaches as x approaches a value.
+- The **derivative** f′(x) is the instantaneous rate of change: the slope of the tangent line.
+- Critical points (f′ = 0 or undefined) are candidates for maxima and minima.
+- The **definite integral** measures accumulated change, or signed area under a curve.
+- Differentiation and integration are inverse processes (Fundamental Theorem of Calculus).
+# Key terms, formulas and models
+- **Definition**: f′(x) = lim(h→0) [f(x + h) − f(x)]/h.
+- **Power rule**: d/dx xⁿ = n xⁿ⁻¹. **Product**: (uv)′ = u′v + uv′. **Quotient**: (u/v)′ = (u′v − uv′)/v².
+- **Chain rule**: d/dx f(g(x)) = f′(g(x)) · g′(x).
+- d/dx eˣ = eˣ; d/dx ln x = 1/x; d/dx sin x = cos x; d/dx cos x = −sin x.
+- **FTC**: ∫ₐᵇ f(x) dx = F(b) − F(a), where F′ = f.
+# Theories, cases and evidence
+- Second derivative test: f′(c) = 0 and f″(c) > 0 gives a local minimum; f″(c) < 0 gives a local maximum.
+- L'Hôpital's rule handles 0/0 or ∞/∞ limits by differentiating top and bottom.
+- Optimisation steps: define the quantity, write it as one variable, differentiate, set to zero, check endpoints.
+# Exam traps and nuances
+- Forgetting the inner derivative in the chain rule is the most common error.
+- A continuous function need not be differentiable (|x| at 0).
+- Add + C to indefinite integrals.
+# Check yourself
+- Differentiate f(x) = x² sin(3x).
+- Find the maximum area of a rectangle with perimeter 20.
+- Evaluate ∫₀² (3x² + 1) dx.
+## cards
+Define the derivative. :: f′(x) = lim as h→0 of [f(x + h) − f(x)]/h.
+Power rule? :: d/dx xⁿ = n·xⁿ⁻¹.
+Product rule? :: (uv)′ = u′v + uv′.
+Chain rule? :: d/dx f(g(x)) = f′(g(x))·g′(x).
+Derivative of ln x? :: 1/x.
+Derivative of sin x? :: cos x.
+What is a critical point? :: A point where f′(x) = 0 or f′(x) does not exist.
+Second derivative test for a minimum? :: f′(c) = 0 and f″(c) > 0.
+State the Fundamental Theorem of Calculus (part 2). :: ∫ₐᵇ f(x)dx = F(b) − F(a), where F is an antiderivative of f.
+When can you use L'Hôpital's rule? :: For limits of the form 0/0 or ∞/∞.
+## quiz
+What is d/dx (x³)? | x² | *3x² | 3x³ | x⁴/4 || Power rule: 3x².
+What is d/dx sin(2x)? | cos(2x) | *2cos(2x) | −2cos(2x) | 2sin(2x) || Chain rule multiplies by the inner derivative 2.
+∫₀¹ 2x dx equals? | 2 | *1 | 0.5 | 0 || The antiderivative x² gives 1 − 0.
+f′(c) = 0 and f″(c) < 0 means c is? | A minimum | *A maximum | An inflection point | Undefined || Negative curvature gives a local maximum.
+Which function is continuous but not differentiable at 0? | x² | *|x| | eˣ | sin x || |x| has a sharp corner at 0.
+lim(x→0) sin x / x equals? | 0 | *1 | ∞ | Does not exist || A standard limit, also found with L'Hôpital.
+
+@@ Linear Algebra
+## guide
+# Topics in study order
+1. Systems of linear equations and Gaussian elimination
+2. Matrices and matrix operations
+3. Inverse matrices
+4. Determinants
+5. Vectors and vector spaces
+6. Subspaces, span, linear independence, basis and dimension
+7. Linear transformations
+8. Rank and null space
+9. Eigenvalues and eigenvectors
+10. Orthogonality and applications (least squares, computer graphics)
+# Core concepts
+- Linear algebra studies vectors, matrices and linear maps; it is the language of data science, graphics and machine learning.
+- A system Ax = b has no solution, one solution or infinitely many solutions.
+- A square matrix is invertible exactly when its determinant is non-zero.
+- A basis is a minimal set of vectors that spans a space; the number of vectors is the dimension.
+- Eigenvectors keep their direction under a transformation; eigenvalues give the scale factor.
+# Key terms, formulas and models
+- **Matrix product**: (AB)ᵢⱼ = sum over k of Aᵢₖ Bₖⱼ; generally AB ≠ BA.
+- **2×2 determinant**: det [[a, b], [c, d]] = ad − bc.
+- **2×2 inverse**: (1/(ad − bc)) [[d, −b], [−c, a]].
+- **Eigen equation**: Av = λv; find λ from det(A − λI) = 0.
+- **Rank-nullity theorem**: rank(A) + nullity(A) = number of columns.
+- **Dot product**: u·v = |u||v|cos θ; u·v = 0 means orthogonal.
+# Theories, cases and evidence
+- Row reduction to echelon form reveals pivots, rank and solutions.
+- det(AB) = det(A)·det(B); swapping two rows changes the sign of the determinant.
+- Google's original PageRank used an eigenvector of a link matrix.
+# Exam traps and nuances
+- Matrix multiplication is not commutative.
+- Linearly independent vectors in Rⁿ: at most n of them.
+- An eigenvector can't be the zero vector.
+# Check yourself
+- Solve a 3×3 system by Gaussian elimination.
+- Find eigenvalues of [[2, 1], [1, 2]].
+- Are (1, 2, 3), (2, 4, 6) and (0, 1, 0) linearly independent?
+## cards
+When is a square matrix invertible? :: When its determinant is not zero.
+Determinant of [[a, b], [c, d]]? :: ad − bc.
+What is a basis? :: A linearly independent set of vectors that spans the space.
+What does Av = λv mean? :: v is an eigenvector of A with eigenvalue λ.
+How do you find eigenvalues? :: Solve det(A − λI) = 0.
+State the rank-nullity theorem. :: rank(A) + nullity(A) = number of columns of A.
+Is matrix multiplication commutative? :: No, in general AB ≠ BA.
+When are two vectors orthogonal? :: When their dot product is zero.
+How many solutions can a linear system have? :: None, exactly one, or infinitely many.
+What is det(AB)? :: det(A)·det(B).
+## quiz
+det [[3, 2], [1, 4]] equals? | 14 | *10 | 12 | 5 || 3×4 − 2×1 = 10.
+Eigenvalues of [[2, 0], [0, 5]] are? | 0 and 7 | *2 and 5 | 10 | 7 only || For a diagonal matrix, the eigenvalues are the diagonal entries.
+A 3×5 matrix has rank 3. Its nullity is? | 3 | *2 | 5 | 0 || 5 columns − rank 3 = 2.
+Which set is linearly dependent? | (1,0), (0,1) | *(1,2), (2,4) | (1,1), (1,−1) | (3,0), (0,3) || (2,4) is twice (1,2).
+Swapping two rows of a matrix does what to the determinant? | Nothing | *Changes its sign | Doubles it | Makes it zero || A row swap multiplies the determinant by −1.
+u·v = 0 for non-zero vectors means? | Parallel | *Perpendicular | Equal | Opposite || A zero dot product means a 90° angle.
+
+@@ Introduction to Computer Science
+## guide
+# Topics in study order
+1. What computer science is
+2. Number systems: binary, hexadecimal and conversion
+3. Data representation: integers, text (ASCII, Unicode), images, sound
+4. Boolean logic and logic gates
+5. Hardware overview: CPU, memory, storage, input/output
+6. Operating systems
+7. Algorithms and complexity basics
+8. Networks and the internet
+9. Databases and software development
+10. Security, ethics and AI in society
+# Core concepts
+- Computers store everything as **bits** (0 and 1); meaning comes from how bits are interpreted.
+- An **algorithm** is a finite, precise sequence of steps that solves a problem.
+- Efficiency matters: algorithms are compared by how their running time grows with input size (Big-O).
+- The internet is layered: applications use protocols (HTTP) on top of transport (TCP/UDP) and network (IP) layers.
+- Software is built in layers: hardware, operating system, applications.
+# Key terms, formulas and models
+- **Bit / byte**: 1 byte = 8 bits; n bits can represent 2ⁿ values.
+- **Binary to decimal**: 1011₂ = 8 + 0 + 2 + 1 = 11.
+- **Hexadecimal**: base 16 (0-9, A-F); one hex digit = 4 bits.
+- **Logic gates**: AND, OR, NOT, NAND, NOR, XOR.
+- **Big-O**: O(1) constant, O(log n), O(n), O(n log n), O(n²).
+- **Von Neumann architecture**: program and data share the same memory.
+# Theories, cases and evidence
+- Linear search is O(n); binary search on sorted data is O(log n).
+- Alan Turing's machine (1936) defined what can be computed.
+- Unicode (UTF-8) can represent characters from almost every language, including Azerbaijani letters like ə.
+# Exam traps and nuances
+- Binary search only works on sorted data.
+- RAM is volatile (lost when power is off); storage (SSD, HDD) is not.
+- IP addresses identify devices; domain names are translated to IPs by DNS.
+# Check yourself
+- Convert 45 to binary and to hexadecimal.
+- Build the truth table for XOR.
+- Why is binary search faster than linear search for a large sorted list?
+## cards
+How many bits are in a byte? :: 8.
+How many values can n bits represent? :: 2ⁿ.
+Convert 1011₂ to decimal. :: 11.
+How many bits does one hexadecimal digit represent? :: 4.
+What is an algorithm? :: A finite, precise sequence of steps that solves a problem.
+Time complexity of binary search? :: O(log n).
+When is XOR true? :: When exactly one of its inputs is true.
+What does DNS do? :: Translates domain names into IP addresses.
+Is RAM volatile? :: Yes, its contents are lost when power is turned off.
+What is the von Neumann architecture? :: A design where instructions and data are stored in the same memory.
+## quiz
+What is 1101₂ in decimal? | 11 | *13 | 15 | 9 || 8 + 4 + 0 + 1 = 13.
+Which requires sorted data? | Linear search | *Binary search | Bubble sort | Hashing || Binary search halves a sorted range each step.
+What is FF in decimal? | 15 | 16 | *255 | 256 || F = 15, so 15 × 16 + 15 = 255.
+Which gate outputs 1 only when both inputs are 1? | OR | *AND | XOR | NOT || AND requires both inputs to be true.
+Which complexity grows fastest? | O(n) | O(log n) | *O(n²) | O(1) || Quadratic growth exceeds linear and logarithmic.
+Which protocol layer routes packets between networks? | HTTP | *IP | HTML | DNS || IP handles addressing and routing.
+
+@@ Computer Architecture
+## guide
+# Topics in study order
+1. Levels of abstraction: from transistors to programs
+2. Digital logic: gates, combinational and sequential circuits
+3. Data representation: two's complement and floating point
+4. The CPU: ALU, registers, control unit
+5. Instruction set architecture (ISA) and assembly language
+6. The fetch-decode-execute cycle
+7. Pipelining and hazards
+8. Memory hierarchy and caches
+9. Virtual memory
+10. Input/output, buses and multicore processors
+# Core concepts
+- The CPU executes machine instructions in a repeated **fetch-decode-execute** cycle.
+- The **memory hierarchy** trades speed for size: registers → cache → RAM → SSD/HDD.
+- Caches work because of **locality**: programs reuse recent data (temporal) and nearby data (spatial).
+- **Pipelining** overlaps instruction stages to raise throughput, but hazards can cause stalls.
+- Performance depends on instruction count, cycles per instruction (CPI) and clock rate.
+# Key terms, formulas and models
+- **CPU time** = instruction count × CPI × clock cycle time (or ÷ clock rate).
+- **Two's complement**: invert bits and add 1 to negate; an n-bit range is −2ⁿ⁻¹ to 2ⁿ⁻¹ − 1.
+- **RISC vs CISC**: few simple instructions (ARM, RISC-V) vs many complex ones (x86).
+- **Hazards**: structural, data and control (branch) hazards.
+- **Amdahl's law**: speedup = 1 / ((1 − p) + p/s), where p is the improved fraction.
+- **Cache hit rate**: share of memory accesses found in the cache.
+# Theories, cases and evidence
+- A 5-stage pipeline: IF, ID, EX, MEM, WB.
+- Forwarding (bypassing) reduces data hazard stalls; branch prediction reduces control hazards.
+- Moore's law: transistor counts roughly doubled every two years for decades.
+# Exam traps and nuances
+- A higher clock rate alone doesn't guarantee better performance if CPI rises.
+- Amdahl's law limits speedup by the part you can't improve.
+- In two's complement there is one more negative number than positive (e.g. −128 to 127 in 8 bits).
+# Check yourself
+- Represent −6 in 8-bit two's complement.
+- If 80% of a program is sped up 4×, what is the total speedup?
+- Explain why a cache miss is expensive.
+## cards
+What are the steps of the instruction cycle? :: Fetch, decode, execute (and often memory access and write-back).
+Formula for CPU time? :: Instruction count × CPI × clock cycle time.
+8-bit two's complement range? :: −128 to 127.
+How do you negate a number in two's complement? :: Invert all bits and add 1.
+What is temporal locality? :: Recently used data is likely to be used again soon.
+What is spatial locality? :: Data near recently used data is likely to be used soon.
+Name the three pipeline hazard types. :: Structural, data and control hazards.
+State Amdahl's law. :: Speedup = 1 / ((1 − p) + p/s).
+RISC vs CISC? :: RISC uses a small set of simple instructions; CISC uses many complex instructions.
+Order the memory hierarchy from fastest to slowest. :: Registers, cache, main memory (RAM), secondary storage (SSD/HDD).
+## quiz
+−6 in 8-bit two's complement is? | 10000110 | *11111010 | 11111001 | 00000110 || 6 = 00000110; invert to 11111001; add 1 to get 11111010.
+80% of a program is sped up 4×. Overall speedup? | 4× | 3.2× | *2.5× | 2× || 1 / (0.2 + 0.8/4) = 1 / 0.4 = 2.5.
+Which technique reduces data hazard stalls? | Larger disks | *Forwarding | Lower clock rate | More RAM || Forwarding passes results directly to later stages.
+Which is fastest? | RAM | SSD | *Registers | L3 cache || Registers are inside the CPU core.
+ARM processors are mainly? | CISC | *RISC | Analog | Quantum || ARM is a RISC architecture.
+Caches mainly exploit? | Randomness | *Locality of reference | Pipelining | Interrupts || Programs reuse recent and nearby data.
+
+@@ Academic Writing
+## guide
+# Topics in study order
+1. Academic style: formal, precise and objective
+2. Understanding the assignment and planning
+3. Finding and evaluating sources
+4. Reading critically and note-taking
+5. Thesis statements and argument
+6. Paragraph structure
+7. Paraphrasing, summarising and quoting
+8. Referencing styles (APA, Harvard, MLA)
+9. Avoiding plagiarism
+10. Editing, proofreading and responding to feedback
+# Core concepts
+- Academic writing presents a clear argument supported by evidence and properly credited sources.
+- Plan before writing: understand the question, gather sources, outline the structure.
+- A **thesis statement** states your main claim; every paragraph should support it.
+- Use credible sources: peer-reviewed journals, academic books and official data.
+- Always credit others' ideas, words and data.
+# Key terms, formulas and models
+- **Essay structure**: introduction (context, thesis, outline), body paragraphs, conclusion (summary, implications).
+- **PEEL paragraph**: Point, Evidence, Explanation, Link.
+- **Paraphrase**: someone's idea in your own words and structure, with a citation.
+- **Hedging**: careful language such as "suggests", "may", "appears to" for claims that are not certain.
+- **In-text citation** (APA): (Author, Year); reference list at the end with full details.
+- **CRAAP test** for sources: Currency, Relevance, Authority, Accuracy, Purpose.
+# Theories, cases and evidence
+- Primary sources are original data or documents; secondary sources interpret them.
+- Signposting phrases ("however", "in contrast", "therefore") guide the reader through the argument.
+- Feedback on drafts improves writing more than last-minute editing.
+# Exam traps and nuances
+- Changing a few words of a source without citing it is still plagiarism.
+- Avoid contractions, slang and unsupported generalisations ("everyone knows").
+- A conclusion should not introduce new evidence.
+# Check yourself
+- Write a thesis statement for "Should universities use AI tools in teaching?"
+- Turn a long quotation into a properly cited paraphrase.
+- Evaluate one source using the CRAAP test.
+## cards
+What is a thesis statement? :: A clear sentence stating the main claim or argument of an essay.
+What does PEEL stand for? :: Point, Evidence, Explanation, Link.
+What is paraphrasing? :: Expressing a source's idea in your own words and structure, with a citation.
+APA in-text citation format? :: (Author, Year), e.g. (Smith, 2021).
+What is hedging? :: Using cautious language like "may" or "suggests" for claims that are not certain.
+What does the CRAAP test check? :: Currency, Relevance, Authority, Accuracy and Purpose of a source.
+Primary vs secondary sources? :: Primary sources are original data or documents; secondary sources analyse them.
+What belongs in an introduction? :: Context, the thesis statement and an outline of the essay.
+Should a conclusion add new evidence? :: No; it summarises and draws out implications.
+Is changing a few words of a source without citing acceptable? :: No, it is plagiarism.
+## quiz
+Which source is most reliable for an academic essay? | A random blog | *A peer-reviewed journal article | A social media post | An advert || Peer review checks quality before publication.
+Which word is hedging? | Proves | Always | *Suggests | Never || "Suggests" signals a cautious claim.
+In PEEL, "E" stands for? | Ending and Example | *Evidence and Explanation | Essay and Edit | Effect and Extra || Point, Evidence, Explanation, Link.
+Which is plagiarism? | Quoting with a citation | Paraphrasing with a citation | *Reusing a source's argument without citing it | Citing your sources || Ideas need credit even in your own words.
+Where does the thesis statement usually go? | In the conclusion | *At the end of the introduction | In the references | In a footnote || It frames the essay early.
+Which is more academic? | "Lots of people think this is bad" | *"Several studies report negative effects" | "Everyone knows it's bad" | "It's super harmful" || Specific, evidence-based and formal.

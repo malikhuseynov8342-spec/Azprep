@@ -1,0 +1,229 @@
+@@ Introduction to International Relations
+## guide
+# Topics in study order
+1. What IR studies: actors, levels of analysis
+2. The Westphalian state system and sovereignty
+3. Realism and neorealism
+4. Liberalism and neoliberal institutionalism
+5. Constructivism and critical approaches
+6. Power, the balance of power and polarity
+7. War, security and the security dilemma
+8. International organisations: UN, regional bodies
+9. International political economy and globalisation
+10. Foreign policy analysis and the South Caucasus
+# Core concepts
+- The international system is **anarchic**: there is no world government above states.
+- **Realism**: states seek power and security; conflict is persistent.
+- **Liberalism**: cooperation is possible through institutions, trade and democracy.
+- **Constructivism**: interests and identities are socially constructed ("anarchy is what states make of it").
+- Non-state actors (international organisations, NGOs, multinational companies) also shape world politics.
+# Key terms, formulas and models
+- **Peace of Westphalia (1648)**: origin of the modern system of sovereign states.
+- **Levels of analysis**: individual, state and international system (Waltz's "three images").
+- **Security dilemma**: one state's defensive measures make others feel less secure, causing arms races.
+- **Hard power** (military, economic coercion) vs **soft power** (attraction, culture, values; Joseph Nye).
+- **Polarity**: unipolar, bipolar or multipolar distribution of power.
+- **Collective security**: an attack on one is treated as an attack on all.
+# Theories, cases and evidence
+- Morgenthau (*Politics Among Nations*, 1948): classical realism based on human nature.
+- Waltz (*Theory of International Politics*, 1979): structural realism based on the system's anarchy.
+- Keohane: institutions reduce uncertainty and enable cooperation.
+- Wendt (1992): "Anarchy is what states make of it."
+- Azerbaijan's foreign policy balances relations with neighbours and great powers; it joined the Non-Aligned Movement in 2011 and chaired it from 2019 to January 2024.
+# Exam traps and nuances
+- Realism doesn't say states always fight; it says they must rely on themselves for security.
+- The UN Security Council has 5 permanent members with veto power (USA, UK, France, Russia, China) and 10 elected members.
+- Don't mix up liberalism in IR with liberal economic or domestic political ideology.
+# Check yourself
+- Explain the Cold War using realism and then constructivism.
+- What is the security dilemma? Give an example.
+- Why might small states prefer international institutions?
+## cards
+What does "anarchy" mean in IR? :: The absence of a central authority above sovereign states.
+When was the Peace of Westphalia? :: 1648.
+Core claim of realism? :: States are the main actors and seek power and security in an anarchic system.
+Core claim of liberalism in IR? :: Institutions, trade and democracy can make cooperation and peace more likely.
+What is constructivism? :: An approach holding that identities, norms and interests are socially constructed.
+What is the security dilemma? :: Measures one state takes for its security make others feel threatened, leading to arms races.
+Who coined "soft power"? :: Joseph Nye.
+Who wrote Theory of International Politics (1979)? :: Kenneth Waltz.
+Permanent members of the UN Security Council? :: USA, UK, France, Russia and China.
+What is collective security? :: An arrangement where an attack on one member is treated as an attack on all.
+## quiz
+"Anarchy is what states make of it" belongs to? | Waltz | Morgenthau | *Wendt | Keohane || Alexander Wendt, a constructivist (1992).
+Which theory stresses institutions enabling cooperation? | Classical realism | *Neoliberal institutionalism | Marxism | Mercantilism || Keohane and others argue institutions reduce uncertainty.
+The modern sovereign state system is traced to? | Congress of Vienna | *Peace of Westphalia | Treaty of Versailles | UN Charter || Westphalia, 1648.
+Cultural attraction as influence is? | Hard power | *Soft power | Smart sanctions | Deterrence || Nye's term for power through attraction.
+How many permanent members does the UN Security Council have? | 3 | *5 | 10 | 15 || The P5 hold vetoes.
+Waltz's structural realism explains conflict mainly by? | Human nature | *The anarchic structure of the system | Domestic politics | Economics || Neorealism focuses on the system level.
+
+@@ World History since 1900
+## guide
+# Topics in study order
+1. The world in 1900: empires and industrial powers
+2. The First World War (1914-1918)
+3. Revolutions and the peace settlements: 1917, Versailles, League of Nations
+4. The South Caucasus 1918-1920 and Sovietisation
+5. The interwar years and the rise of totalitarian regimes
+6. The Second World War (1939-1945)
+7. The Cold War and decolonisation
+8. The collapse of the USSR (1991) and new independent states
+9. Globalisation, the EU and the 1990s-2000s
+10. The 21st century: terrorism, financial crisis, rising powers
+# Core concepts
+- The 20th century saw the fall of empires, two world wars, the Cold War and the spread of nation-states.
+- WWI's causes are often summarised as militarism, alliances, imperialism and nationalism, triggered by Sarajevo (1914).
+- WWII began in Europe with Germany's invasion of Poland (1 September 1939) and ended in 1945; the UN was founded in 1945.
+- The Cold War was a US-Soviet rivalry fought through ideology, arms races and proxy wars, without direct war between them.
+- The USSR dissolved in December 1991; Azerbaijan restored independence on 18 October 1991.
+# Key terms, formulas and models
+- **Treaty of Versailles (1919)**: harsh peace with Germany; seen as contributing to later instability.
+- **Totalitarianism**: regimes seeking total control (Nazi Germany, Stalin's USSR).
+- **Containment, Truman Doctrine (1947), Marshall Plan**: US Cold War policies.
+- **Decolonisation**: independence of colonies in Asia and Africa after 1945.
+- **Détente**: easing of Cold War tensions in the 1970s.
+# Theories, cases and evidence
+- Baku was a crucial oil source; control of it mattered in both world wars (e.g. Germany's 1942 Caucasus campaign aimed at it).
+- The Cuban Missile Crisis (1962) was the closest the superpowers came to nuclear war.
+- 20 January 1990: Soviet troops killed civilians in Baku ("Black January"), strengthening the independence movement.
+- 9/11 (2001) and the 2008 financial crisis reshaped security and economic policy.
+# Exam traps and nuances
+- The Russian Revolutions of 1917 were two: February (fall of the tsar) and October (Bolshevik takeover).
+- The Cold War "ended" through several steps: 1989 (Berlin Wall), 1990 (German reunification), 1991 (USSR collapse).
+- Avoid single-cause explanations of the world wars.
+# Check yourself
+- Assess the main long-term and short-term causes of WWI.
+- Why did the USSR collapse in 1991?
+- How did oil make the Caucasus important in the 20th century?
+## cards
+What event triggered WWI? :: The assassination of Archduke Franz Ferdinand in Sarajevo on 28 June 1914.
+When was the Treaty of Versailles signed? :: 1919.
+When did WWII begin in Europe? :: 1 September 1939, with Germany's invasion of Poland.
+When was the UN founded? :: 1945.
+What was the Truman Doctrine (1947)? :: A US pledge to support countries resisting communism (containment).
+What was the Cuban Missile Crisis? :: A 1962 US-Soviet standoff over Soviet missiles in Cuba, the closest to nuclear war.
+When did the Berlin Wall fall? :: 9 November 1989.
+When did the USSR dissolve? :: December 1991.
+What was Black January? :: The killing of civilians in Baku by Soviet troops on 20 January 1990.
+What was détente? :: The easing of Cold War tensions in the 1970s.
+## quiz
+The Bolsheviks took power in? | February 1917 | *October 1917 | 1905 | 1921 || The October Revolution of 1917.
+The Marshall Plan aimed to? | Arm the USSR | *Rebuild Western Europe's economies | Create NATO | Divide Germany || US aid from 1948 for European recovery.
+Germany's 1942 Caucasus offensive targeted? | Moscow | *Baku's oil | Leningrad | Kyiv || Oil was vital for the war effort.
+Which crisis took place in 1962? | Berlin Blockade | *Cuban Missile Crisis | Korean War | Suez Crisis || October 1962.
+Azerbaijan restored independence on? | 28 May 1918 | *18 October 1991 | 20 January 1990 | 26 December 1991 || The Constitutional Act on State Independence.
+The League of Nations was created after? | WWII | *WWI | The Cold War | The Napoleonic Wars || It was set up by the 1919 peace settlement.
+
+@@ Political Theory
+## guide
+# Topics in study order
+1. What political theory is: normative and empirical questions
+2. Plato and Aristotle
+3. Machiavelli and political realism
+4. Social contract: Hobbes, Locke, Rousseau
+5. Liberalism: Mill and rights
+6. Conservatism: Burke
+7. Socialism and Marx
+8. Democracy: theories and models
+9. Justice: Rawls and Nozick
+10. Contemporary debates: nationalism, multiculturalism, feminism
+# Core concepts
+- Political theory asks normative questions: what makes power legitimate, what justice requires, how to balance liberty and equality.
+- Social contract theorists ground government in the consent of the governed.
+- Liberalism stresses individual rights and limited government; socialism stresses equality and collective ownership.
+- Democracy can be **direct** or **representative**, and **procedural** or **substantive**.
+- Rawls's theory of justice and Nozick's libertarianism mark a key modern debate.
+# Key terms, formulas and models
+- **Legitimacy**: the rightful authority to rule, accepted by the governed.
+- **Hobbes**: life in the state of nature is "solitary, poor, nasty, brutish, and short"; people accept a strong sovereign.
+- **Locke**: natural rights to life, liberty and property; a right to resist tyrannical government.
+- **Rousseau**: the "general will" as the basis of legitimate law.
+- **Mill's harm principle**: power may only be used against an individual to prevent harm to others.
+- **Rawls**: the "veil of ignorance" and the difference principle (inequalities must benefit the least advantaged).
+# Theories, cases and evidence
+- Plato's *Republic* argued for rule by philosopher-kings; Aristotle classified constitutions by who rules and in whose interest.
+- Machiavelli's *The Prince* (1532) separated politics from conventional morality.
+- Burke defended tradition and gradual change against the French Revolution's radicalism.
+- Marx saw history as class struggle and predicted the end of capitalism.
+# Exam traps and nuances
+- Hobbes and Locke both use a social contract but reach very different views of government.
+- Negative liberty (freedom from interference) vs positive liberty (freedom to achieve self-mastery; Isaiah Berlin).
+- Nozick criticises redistribution as violating rights to holdings acquired justly.
+# Check yourself
+- Compare Hobbes and Locke on the state of nature and the right to rebel.
+- Explain Rawls's veil of ignorance and the difference principle.
+- Apply Mill's harm principle to a debate on smoking bans.
+## cards
+What is Mill's harm principle? :: Power may be used against an individual only to prevent harm to others.
+What is Rawls's veil of ignorance? :: A thought experiment where people choose principles of justice without knowing their own place in society.
+What is the difference principle? :: Inequalities are just only if they benefit the least advantaged.
+How did Hobbes describe life in the state of nature? :: "Solitary, poor, nasty, brutish, and short."
+Locke's natural rights? :: Life, liberty and property.
+What is Rousseau's general will? :: The collective will aimed at the common good, the basis of legitimate law.
+Who wrote The Prince? :: Niccolò Machiavelli (published 1532).
+Negative vs positive liberty? :: Negative liberty is freedom from interference; positive liberty is the capacity for self-mastery.
+Who defended tradition against the French Revolution? :: Edmund Burke.
+What is legitimacy? :: The rightful authority to rule, accepted by those governed.
+## quiz
+Who argued for a right to resist tyrannical rulers? | Hobbes | *Locke | Machiavelli | Plato || Locke allowed revolution when government violates natural rights.
+The "veil of ignorance" belongs to? | Nozick | *Rawls | Mill | Burke || A Theory of Justice (1971).
+Which thinker is linked to the general will? | Locke | Hobbes | *Rousseau | Marx || The Social Contract (1762).
+Mill's harm principle limits? | Free trade | *State interference in individual liberty | Elections | Taxation only || Only harm to others justifies coercion.
+Who criticised redistribution as violating property rights? | Rawls | Marx | *Nozick | Rousseau || Anarchy, State, and Utopia (1974).
+Negative and positive liberty were famously distinguished by? | Hobbes | *Isaiah Berlin | Aristotle | Machiavelli || "Two Concepts of Liberty" (1958).
+
+@@ Foreign Language I
+## guide
+# Topics in study order
+1. Levels and goals: the CEFR scale (A1-C2)
+2. Pronunciation and sound system
+3. Core grammar: present tenses and word order
+4. Everyday vocabulary and high-frequency words
+5. Past tenses and telling stories
+6. Future forms and plans
+7. Reading strategies for short texts
+8. Listening strategies
+9. Writing short emails and paragraphs
+10. Speaking: introductions, opinions and discussion
+# Core concepts
+- Most first-year university language courses aim at moving from about **A2 to B1** on the CEFR scale.
+- The most frequent 1,000-2,000 words cover most of everyday speech, so learn them first.
+- **Spaced repetition** (reviewing words just before you forget them) beats cramming.
+- Practise all four skills: reading, listening, writing and speaking.
+- Mistakes are normal; fluency grows by using the language regularly.
+# Key terms, formulas and models
+- **CEFR**: Common European Framework of Reference: A1-A2 basic, B1-B2 independent, C1-C2 proficient.
+- **Collocation**: words that naturally go together ("make a decision", not "do a decision").
+- **Skimming**: reading quickly for the main idea; **scanning**: searching for specific information.
+- **Active vs passive vocabulary**: words you can use vs words you only recognise.
+- **Shadowing**: repeating audio straight after the speaker to improve pronunciation.
+# Theories, cases and evidence
+- Krashen's input hypothesis: we acquire language from understandable input slightly above our level (i + 1).
+- The testing effect: practising recall (flashcards, quizzes) improves memory more than re-reading.
+- Short daily practice (15-30 minutes) is more effective than one long session a week.
+# Exam traps and nuances
+- Learn verbs with their patterns and prepositions, not alone.
+- False friends look similar to words in your language but mean something different.
+- In writing tasks, answer every part of the question and stay within the word limit.
+# Check yourself
+- Write a 100-word email introducing yourself to a new classmate.
+- List 10 collocations with "make" and "do" (or their equivalents in your language).
+- Skim a short news article and summarise it in two sentences.
+## cards
+What does CEFR stand for? :: Common European Framework of Reference for Languages.
+What are the CEFR levels? :: A1, A2 (basic), B1, B2 (independent), C1, C2 (proficient).
+What is spaced repetition? :: Reviewing material at increasing intervals, just before you would forget it.
+Skimming vs scanning? :: Skimming finds the main idea; scanning searches for specific details.
+What is a collocation? :: Words that naturally occur together, like "make a decision".
+What is a false friend? :: A word that looks like one in your language but has a different meaning.
+What is Krashen's input hypothesis? :: Language is acquired through understandable input slightly above the learner's level (i + 1).
+What is shadowing? :: Repeating audio immediately after the speaker to improve pronunciation and rhythm.
+Active vs passive vocabulary? :: Active words you can use; passive words you only recognise.
+What is the testing effect? :: Practising recall improves long-term memory more than re-reading.
+## quiz
+Which CEFR level is "independent user"? | A2 | *B1 | C2 | A1 || B1 and B2 are independent user levels.
+Reading quickly to get the main idea is? | Scanning | *Skimming | Shadowing | Translating || Skimming focuses on the gist.
+Which study method is most effective for vocabulary? | Re-reading lists | *Spaced repetition with recall | Copying words once | Highlighting || Retrieval practice at intervals improves retention.
+Which is a correct English collocation? | Do a decision | *Make a decision | Take a decision mistake | Make homework || "Make a decision" is the natural collocation.
+Krashen's "i + 1" refers to? | Grammar drills | *Input slightly above current level | Speaking only | Translation || Comprehensible input drives acquisition.
+For a writing exam, it's most important to? | Write as much as possible | *Answer every part within the word limit | Use only simple words | Ignore the task || Task achievement is usually scored first.

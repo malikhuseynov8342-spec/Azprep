@@ -1,0 +1,391 @@
+@@ Introduction to Law
+## guide
+# Topics in study order
+1. What law is: rules, morality and social norms
+2. Functions of law in society
+3. Legal systems of the world: civil law, common law, religious and mixed systems
+4. Sources of law: constitution, statutes, regulations, custom, case law, treaties
+5. Public law and private law; branches of law
+6. Legal norms: structure and types
+7. Legal relations: subjects, objects and content
+8. Legal capacity and capacity to act
+9. Offences and legal liability
+10. The court system and the legal professions
+# Core concepts
+- Law is a system of binding rules made or recognised by the state and enforced by state power.
+- Law differs from morality: it is formal, written (usually) and backed by sanctions.
+- Azerbaijan belongs to the **civil law (Romano-Germanic) family**: codified statutes are the main source of law.
+- In common law systems (England, USA), judicial precedent is a primary source.
+- Legal relations arise from **legal facts**: events (birth, death) and actions (contracts, offences).
+# Key terms, formulas and models
+- **Legal norm**: a general binding rule; classic structure is **hypothesis** (conditions), **disposition** (the rule), **sanction** (consequence).
+- **Legal capacity**: ability to have rights and duties (from birth); **capacity to act**: ability to exercise them by one's own acts (usually full at 18).
+- **Public law**: relations involving the state (constitutional, administrative, criminal law); **private law**: relations between equal parties (civil, family law).
+- **Legal liability**: criminal, administrative, civil and disciplinary.
+- **Hierarchy of norms**: the constitution is supreme; laws and regulations must conform to it.
+# Theories, cases and evidence
+- Natural law theory: law should reflect universal moral principles.
+- Legal positivism (Austin, Hart, Kelsen): law is what is validly enacted, separate from morality.
+- Kelsen's "pyramid" places the constitution at the top of the legal order.
+# Exam traps and nuances
+- Legal capacity and capacity to act are not the same thing.
+- Precedent exists in civil law countries too, but mainly as guidance from higher courts, not as the primary binding source.
+- An offence needs a wrongful act, guilt, harm and a causal link; missing one element can remove liability.
+# Check yourself
+- Compare civil law and common law systems using one example.
+- Break a legal norm of your choice into hypothesis, disposition and sanction.
+- Why is the constitution at the top of the hierarchy of norms?
+## cards
+What is a legal norm? :: A general, binding rule of conduct made or recognised by the state and backed by state enforcement.
+Name the three parts of a classic legal norm. :: Hypothesis, disposition and sanction.
+Which legal family does Azerbaijan belong to? :: The civil law (Romano-Germanic) family.
+Main source of law in common law systems? :: Judicial precedent (case law), alongside statutes.
+Legal capacity vs capacity to act? :: Legal capacity is the ability to have rights and duties; capacity to act is the ability to exercise them by one's own actions.
+Give examples of public law. :: Constitutional, administrative, criminal and tax law.
+Give examples of private law. :: Civil law, family law and commercial law.
+What is a legal fact? :: An event or action that creates, changes or ends a legal relationship.
+Name four types of legal liability. :: Criminal, administrative, civil and disciplinary.
+What does legal positivism claim? :: Law is what is validly enacted by the proper authority, separate from moral judgment.
+## quiz
+Which source of law has the highest legal force? | Statute | Regulation | *Constitution | Custom || All other norms must conform to the constitution.
+In which legal family is precedent a primary source? | Civil law | *Common law | Religious law | Customary law || Common law systems treat higher court decisions as binding precedent.
+Criminal law belongs to? | Private law | *Public law | International private law | Family law || It governs the relationship between the state and offenders.
+A death is an example of? | A legal action | *A legal event | A legal norm | A sanction || Events happen independently of human will.
+Who is associated with the "pyramid" of legal norms? | Hobbes | *Kelsen | Rousseau | Locke || Kelsen's pure theory of law places the basic norm and constitution at the top.
+The part of a norm that states the consequence of breaking it is the? | Hypothesis | Disposition | *Sanction | Preamble || The sanction defines the consequence of a breach.
+
+@@ Theory of State and Law
+## guide
+# Topics in study order
+1. Subject and methods of the theory of state and law
+2. Origin of the state: main theories
+3. The concept and features of the state
+4. Functions of the state
+5. Forms of the state: form of government, territorial structure, political regime
+6. The state mechanism and separation of powers
+7. Rule of law (law-governed state) and civil society
+8. The concept and essence of law
+9. Law-making, systematisation and interpretation of law
+10. Legal consciousness, lawful behaviour and offences
+# Core concepts
+- The state has **territory, population, public authority, sovereignty** and the power to tax and make law.
+- The **form of the state** has three parts: form of government (monarchy, republic), territorial structure (unitary, federal), and political regime (democratic, authoritarian, totalitarian).
+- Separation of powers divides **legislative, executive and judicial** power so each checks the others.
+- The rule of law means everyone, including the state, is bound by law, with independent courts and protected rights.
+- Laws must be interpreted: literal, systematic, historical and purposive (teleological) methods.
+# Key terms, formulas and models
+- **Sovereignty**: supreme authority inside the country and independence outside it.
+- **Presidential vs parliamentary republic**: whether the government is formed and controlled mainly by the president or by parliament.
+- **Unitary state** (single centre, e.g. Azerbaijan, France) vs **federation** (constituent states with own powers, e.g. Germany, USA).
+- **Systematisation**: incorporation (collecting laws), consolidation (merging), codification (creating a code).
+- **Analogy of law / analogy of statute**: filling gaps by applying similar rules or general principles.
+# Theories, cases and evidence
+- Theological theory (divine origin), patriarchal theory (from the family), social contract theory (Hobbes, Locke, Rousseau), class theory (Marx and Engels), violence theory.
+- Montesquieu, *The Spirit of the Laws* (1748), developed the classic separation of powers.
+- Max Weber: the state holds the monopoly on the legitimate use of physical force.
+# Exam traps and nuances
+- Political regime is about *how* power is exercised, not *who* holds it.
+- A constitutional monarchy can be democratic; a republic can be authoritarian.
+- Interpretation explains a norm; it does not create a new one.
+# Check yourself
+- Compare Hobbes's and Locke's social contract theories.
+- Classify the form of a state you know on all three elements.
+- Explain three methods of legal interpretation with examples.
+## cards
+Name the core features of a state. :: Territory, population, public authority, sovereignty, law-making and taxation.
+Three elements of the form of the state? :: Form of government, territorial structure and political regime.
+Who developed the classic separation of powers? :: Montesquieu, in The Spirit of the Laws (1748).
+What is sovereignty? :: Supreme authority within the state and independence in external relations.
+Unitary state vs federation? :: A unitary state has one centre of power; a federation has constituent states with their own constitutional powers.
+What is codification? :: Systematisation by creating a new, unified code that replaces scattered norms.
+Name four social contract thinkers or theories. :: Hobbes, Locke and Rousseau (social contract); compare with theological, patriarchal and class theories.
+What did Max Weber say defines the state? :: Its monopoly on the legitimate use of physical force within a territory.
+What is teleological interpretation? :: Interpreting a norm according to its purpose.
+What is the rule of law? :: A system where everyone, including the state, is bound by law, enforced by independent courts.
+## quiz
+Which element of the state's form describes how power is exercised? | Form of government | Territorial structure | *Political regime | Sovereignty || The regime describes the methods of exercising power.
+Germany is an example of? | A unitary state | *A federation | A confederation | An absolute monarchy || Germany is made up of federal states (Länder).
+Who wrote Leviathan (1651)? | Locke | Rousseau | *Hobbes | Montesquieu || Hobbes argued for a strong sovereign to escape the "war of all against all".
+Creating a single new code from many laws is called? | Incorporation | Consolidation | *Codification | Interpretation || Codification produces a new systematic act.
+Which theory sees the state as a tool of the ruling class? | Theological | Patriarchal | *Marxist class theory | Organic theory || Marx and Engels viewed the state as an instrument of class domination.
+Judicial power is mainly exercised by? | Parliament | The president | *Courts | Ministries || Courts resolve disputes and apply the law.
+
+@@ Constitutional Law
+## guide
+# Topics in study order
+1. Concept, sources and subject of constitutional law
+2. The constitution: functions, adoption and amendment
+3. History of Azerbaijani constitutions
+4. Foundations of the constitutional order
+5. Fundamental rights and freedoms, and their limits
+6. Citizenship
+7. The head of state
+8. The legislature (Milli Majlis)
+9. The executive power
+10. The judiciary and constitutional review
+# Core concepts
+- Constitutional law governs the organisation of state power and the relationship between the individual and the state.
+- The constitution has the **highest legal force** and direct effect; other laws must not contradict it.
+- The Constitution of the Republic of Azerbaijan was adopted by **referendum on 12 November 1995** and later amended by referendums (2002, 2009, 2016).
+- Azerbaijan is a unitary, democratic, secular republic; power is divided into legislative, executive and judicial branches.
+- **Constitutional review** (checking laws against the constitution) is carried out by a Constitutional Court.
+# Key terms, formulas and models
+- **Rigid vs flexible constitution**: whether amendment needs a special procedure (rigid) or ordinary law-making (flexible).
+- **Written vs unwritten constitution**: most states have a single written text; the UK's is uncodified.
+- **Negative rights** (freedom from state interference) and **positive rights** (claims to state action, like education).
+- **Proportionality test**: a restriction of rights must have a legitimate aim and be suitable, necessary and balanced.
+- **Milli Majlis**: the unicameral national parliament of Azerbaijan.
+# Theories, cases and evidence
+- *Marbury v. Madison* (USA, 1803) established judicial review by courts.
+- Kelsen designed the first specialised constitutional court (Austria, 1920), the model used in much of Europe.
+- The European Convention on Human Rights binds Council of Europe members, including Azerbaijan (member since 2001).
+# Exam traps and nuances
+- Not every right is absolute: the ban on torture is absolute, while freedom of expression can be lawfully limited.
+- Constitutional review can be abstract (before or without a case) or concrete (arising in a case).
+- Learn the exact amendment procedure and who can initiate it; exams often ask about it.
+# Check yourself
+- Why is a rigid constitution useful for protecting rights?
+- Apply the proportionality test to a restriction on public gatherings.
+- Compare the American and European models of constitutional review.
+## cards
+When was the current Constitution of Azerbaijan adopted? :: By referendum on 12 November 1995.
+In which years was it amended by referendum? :: 2002, 2009 and 2016.
+What is the Milli Majlis? :: The unicameral parliament of the Republic of Azerbaijan.
+What is a rigid constitution? :: One that can be amended only through a special, harder procedure than ordinary laws.
+Which case established judicial review in the USA? :: Marbury v. Madison (1803).
+Who designed the first specialised constitutional court? :: Hans Kelsen, for Austria in 1920.
+Name the stages of the proportionality test. :: Legitimate aim, suitability, necessity and balancing (proportionality in the strict sense).
+Negative vs positive rights? :: Negative rights protect against state interference; positive rights require state action.
+Give an absolute right. :: The prohibition of torture and inhuman or degrading treatment.
+Since when has Azerbaijan been a member of the Council of Europe? :: 2001.
+## quiz
+Constitutional review in Azerbaijan is mainly carried out by? | The Supreme Court | *The Constitutional Court | The Milli Majlis | The Ombudsman || The Constitutional Court checks whether laws conform to the Constitution.
+Which country has an uncodified constitution? | France | Germany | *United Kingdom | USA || The UK's constitution is found in statutes, conventions and case law.
+A restriction on a right that goes further than needed fails which test? | Legality | *Necessity | Publicity | Territoriality || Necessity requires the least restrictive effective measure.
+The right to education is typically classed as? | A negative right | *A positive right | A political right only | Not a right || It requires the state to provide or organise education.
+Which right is absolute under the ECHR? | Freedom of expression | Freedom of assembly | *Prohibition of torture | Right to property || Article 3 allows no exceptions.
+The European model of constitutional review is linked to? | Montesquieu | *Kelsen | Marshall | Rousseau || Kelsen proposed a specialised constitutional court.
+
+@@ Roman Law
+## guide
+# Topics in study order
+1. Periods of Roman law and its sources
+2. The Twelve Tables and the role of the praetor
+3. Justinian's Corpus Juris Civilis
+4. Roman civil procedure: legis actiones, formulary and cognitio
+5. Persons: status libertatis, civitatis, familiae
+6. Family law: paterfamilias, marriage and guardianship
+7. Things and property: possession and ownership
+8. Obligations: contracts and delicts
+9. Succession: wills and intestacy
+10. Reception of Roman law in modern Europe
+# Core concepts
+- Roman law is the foundation of the civil law tradition, including Azerbaijan's civil code concepts.
+- Law developed from strict formal rules (ius civile) to flexible rules for everyone (ius gentium), largely through the **praetor's edicts**.
+- Justinian's codification (6th century AD) preserved Roman law for later Europe.
+- Romans clearly separated **possession** (factual control) from **ownership** (legal right).
+- Obligations arise mainly from **contracts** and **delicts**.
+# Key terms, formulas and models
+- **Twelve Tables** (c. 451-450 BC): the first written Roman law.
+- **Corpus Juris Civilis**: Institutes (textbook), Digest/Pandects (jurists' writings), Code (imperial laws), Novels (new laws).
+- **Paterfamilias**: the male head of the family with power over its members and property.
+- **Dominium**: full ownership; **usus, fructus, abusus**: rights to use, take fruits and dispose.
+- **Contract types**: real (re), verbal (verbis), literal (litteris), consensual (consensu: sale, hire, partnership, mandate).
+# Theories, cases and evidence
+- Gaius's *Institutes* (2nd century AD) divided law into persons, things and actions, a model still used by codes.
+- The 19th-century German Pandectists rebuilt Roman law into the system behind the German Civil Code (BGB).
+- Many maxims survive: *pacta sunt servanda* (agreements must be kept), *nemo plus iuris* (no one transfers more rights than he has).
+# Exam traps and nuances
+- Ius civile applied to citizens; ius gentium to relations with foreigners and became general.
+- The Digest collects jurists' opinions, not imperial laws (that is the Code).
+- Possession can be protected even without ownership (possessory interdicts).
+# Check yourself
+- Name the four parts of the Corpus Juris Civilis and what each contains.
+- Distinguish possession and ownership with an example.
+- List the four consensual contracts and why they mattered for trade.
+## cards
+When were the Twelve Tables written? :: About 451-450 BC.
+Who ordered the Corpus Juris Civilis? :: Emperor Justinian, in the 6th century AD.
+Four parts of the Corpus Juris Civilis? :: Institutes, Digest (Pandects), Code and Novels.
+What is the paterfamilias? :: The male head of a Roman family, with authority over its members and property.
+Possession vs ownership? :: Possession is factual control of a thing; ownership is the full legal right to it.
+What does pacta sunt servanda mean? :: Agreements must be kept.
+Name the four consensual contracts. :: Sale (emptio venditio), hire (locatio conductio), partnership (societas) and mandate (mandatum).
+Ius civile vs ius gentium? :: Ius civile applied to Roman citizens; ius gentium applied to foreigners and became general law.
+Who wrote the Institutes used as a model by Justinian? :: Gaius (2nd century AD).
+What three powers make up ownership? :: Use (usus), enjoyment of fruits (fructus) and disposal (abusus).
+## quiz
+Which part of Justinian's codification collects jurists' writings? | Institutes | *Digest | Code | Novels || The Digest (Pandects) excerpts classical jurists.
+Which official developed Roman law through edicts? | Consul | *Praetor | Censor | Tribune || The praetor's edicts adapted law to new situations.
+Sale was which kind of contract? | Real | Verbal | Literal | *Consensual || It was formed by agreement alone.
+Which maxim means no one can transfer more rights than he has? | Pacta sunt servanda | *Nemo plus iuris | Res judicata | Lex posterior || Nemo plus iuris ad alium transferre potest quam ipse habet.
+The German BGB drew most heavily on? | English common law | *Roman law via the Pandectists | Canon law alone | Customary law || The Pandectists systematised Roman law.
+Factual control over a thing is called? | Dominium | *Possession | Servitude | Usufruct || Possession is protected separately from ownership.
+
+@@ History of State and Law
+## guide
+# Topics in study order
+1. Method and periods of the history of state and law
+2. Ancient Eastern states: Mesopotamia and the Code of Hammurabi
+3. Ancient Greece: Athenian democracy
+4. Ancient Rome: republic and empire
+5. Medieval Europe: feudalism, Magna Carta and early parliaments
+6. Islamic law and medieval states in the region
+7. States on the territory of Azerbaijan: from Caucasian Albania to the khanates
+8. Bourgeois revolutions: England, USA, France
+9. The Azerbaijan Democratic Republic (1918-1920)
+10. Soviet period and restoration of independence (1991)
+# Core concepts
+- State and law develop together with society, economy and ideas.
+- Early law codes fixed punishments and status differences in writing (Hammurabi, c. 1750 BC).
+- Constitutional government grew from limits on rulers: Magna Carta (1215), English Bill of Rights (1689), US Constitution (1787).
+- The French Declaration of the Rights of Man and of the Citizen (1789) set out universal rights.
+- The **Azerbaijan Democratic Republic** (founded 28 May 1918) was the first parliamentary republic in the Muslim East and gave women the vote in 1918-1919.
+# Key terms, formulas and models
+- **Lex talionis**: "an eye for an eye", proportional retaliation, seen in Hammurabi's code.
+- **Feudalism**: land held in exchange for loyalty and service.
+- **Habeas corpus**: protection against unlawful detention (English Act of 1679).
+- **Separation of church and state**, secularism.
+- **Restoration of independence**: Azerbaijan's Constitutional Act on State Independence of 18 October 1991.
+# Theories, cases and evidence
+- Cleisthenes's reforms (508 BC) are seen as the start of Athenian democracy.
+- Napoleon's Civil Code (1804) became the model for civil law codes worldwide.
+- ADR was ended by the Red Army in April 1920 and the Azerbaijan SSR was established.
+# Exam traps and nuances
+- Magna Carta limited the king's power for barons; it was not a modern democracy.
+- Distinguish declarations (statements of principles) from constitutions (organise power).
+- Keep dates for Azerbaijani state history precise: 1918, 1920, 1991, 1995.
+# Check yourself
+- Explain why the ADR is significant in legal history.
+- Compare the English, American and French paths to constitutional government.
+- What features of Hammurabi's code show social inequality?
+## cards
+When was the Code of Hammurabi created? :: About 1750 BC, in Babylon.
+What is lex talionis? :: The principle of proportional retaliation, "an eye for an eye".
+When was Magna Carta signed? :: 1215.
+When was the Azerbaijan Democratic Republic founded? :: 28 May 1918.
+Why is the ADR historically notable? :: It was the first parliamentary democratic republic in the Muslim East and gave women the right to vote.
+When did the ADR fall? :: April 1920, after the Red Army invasion.
+When did Azerbaijan restore independence? :: The Constitutional Act on State Independence was adopted on 18 October 1991.
+What did the Habeas Corpus Act (1679) protect? :: Freedom from unlawful detention.
+Which code of 1804 became a global model? :: The French Civil Code (Napoleonic Code).
+Which document of 1789 proclaimed universal rights? :: The Declaration of the Rights of Man and of the Citizen.
+## quiz
+Which document limited English royal power in 1215? | Bill of Rights | *Magna Carta | Habeas Corpus Act | Petition of Right || Magna Carta set limits on the king.
+The ADR existed from? | 1905-1907 | *1918-1920 | 1920-1922 | 1991-1995 || It was proclaimed in May 1918 and fell in April 1920.
+Which code is based on proportional retaliation? | Napoleonic Code | *Code of Hammurabi | Twelve Tables | Justinian's Code || Hammurabi's code uses lex talionis.
+The US Constitution was adopted in? | 1776 | *1787 | 1789 | 1803 || It was signed in 1787 and took effect in 1789.
+Azerbaijan's Constitutional Act on State Independence was adopted on? | 28 May 1918 | *18 October 1991 | 12 November 1995 | 20 January 1990 || The Act restored state independence in 1991.
+Which reformer is linked to the beginning of Athenian democracy? | Solon | *Cleisthenes | Pericles | Draco || Cleisthenes's reforms in 508 BC reorganised citizens into demes.
+
+@@ Legal Writing and Research
+## guide
+# Topics in study order
+1. Types of legal writing: memos, opinions, briefs, letters
+2. Plain legal English and clarity
+3. Finding the law: primary and secondary sources
+4. Searching legislation and case law databases
+5. Reading and briefing a court decision
+6. The IRAC method of legal analysis
+7. Citation and referencing
+8. Structuring a legal memo
+9. Drafting contracts and clauses
+10. Editing, proofreading and avoiding plagiarism
+# Core concepts
+- Good legal writing is **clear, precise, concise and well organised**.
+- Primary sources state the law (constitution, statutes, cases); secondary sources explain it (textbooks, commentaries, articles).
+- Always check that a law is **current** (amendments, repeal) before relying on it.
+- Legal analysis applies rules to facts in a logical, transparent way.
+- Every claim about the law needs a source.
+# Key terms, formulas and models
+- **IRAC**: Issue, Rule, Application, Conclusion (variants: CREAC, IRAAC).
+- **Case brief**: facts, procedural history, issue, holding, reasoning, outcome.
+- **Ratio decidendi**: the legal reasoning necessary for the decision; **obiter dicta**: remarks not essential to it.
+- **Memo structure**: question presented, short answer, facts, discussion, conclusion.
+- **Shall / may / must**: obligation vs permission; be consistent in contracts.
+# Theories, cases and evidence
+- Plain language movements argue that legal texts should be understandable to non-lawyers.
+- Legal research usually moves from secondary sources (overview) to primary sources (authority).
+- Many national legislation databases are free online; Azerbaijan publishes legal acts officially in its unified legal database (e-qanun.az).
+# Exam traps and nuances
+- Don't confuse the holding with the facts or the court's general comments.
+- Avoid ambiguous words like "reasonable" in contracts unless intended and defined.
+- Paraphrasing without citing is still plagiarism.
+# Check yourself
+- Write an IRAC analysis for a simple contract dispute.
+- Brief a court decision you have read using the six headings.
+- Rewrite a long legal sentence into plain English without changing its meaning.
+## cards
+What does IRAC stand for? :: Issue, Rule, Application, Conclusion.
+Primary vs secondary legal sources? :: Primary sources are the law itself (constitution, statutes, cases); secondary sources explain it (textbooks, articles).
+What is ratio decidendi? :: The legal reasoning necessary for a court's decision.
+What is obiter dicta? :: Remarks by a judge that are not essential to the decision.
+Parts of a case brief? :: Facts, procedural history, issue, holding, reasoning and outcome.
+Standard parts of a legal memo? :: Question presented, short answer, facts, discussion and conclusion.
+What does "shall" usually express in a contract? :: A mandatory obligation.
+What should you always check before relying on a statute? :: That it is current and has not been amended or repealed.
+What are the qualities of good legal writing? :: Clarity, precision, conciseness and logical organisation.
+Where are Azerbaijani legal acts published online? :: In the official unified legal database, e-qanun.az.
+## quiz
+Which part of IRAC applies the law to the facts? | Issue | Rule | *Application | Conclusion || Application connects the rule to the specific facts.
+A textbook on contract law is? | A primary source | *A secondary source | Binding precedent | A statute || It explains the law but is not law itself.
+The binding part of a precedent is the? | Obiter dicta | *Ratio decidendi | Headnote | Dissent || The ratio is the reasoning necessary for the outcome.
+Which word best expresses permission? | Shall | Must | *May | Will || "May" grants a right or option, not a duty.
+Research usually starts with? | Writing the conclusion | *Secondary sources for an overview | Drafting a contract | Citing obiter || Secondary sources guide you to the relevant primary law.
+Copying ideas from a source without citing is? | Fine if paraphrased | *Plagiarism | A legal memo | Allowed in exams || Ideas need attribution even when reworded.
+
+@@ Logic and Legal Argument
+## guide
+# Topics in study order
+1. What logic is and why lawyers need it
+2. Concepts: definition and classification
+3. Propositions and logical connectives
+4. Deductive reasoning and the syllogism
+5. Inductive reasoning and analogy
+6. Laws of logic: identity, non-contradiction, excluded middle, sufficient reason
+7. Legal syllogism and subsumption
+8. Argument structure: claim, grounds, warrant
+9. Fallacies in legal debate
+10. Persuasive argument and rebuttal
+# Core concepts
+- An argument has **premises** and a **conclusion**; it is valid if the conclusion must follow from the premises.
+- A **sound** argument is valid and has true premises.
+- Lawyers use the **legal syllogism**: rule (major premise) + facts (minor premise) = legal conclusion.
+- Analogy lets courts apply a rule to a similar case; the key is whether the similarities are relevant.
+- Good argument anticipates and answers counter-arguments.
+# Key terms, formulas and models
+- **Deduction**: from general to particular, conclusion certain if valid.
+- **Induction**: from particular cases to a general rule, conclusion probable.
+- **Modus ponens**: if P then Q; P; therefore Q. **Modus tollens**: if P then Q; not Q; therefore not P.
+- **Toulmin model**: claim, grounds (data), warrant, backing, qualifier, rebuttal.
+- **Burden of proof**: who must prove a claim and to what standard.
+# Theories, cases and evidence
+- Aristotle formalised the syllogism ("All men are mortal; Socrates is a man; so Socrates is mortal").
+- Toulmin (1958) built his model from how arguments work in courts.
+- Argumentum a fortiori ("from the stronger"): if a greater thing is forbidden, a lesser one also is (or vice versa).
+# Exam traps and nuances
+- A valid argument can have a false conclusion if a premise is false.
+- **Affirming the consequent** (if P then Q; Q; so P) is a fallacy.
+- Ad hominem attacks the person, not the argument; straw man misrepresents the opponent.
+# Check yourself
+- Turn a criminal law rule into a legal syllogism for a set of facts.
+- Identify the fallacy: "He lost his last case, so his argument is wrong."
+- Build a Toulmin argument for a claim of your choice.
+## cards
+When is an argument valid? :: When the conclusion necessarily follows from the premises.
+When is an argument sound? :: When it is valid and all its premises are true.
+What is a legal syllogism? :: Major premise (legal rule) + minor premise (facts) leading to a legal conclusion.
+Deduction vs induction? :: Deduction goes from general to particular with certainty; induction goes from cases to a probable general rule.
+What is modus tollens? :: If P then Q; not Q; therefore not P.
+What is affirming the consequent? :: The fallacy: if P then Q; Q; therefore P.
+Parts of the Toulmin model? :: Claim, grounds, warrant, backing, qualifier and rebuttal.
+What is an ad hominem fallacy? :: Attacking the person instead of the argument.
+What is a straw man? :: Misrepresenting an opponent's argument to make it easier to attack.
+Name the law of non-contradiction. :: A statement cannot be both true and false at the same time in the same sense.
+## quiz
+"If it rains, the street is wet. The street is wet. So it rained." This is? | Modus ponens | *Affirming the consequent | Modus tollens | A sound argument || The wet street could have other causes.
+In the legal syllogism, the facts are the? | Major premise | *Minor premise | Conclusion | Warrant || The legal rule is the major premise; facts are the minor premise.
+Reasoning from many cases to a general rule is? | Deduction | *Induction | Syllogism | Tautology || Induction generalises from particular observations.
+"The lawyer is young, so his argument is weak" is? | Straw man | *Ad hominem | Slippery slope | False dilemma || It attacks the person, not the argument.
+In Toulmin's model, the link between data and claim is the? | Backing | *Warrant | Qualifier | Rebuttal || The warrant explains why the grounds support the claim.
+An argument is valid but has a false premise. It is? | Sound | *Unsound | Invalid | Inductive || Soundness requires both validity and true premises.

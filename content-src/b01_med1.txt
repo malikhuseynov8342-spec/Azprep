@@ -1,0 +1,388 @@
+@@ Human Anatomy I
+## guide
+# Topics in study order
+1. Anatomical position, planes, directions and body regions
+2. Bones: structure, classification and the axial skeleton
+3. The appendicular skeleton: upper and lower limb bones
+4. Joints: fibrous, cartilaginous and synovial; types of movement
+5. Muscle tissue and the organisation of skeletal muscles
+6. Muscles of the upper limb and the brachial plexus
+7. Muscles of the lower limb and the lumbosacral plexus
+8. Back, thorax wall and abdominal wall
+9. Head and neck: skull, cranial fossae and foramina
+10. Surface anatomy and imaging basics
+# Core concepts
+- Every description assumes the **anatomical position**: standing, face forward, palms forward, feet together.
+- Structure predicts function: bone shape, joint surfaces and muscle attachments explain the movements possible.
+- A muscle acts on the joints it crosses; its action is found from its **origin**, **insertion** and line of pull.
+- Nerves supply muscles in compartments, so one nerve injury produces a recognisable pattern of weakness.
+- The skeleton has 206 bones: **axial** (skull, vertebral column, ribs, sternum) and **appendicular** (limbs and girdles).
+# Key terms, formulas and models
+- **Sagittal / coronal / transverse planes**: divide the body into left-right, front-back and upper-lower parts.
+- **Proximal / distal**: nearer to or further from the limb's attachment to the trunk.
+- **Synovial joint**: joint with a cavity, articular cartilage, synovial membrane and capsule; the most mobile type.
+- **Flexion / extension, abduction / adduction, rotation, circumduction**: the basic movements.
+- **Dermatome / myotome**: skin area / muscle group supplied by one spinal nerve.
+# Theories, cases and evidence
+- **Brachial plexus (C5-T1)** gives the musculocutaneous, axillary, radial, median and ulnar nerves.
+- Erb's palsy (upper trunk, C5-C6) causes the "waiter's tip" posture; Klumpke's palsy (C8-T1) affects the small hand muscles.
+- Fracture of the surgical neck of the humerus risks the axillary nerve; midshaft fracture risks the radial nerve (wrist drop).
+# Exam traps and nuances
+- Pronation and supination happen at the radio-ulnar joints, not the wrist.
+- The anatomical snuffbox contains the radial artery; tenderness there suggests a scaphoid fracture.
+- Learn nerve, artery and action for each muscle group together, not as separate lists.
+# Check yourself
+- Which nerve is at risk in a midshaft humerus fracture, and what sign would you see?
+- Classify the knee and the hip joint, and compare their stability.
+- A patient cannot abduct the arm beyond 15°: which muscles and nerve could be involved?
+## cards
+What is the anatomical position? :: Standing upright, facing forward, arms at the sides with palms forward, feet together.
+Which plane divides the body into left and right parts? :: The sagittal (median) plane.
+How many bones are in the adult skeleton? :: 206.
+Name the three main types of joint by structure. :: Fibrous, cartilaginous and synovial.
+Which spinal roots form the brachial plexus? :: C5 to T1.
+Which nerve is injured in wrist drop? :: The radial nerve.
+Which muscles form the rotator cuff? :: Supraspinatus, infraspinatus, teres minor and subscapularis (SITS).
+What does the axillary nerve supply? :: Deltoid and teres minor, plus skin over the lower deltoid ("regimental badge" area).
+Which bone is commonly fractured after a fall on an outstretched hand, with snuffbox tenderness? :: The scaphoid.
+What is a dermatome? :: An area of skin supplied by the sensory fibres of a single spinal nerve.
+## quiz
+Which movement takes place at the radio-ulnar joints? | Flexion | *Pronation and supination | Abduction | Circumduction || Pronation and supination rotate the radius around the ulna; the wrist does not rotate.
+Which muscle starts arm abduction in the first 15 degrees? | Deltoid | *Supraspinatus | Trapezius | Teres major || Supraspinatus initiates abduction; deltoid takes over afterwards.
+Erb's palsy affects which part of the brachial plexus? | Lower trunk C8-T1 | *Upper trunk C5-C6 | Medial cord | Posterior cord || Upper trunk injury gives the "waiter's tip" posture.
+Which joint type is the most mobile? | Fibrous | Cartilaginous | *Synovial | Syndesmosis || Synovial joints have a cavity and capsule that allow free movement.
+Which term means "further from the trunk"? | Proximal | Medial | *Distal | Superior || Distal describes limb structures further from their attachment.
+Which structure lies in the anatomical snuffbox? | Ulnar artery | *Radial artery | Median nerve | Ulnar nerve || The radial artery crosses the floor of the snuffbox.
+
+@@ Histology and Cell Biology
+## guide
+# Topics in study order
+1. Microscopy and tissue preparation (fixation, H&E and special stains)
+2. The cell membrane and transport
+3. Organelles: nucleus, ER, Golgi, mitochondria, lysosomes, peroxisomes
+4. Cytoskeleton and cell junctions
+5. Cell cycle, mitosis, meiosis and cell death
+6. Epithelial tissue: classification and glands
+7. Connective tissue: cells, fibres and ground substance
+8. Cartilage and bone tissue
+9. Muscle tissue: skeletal, cardiac and smooth
+10. Nervous tissue: neurons and glia
+# Core concepts
+- The body is built from four basic tissues: **epithelial, connective, muscle and nervous**.
+- Epithelium is classified by **number of layers** (simple or stratified) and **shape of the surface cells** (squamous, cuboidal, columnar).
+- Organelles match function: protein-secreting cells have lots of rough ER; steroid-making cells have smooth ER; active cells are rich in mitochondria.
+- Cell junctions seal (tight), anchor (desmosomes, adherens), or connect cytoplasm (gap junctions).
+- **H&E**: haematoxylin stains acidic structures (nuclei) blue-purple; eosin stains basic structures (cytoplasm, collagen) pink.
+# Key terms, formulas and models
+- **Fluid mosaic model**: phospholipid bilayer with mobile proteins and cholesterol.
+- **Apoptosis**: programmed, non-inflammatory cell death; **necrosis**: uncontrolled death with inflammation.
+- **Collagen type I** (bone, tendon), **type II** (hyaline cartilage), **type III** (reticular fibres), **type IV** (basement membrane).
+- **Intercalated discs**: junctions joining cardiac muscle cells (gap junctions plus desmosomes).
+# Theories, cases and evidence
+- Cell cycle: G1, S (DNA replication), G2, M; checkpoints are controlled by cyclins and CDKs, and p53 can stop the cycle.
+- Transitional epithelium (urothelium) stretches in the bladder; pseudostratified ciliated columnar epithelium lines the airways.
+- Myelin is made by **oligodendrocytes** in the CNS and **Schwann cells** in the PNS.
+# Exam traps and nuances
+- Pseudostratified epithelium is a single layer, even though nuclei sit at different heights.
+- Cardiac muscle is striated but involuntary; smooth muscle has no striations.
+- Mitochondria have their own DNA, inherited from the mother.
+# Check yourself
+- Identify the epithelium lining the oesophagus, the small intestine and the alveoli.
+- Compare apoptosis and necrosis in mechanism and consequences.
+- Why does a plasma cell have basophilic cytoplasm on H&E?
+## cards
+Name the four basic tissue types. :: Epithelial, connective, muscle and nervous tissue.
+What does haematoxylin stain? :: Acidic (basophilic) structures such as nuclei and rough ER, blue-purple.
+What epithelium lines the trachea? :: Pseudostratified ciliated columnar epithelium with goblet cells.
+What epithelium lines alveoli and blood vessels? :: Simple squamous epithelium (endothelium in vessels).
+Which organelle makes ATP? :: The mitochondrion, through oxidative phosphorylation.
+Which junction allows ions to pass between cells? :: The gap junction (connexons).
+Which collagen type forms the basement membrane? :: Type IV collagen.
+Which cells make myelin in the CNS? :: Oligodendrocytes.
+What happens in the S phase? :: DNA replication.
+What is apoptosis? :: Programmed cell death without inflammation, with cell shrinkage and apoptotic bodies.
+## quiz
+The epidermis of the skin is which epithelium? | Simple squamous | *Stratified squamous keratinised | Transitional | Simple columnar || Several layers of flat cells with keratin protect against abrasion and water loss.
+Which organelle is most prominent in a cell that secretes proteins? | Smooth ER | *Rough ER | Peroxisome | Lysosome || Ribosomes on the rough ER synthesise proteins for export.
+Which collagen type is found in hyaline cartilage? | Type I | *Type II | Type III | Type IV || Type II collagen is typical of hyaline and elastic cartilage.
+Which muscle type has intercalated discs? | Skeletal | *Cardiac | Smooth | All three || Intercalated discs link cardiac muscle cells electrically and mechanically.
+Which statement about necrosis is correct? | It is always programmed | It causes no inflammation | *It usually triggers inflammation | It only happens in embryos || Necrotic cells burst and release contents that trigger inflammation.
+Myelin in peripheral nerves is formed by? | Oligodendrocytes | Astrocytes | *Schwann cells | Microglia || Schwann cells myelinate peripheral axons.
+
+@@ Medical Biochemistry
+## guide
+# Topics in study order
+1. Water, pH and buffers
+2. Amino acids and protein structure
+3. Enzymes: kinetics, regulation and inhibition
+4. Carbohydrates and glycolysis
+5. Krebs cycle and oxidative phosphorylation
+6. Glycogen metabolism and gluconeogenesis
+7. Lipids: fatty acid oxidation, synthesis and ketone bodies
+8. Cholesterol and lipoproteins
+9. Amino acid metabolism and the urea cycle
+10. Vitamins, coenzymes and integration of metabolism
+# Core concepts
+- Metabolism is controlled by **key regulated enzymes** and hormones: insulin favours storage, glucagon and adrenaline favour release.
+- Glycolysis turns glucose into 2 pyruvate, making a net 2 ATP and 2 NADH.
+- The Krebs cycle and electron transport chain produce most ATP in the mitochondria using oxygen.
+- In fasting the liver makes glucose (gluconeogenesis) and ketone bodies; the brain adapts to ketones in prolonged starvation.
+- Proteins fold into primary, secondary, tertiary and quaternary structure; shape determines function.
+# Key terms, formulas and models
+- **Henderson-Hasselbalch**: pH = pKa + log([A−]/[HA]).
+- **Michaelis-Menten**: v = Vmax[S]/(Km + [S]); **Km** is the substrate concentration at half Vmax.
+- **Competitive inhibitor**: raises apparent Km, Vmax unchanged; **non-competitive**: lowers Vmax, Km unchanged.
+- **Rate-limiting enzymes**: PFK-1 (glycolysis), HMG-CoA reductase (cholesterol synthesis), carbamoyl phosphate synthetase I (urea cycle).
+# Theories, cases and evidence
+- Statins inhibit HMG-CoA reductase and lower LDL cholesterol.
+- Phenylketonuria: deficiency of phenylalanine hydroxylase; treated with a low-phenylalanine diet.
+- Diabetic ketoacidosis: lack of insulin leads to uncontrolled lipolysis and ketone production.
+# Exam traps and nuances
+- A low Km means high affinity, not high speed.
+- Red blood cells have no mitochondria, so they rely on glycolysis alone.
+- Fatty acids cannot be turned into glucose (acetyl-CoA cannot make net glucose).
+# Check yourself
+- Draw a Lineweaver-Burk plot for competitive and non-competitive inhibition.
+- Which pathways are active in the liver after 24 hours of fasting?
+- Explain why a patient with type 1 diabetes can develop acidosis.
+## cards
+What is the net ATP yield of glycolysis per glucose? :: 2 ATP (plus 2 NADH).
+What is Km? :: The substrate concentration at which the reaction runs at half of Vmax; low Km means high affinity.
+What does a competitive inhibitor do to Km and Vmax? :: Raises apparent Km; Vmax stays the same.
+What is the rate-limiting enzyme of glycolysis? :: Phosphofructokinase-1 (PFK-1).
+What is the rate-limiting enzyme of cholesterol synthesis? :: HMG-CoA reductase (target of statins).
+Where does the urea cycle take place? :: In the liver, partly in mitochondria and partly in the cytosol.
+Which hormone promotes glycogen synthesis? :: Insulin.
+What are the ketone bodies? :: Acetoacetate, beta-hydroxybutyrate and acetone.
+Which enzyme is deficient in phenylketonuria? :: Phenylalanine hydroxylase.
+Which cells rely only on glycolysis for ATP? :: Red blood cells, because they have no mitochondria.
+## quiz
+A non-competitive inhibitor changes which parameter? | Only Km | *Only Vmax | Both increase | Neither || It lowers Vmax without changing the substrate binding affinity (Km).
+Statins inhibit which enzyme? | Lipoprotein lipase | *HMG-CoA reductase | Acetyl-CoA carboxylase | Pyruvate kinase || Blocking HMG-CoA reductase reduces hepatic cholesterol synthesis.
+Which molecule cannot be used for net glucose synthesis? | Lactate | Alanine | Glycerol | *Acetyl-CoA || Acetyl-CoA enters the Krebs cycle and gives no net oxaloacetate.
+Where does beta-oxidation of fatty acids occur? | Cytosol | *Mitochondrial matrix | Golgi apparatus | Nucleus || Fatty acids are transported in by carnitine and oxidised in the matrix.
+Which hormone is high in diabetic ketoacidosis relative to insulin? | Insulin | *Glucagon | Calcitonin | Oxytocin || Low insulin and high glucagon drive lipolysis and ketogenesis.
+What does the Henderson-Hasselbalch equation describe? | Enzyme speed | *The pH of a buffer | Oxygen binding | Osmotic pressure || pH = pKa + log of base over acid.
+
+@@ Medical Physics and Biophysics
+## guide
+# Topics in study order
+1. Units, measurement and error
+2. Mechanics of the body: forces, levers and posture
+3. Fluids: pressure, flow and blood circulation
+4. Thermodynamics and heat regulation
+5. Membrane biophysics: diffusion, osmosis and membrane potential
+6. Electricity in the body: action potentials, ECG and EEG
+7. Sound and ultrasound
+8. Optics of the eye and microscopy
+9. Ionising radiation and X-rays
+10. Radiation protection, CT, MRI and nuclear medicine
+# Core concepts
+- Physical laws explain body function: the heart is a pump, vessels are pipes, nerves are electrical cables.
+- Flow depends strongly on vessel radius: halving the radius cuts flow by a factor of 16 (Poiseuille).
+- Resting membrane potential (about −70 mV) comes from ion gradients and selective permeability, mainly to K+.
+- Imaging uses different physics: X-rays (attenuation), ultrasound (echo reflection), MRI (proton spin in a magnetic field).
+- Ionising radiation damages DNA; doses are kept "as low as reasonably achievable" (ALARA).
+# Key terms, formulas and models
+- **Poiseuille's law**: Q = πΔPr⁴ / 8ηL.
+- **Laplace's law**: wall tension T = P × r (for a cylinder); explains aneurysm growth and alveolar surfactant needs.
+- **Nernst equation**: E = (RT/zF) ln([ion]out/[ion]in), about −90 mV for K+.
+- **Fick's law of diffusion**: rate ∝ area × concentration difference / thickness.
+- **Half-life**: time for activity to fall to half; **Gray (Gy)** absorbed dose, **Sievert (Sv)** effective dose.
+# Theories, cases and evidence
+- Ultrasound uses frequencies above 20 kHz (medical: about 2-15 MHz); higher frequency gives better resolution but less depth.
+- The Doppler effect measures blood flow velocity.
+- MRI does not use ionising radiation, but metal implants and pacemakers can be dangerous.
+# Exam traps and nuances
+- Don't confuse Gray (energy absorbed) with Sievert (biological effect).
+- Turbulent flow (high Reynolds number) causes murmurs and bruits.
+- Myopia is corrected with a diverging (concave) lens, hypermetropia with a converging (convex) lens.
+# Check yourself
+- Why does a small narrowing of an artery greatly reduce blood flow?
+- Use the Nernst equation to explain hyperkalaemia's effect on the resting potential.
+- Compare X-ray, CT, ultrasound and MRI by physics, risks and best uses.
+## cards
+State Poiseuille's law. :: Flow Q = πΔPr⁴/8ηL, so flow depends on the fourth power of the radius.
+State Laplace's law for a cylinder. :: Wall tension T = pressure × radius.
+What is the typical resting membrane potential of a neuron? :: About −70 mV.
+Which ion mainly sets the resting membrane potential? :: Potassium (K+).
+What frequency range does medical ultrasound use? :: About 2-15 MHz.
+What does the Doppler effect measure in medicine? :: Velocity and direction of blood flow.
+Difference between Gray and Sievert? :: Gray is absorbed energy per kg; Sievert is the dose weighted for biological effect.
+What lens corrects myopia? :: A diverging (concave) lens.
+Does MRI use ionising radiation? :: No; it uses a strong magnetic field and radio waves.
+What does ALARA mean? :: Radiation doses should be "as low as reasonably achievable".
+## quiz
+If an artery's radius halves, flow falls to about? | One half | One quarter | One eighth | *One sixteenth || Flow depends on r⁴, so (1/2)⁴ = 1/16.
+Which imaging method uses no ionising radiation? | CT | X-ray | *MRI | PET || MRI uses magnetic fields and radio waves.
+The Nernst equation calculates? | Blood pressure | *The equilibrium potential of an ion | Radiation dose | Lens power || It gives the voltage at which an ion's net flow is zero.
+Higher ultrasound frequency gives? | *Better resolution, less depth | Worse resolution, more depth | More radiation | No change || Higher frequencies are absorbed faster but resolve finer detail.
+Which unit measures biological effect of radiation? | Gray | Becquerel | *Sievert | Tesla || Sievert weights absorbed dose by radiation type and tissue sensitivity.
+Laplace's law explains why? | Nerves conduct faster when myelinated | *Larger aneurysms are more likely to rupture | Ultrasound reflects | Glucose diffuses || Tension rises with radius, so bigger aneurysms face more wall stress.
+
+@@ Medical Chemistry
+## guide
+# Topics in study order
+1. Atomic structure, bonding and intermolecular forces
+2. Solutions: concentration units and colligative properties
+3. Osmosis, osmolarity and tonicity
+4. Chemical thermodynamics and equilibrium
+5. Reaction kinetics and catalysis
+6. Acids, bases, pH and buffer systems of the body
+7. Redox reactions and electrochemistry
+8. Complex compounds and metal ions in biology
+9. Basics of organic chemistry: functional groups and isomerism
+10. Biologically important organic compounds
+# Core concepts
+- Body fluids are solutions; their concentration and osmotic pressure control water movement between compartments.
+- Blood pH is kept at **7.35-7.45** mainly by the bicarbonate buffer, plus phosphate and protein (haemoglobin) buffers.
+- Reactions are driven by free energy: negative ΔG means spontaneous; enzymes speed reactions but don't change ΔG.
+- Functional groups decide reactivity and solubility of drugs and biomolecules.
+- Isomers can have very different biological effects; enzymes and receptors usually recognise only one enantiomer.
+# Key terms, formulas and models
+- **Molarity** = moles of solute per litre of solution; **osmolarity** counts all dissolved particles.
+- **Normal saline** is 0.9% NaCl, roughly isotonic with plasma (about 290 mOsm/L).
+- **ΔG = ΔH − TΔS**.
+- **pH = −log[H+]**; bicarbonate system: CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−.
+- **Chirality**: a carbon with four different groups gives two mirror-image enantiomers.
+# Theories, cases and evidence
+- Hypotonic solutions make red cells swell and burst (haemolysis); hypertonic ones make them shrink (crenation).
+- Lungs control CO2 (fast); kidneys control HCO3− (slow) to correct pH disturbances.
+- Haemoglobin contains Fe2+ coordinated in haem, a classic complex compound.
+# Exam traps and nuances
+- Osmolarity of NaCl is about twice its molarity, because it splits into two ions.
+- A catalyst lowers activation energy; it doesn't shift the equilibrium position.
+- Acidosis is pH below 7.35 even if the patient's bicarbonate looks normal at first.
+# Check yourself
+- Calculate the osmolarity of a 0.15 M NaCl solution.
+- Explain how the bicarbonate buffer responds to added acid.
+- Why is one enantiomer of a drug sometimes active and the other not?
+## cards
+What is the normal blood pH range? :: 7.35-7.45.
+What is the main extracellular buffer? :: The bicarbonate (HCO3−/CO2) buffer system.
+What is normal plasma osmolarity? :: About 285-295 mOsm/L.
+What happens to red cells in a hypotonic solution? :: They take in water, swell and may burst (haemolysis).
+What does a negative ΔG mean? :: The reaction is spontaneous (exergonic).
+Does a catalyst change the equilibrium constant? :: No; it only speeds up reaching equilibrium.
+Write the formula for pH. :: pH = −log10[H+].
+What is a chiral carbon? :: A carbon atom bonded to four different groups, giving two non-superimposable mirror images.
+Which metal ion is at the centre of haem? :: Iron (Fe2+).
+What concentration is normal saline? :: 0.9% NaCl.
+## quiz
+The osmolarity of 0.15 M NaCl is about? | 0.15 Osm/L | *0.30 Osm/L | 0.45 Osm/L | 0.075 Osm/L || NaCl dissociates into two particles, doubling osmolarity.
+Which organ corrects pH by changing bicarbonate? | Lungs | Liver | *Kidneys | Spleen || Kidneys reabsorb or excrete HCO3− and H+ over hours to days.
+A catalyst works by? | Raising ΔG | Shifting equilibrium | *Lowering activation energy | Adding energy || It provides a lower-energy pathway.
+Red blood cells placed in a hypertonic solution will? | Burst | *Shrink | Stay the same | Divide || Water leaves the cells by osmosis.
+Which is the correct relation? | ΔG = ΔH + TΔS | *ΔG = ΔH − TΔS | ΔG = TΔS − ΔH | ΔG = ΔH × T || Gibbs free energy combines enthalpy and entropy.
+Respiratory compensation for metabolic acidosis is? | Slower breathing | *Faster, deeper breathing | No change | Holding breath || Blowing off CO2 raises pH.
+
+@@ Latin Medical Terminology
+## guide
+# Topics in study order
+1. Latin alphabet, pronunciation and stress
+2. Nouns: gender and the five declensions
+3. Anatomical terms: nominative and genitive
+4. Adjectives and agreement with nouns
+5. Greek and Latin word roots in clinical terms
+6. Prefixes and suffixes
+7. Clinical terminology: diseases and procedures
+8. Pharmaceutical terminology and drug names
+9. Writing a prescription in Latin
+10. Common abbreviations
+# Core concepts
+- Medical terms are built from **roots**, **prefixes** and **suffixes**, so you can decode unfamiliar words.
+- Anatomy uses mostly **Latin** (musculus, vena), while clinical terms often use **Greek** roots (cardio-, gastro-, -itis).
+- Anatomical names usually follow the pattern noun + genitive noun + adjective: *musculus flexor carpi radialis*.
+- Adjectives agree with the noun in gender, number and case.
+- Prescriptions use fixed Latin phrases and abbreviations.
+# Key terms, formulas and models
+- **-itis** inflammation; **-ectomy** surgical removal; **-tomy** cutting; **-stomy** creating an opening; **-algia** pain; **-emia/-aemia** blood condition; **-oma** tumour; **-logy** study of.
+- **hyper-** above normal; **hypo-** below normal; **brady-** slow; **tachy-** fast; **dys-** abnormal; **a-/an-** without.
+- **Greek vs Latin roots**: kidney = nephr- (Greek) / ren- (Latin); liver = hepat- / jecur; mouth = stomat- / or-.
+- **Rp.** (Recipe, take); **D.S.** (give and label); **t.i.d.** three times a day; **p.o.** by mouth.
+# Theories, cases and evidence
+- *Appendicitis*: appendix + -itis, inflammation of the appendix.
+- *Nephrectomy*: removal of a kidney; *gastrotomy*: incision into the stomach; *colostomy*: an opening of the colon on the skin.
+- *Vena cava superior*: "upper hollow vein", adjective agrees with the feminine noun *vena*.
+# Exam traps and nuances
+- -tomy (cut into) vs -ectomy (remove) vs -stomy (make an opening) are often confused.
+- Genitive endings differ by declension: *vertebra → vertebrae*, *musculus → musculi*, *os → ossis*.
+- Drug names in prescriptions are written in the genitive after a dose form: *Tabulettae Paracetamoli*.
+# Check yourself
+- Translate and decode: *hepatomegalia*, *bradycardia*, *cholecystectomia*.
+- Put *arteria* and *vena* into the genitive singular and plural.
+- Write a simple prescription for tablets in Latin form.
+## cards
+What does the suffix -itis mean? :: Inflammation.
+What does -ectomy mean? :: Surgical removal.
+What does -tomy mean? :: Cutting into, incision.
+What does -stomy mean? :: Surgical creation of an opening.
+Greek root for kidney? :: Nephr- (Latin: ren-).
+Greek root for liver? :: Hepat-.
+What does tachycardia mean? :: A fast heart rate.
+What does Rp. mean on a prescription? :: Recipe, "take".
+Genitive singular of vertebra? :: Vertebrae.
+What does hypoglycaemia mean? :: Low blood glucose.
+## quiz
+Cholecystectomy means? | Inflammation of the gallbladder | *Removal of the gallbladder | Gallstones | An opening into the gallbladder || chole- bile, cyst- bladder, -ectomy removal.
+Which prefix means slow? | Tachy- | *Brady- | Hyper- | Dys- || Brady- means slow, as in bradycardia.
+What does -algia mean? | Swelling | Tumour | *Pain | Blood || Neuralgia is nerve pain.
+Gastrotomy means? | Removal of the stomach | *Incision into the stomach | Stomach inflammation | Stomach opening to the skin || -tomy means cutting into.
+Which ending is the genitive of musculus? | Musculus | *Musculi | Musculum | Musculae || Second declension masculine nouns take -i in the genitive singular.
+Hepatomegaly means? | Liver pain | *Enlarged liver | Liver removal | Liver tumour || -megaly means enlargement.
+
+@@ Introduction to Medicine
+## guide
+# Topics in study order
+1. History of medicine and the role of the doctor
+2. Medical ethics: principles and codes
+3. Patient-centred care and communication
+4. Taking a medical history
+5. Basics of physical examination and vital signs
+6. Evidence-based medicine
+7. Health systems and primary care
+8. Infection control and hand hygiene
+9. Patient safety and medical error
+10. Professionalism, confidentiality and teamwork
+# Core concepts
+- Medicine combines science, clinical skills and ethics; the patient's wellbeing comes first.
+- The four principles of medical ethics: **autonomy, beneficence, non-maleficence and justice**.
+- A good history gives most diagnoses; examination and tests confirm or refine them.
+- Evidence-based medicine joins the best research evidence with clinical expertise and patient values.
+- Hand hygiene is the single most effective measure against hospital infections.
+# Key terms, formulas and models
+- **Informed consent**: a competent patient voluntarily agrees after understanding risks, benefits and alternatives.
+- **Confidentiality**: patient information is shared only with consent or when the law requires it.
+- **Vital signs**: temperature, pulse, respiratory rate, blood pressure, oxygen saturation.
+- **History structure**: presenting complaint, history of presenting complaint, past medical history, drugs and allergies, family history, social history, systems review.
+- **Hierarchy of evidence**: systematic reviews and meta-analyses at the top, then RCTs, cohort, case-control, case series and expert opinion.
+# Theories, cases and evidence
+- Hippocratic Oath: early statement of duties, including "first, do no harm".
+- Semmelweis showed in the 1840s that handwashing reduced deaths from puerperal fever.
+- WHO's "5 Moments for Hand Hygiene" set when health workers must clean their hands.
+# Exam traps and nuances
+- Consent must be specific and can be withdrawn at any time.
+- Beneficence (doing good) and non-maleficence (avoiding harm) are separate principles.
+- Normal adult resting heart rate is 60-100 per minute; respiratory rate about 12-20 per minute.
+# Check yourself
+- Explain the four principles of medical ethics using one clinical example.
+- List the parts of a complete medical history.
+- Why does an RCT give stronger evidence than a case series?
+## cards
+Name the four principles of medical ethics. :: Autonomy, beneficence, non-maleficence and justice.
+What is informed consent? :: Voluntary agreement by a competent patient who understands the risks, benefits and alternatives.
+What are the vital signs? :: Temperature, pulse, respiratory rate, blood pressure and oxygen saturation.
+Normal adult resting heart rate? :: 60-100 beats per minute.
+Normal adult respiratory rate? :: About 12-20 breaths per minute.
+What is evidence-based medicine? :: Combining the best research evidence with clinical expertise and patient values.
+What sits at the top of the evidence hierarchy? :: Systematic reviews and meta-analyses.
+Who showed that handwashing prevents puerperal fever? :: Ignaz Semmelweis, in the 1840s.
+What does non-maleficence mean? :: Avoiding harm to the patient.
+What is the single most effective infection control measure? :: Hand hygiene.
+## quiz
+Which principle means respecting a patient's right to decide? | Justice | *Autonomy | Beneficence | Non-maleficence || Autonomy is the patient's right to make informed choices.
+Which study design gives the strongest single-study evidence for treatment? | Case report | Cohort study | *Randomised controlled trial | Expert opinion || Randomisation reduces bias and confounding.
+Which is NOT a vital sign? | Pulse | Blood pressure | *Blood glucose | Respiratory rate || Glucose is a test, not a standard vital sign.
+A competent patient refuses treatment. What should the doctor do? | Treat anyway | *Respect the decision after explaining the risks | Ask the family to decide | Discharge without notes || Autonomy means a competent adult may refuse treatment.
+Semmelweis is known for? | Discovering penicillin | *Introducing handwashing | Inventing the stethoscope | Founding nursing || His handwashing policy cut maternal deaths.
+Which part of the history covers smoking and occupation? | Past medical history | Family history | *Social history | Systems review || Social history covers lifestyle, work and living conditions.
