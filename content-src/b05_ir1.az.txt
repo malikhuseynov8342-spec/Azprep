@@ -1,0 +1,229 @@
+@@ Introduction to International Relations
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Beynəlxalq münasibətlər nəyi öyrənir: aktorlar, təhlil səviyyələri
+2. Vestfal dövlətlər sistemi və suverenlik
+3. Realizm və neorealizm
+4. Liberalizm və neoliberal institusionalizm
+5. Konstruktivizm və tənqidi yanaşmalar
+6. Güc, güc balansı və qütblülük
+7. Müharibə, təhlükəsizlik və təhlükəsizlik dilemması
+8. Beynəlxalq təşkilatlar: BMT və regional qurumlar
+9. Beynəlxalq siyasi iqtisad və qloballaşma
+10. Xarici siyasətin təhlili və Cənubi Qafqaz
+# Əsas ideyalar
+- Beynəlxalq sistem **anarxikdir**: dövlətlərin üstündə dünya hökuməti yoxdur.
+- **Realizm**: dövlətlər güc və təhlükəsizliyə can atır; münaqişələr davamlıdır.
+- **Liberalizm**: institutlar, ticarət və demokratiya sayəsində əməkdaşlıq mümkündür.
+- **Konstruktivizm**: maraqlar və kimliklər sosial olaraq qurulur ("anarxiya dövlətlərin ondan nə etdiyidir").
+- Qeyri-dövlət aktorları (beynəlxalq təşkilatlar, QHT-lər, transmilli şirkətlər) da dünya siyasətinə təsir edir.
+# Terminlər, düsturlar və modellər
+- **Vestfal sülhü (1648)**: müasir suveren dövlətlər sisteminin başlanğıcı.
+- **Təhlil səviyyələri**: fərd, dövlət və beynəlxalq sistem (Uoltsun "üç obrazı").
+- **Təhlükəsizlik dilemması**: bir dövlətin müdafiə tədbirləri başqalarını daha az təhlükəsiz hiss etdirir və silahlanma yarışına səbəb olur.
+- **Sərt güc** (hərbi, iqtisadi təzyiq) və **yumşaq güc** (cazibə, mədəniyyət, dəyərlər; Cozef Nay).
+- **Qütblülük**: gücün birqütblü, ikiqütblü və ya çoxqütblü bölgüsü.
+- **Kollektiv təhlükəsizlik**: birinə hücum hamıya hücum sayılır.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Morgentau ("Millətlər arasında siyasət", 1948): insan təbiətinə əsaslanan klassik realizm.
+- Uolts ("Beynəlxalq siyasət nəzəriyyəsi", 1979): sistemin anarxiyasına əsaslanan struktur realizm.
+- Kohein: institutlar qeyri-müəyyənliyi azaldır və əməkdaşlığı mümkün edir.
+- Vendt (1992): "Anarxiya dövlətlərin ondan nə etdiyidir."
+- Azərbaycanın xarici siyasəti qonşular və böyük dövlətlərlə münasibətləri tarazlaşdırır; ölkə 2011-ci ildə Qoşulmama Hərəkatına üzv olub və 2019-cu ildən 2024-cü ilin yanvarınadək ona sədrlik edib.
+# İmtahan tələləri
+- Realizm dövlətlərin həmişə döyüşdüyünü demir; onların öz təhlükəsizliklərini özləri təmin etməli olduğunu deyir.
+- BMT Təhlükəsizlik Şurasının veto hüquqlu 5 daimi üzvü (ABŞ, Böyük Britaniya, Fransa, Rusiya, Çin) və 10 seçilən üzvü var.
+- Beynəlxalq münasibətlər nəzəriyyəsindəki liberalizmi liberal iqtisadi və ya daxili siyasi ideologiya ilə qarışdırmayın.
+# Özünü yoxla
+- Soyuq müharibəni əvvəlcə realizm, sonra konstruktivizm baxımından izah edin.
+- Təhlükəsizlik dilemması nədir? Nümunə gətirin.
+- Kiçik dövlətlər niyə beynəlxalq institutlara üstünlük verə bilər?
+## cards
+Beynəlxalq münasibətlərdə "anarxiya" nə deməkdir? :: Suveren dövlətlərin üstündə mərkəzi hakimiyyətin olmaması.
+Vestfal sülhü nə vaxt bağlanıb? :: 1648-ci ildə.
+Realizmin əsas tezisi? :: Dövlətlər əsas aktorlardır və anarxik sistemdə güc və təhlükəsizliyə can atırlar.
+Beynəlxalq münasibətlərdə liberalizmin əsas tezisi? :: İnstitutlar, ticarət və demokratiya əməkdaşlıq və sülh ehtimalını artırır.
+Konstruktivizm nədir? :: Kimliklərin, normaların və maraqların sosial olaraq qurulduğunu iddia edən yanaşma.
+Təhlükəsizlik dilemması nədir? :: Bir dövlətin təhlükəsizlik tədbirləri başqaları tərəfindən təhdid kimi qəbul edilir və silahlanma yarışına aparır.
+"Yumşaq güc" anlayışını kim irəli sürüb? :: Cozef Nay.
+"Beynəlxalq siyasət nəzəriyyəsi"ni (1979) kim yazıb? :: Kennet Uolts.
+BMT Təhlükəsizlik Şurasının daimi üzvləri? :: ABŞ, Böyük Britaniya, Fransa, Rusiya və Çin.
+Kollektiv təhlükəsizlik nədir? :: Bir üzvə hücumun hamıya hücum sayıldığı sistem.
+## quiz
+"Anarxiya dövlətlərin ondan nə etdiyidir" kimə məxsusdur? | Uolts | Morgentau | *Vendt | Kohein || Aleksandr Vendt, konstruktivist (1992).
+Hansı nəzəriyyə əməkdaşlıqda institutların rolunu vurğulayır? | Klassik realizm | *Neoliberal institusionalizm | Marksizm | Merkantilizm || Kohein və başqaları institutların qeyri-müəyyənliyi azaltdığını iddia edir.
+Müasir suveren dövlətlər sistemi nədən başlayır? | Vyana konqresindən | *Vestfal sülhündən | Versal müqaviləsindən | BMT Nizamnaməsindən || Vestfal sülhü, 1648.
+Mədəni cazibə yolu ilə təsir nədir? | Sərt güc | *Yumşaq güc | Hədəfli sanksiyalar | Çəkindirmə || Nayın cazibə yolu ilə güc üçün termini.
+BMT Təhlükəsizlik Şurasının neçə daimi üzvü var? | 3 | *5 | 10 | 15 || "Beşlik"in veto hüququ var.
+Uoltsun struktur realizmi münaqişələri əsasən nə ilə izah edir? | İnsan təbiəti ilə | *Sistemin anarxik strukturu ilə | Daxili siyasətlə | İqtisadiyyatla || Neorealizm sistem səviyyəsinə fokuslanır.
+
+@@ World History since 1900
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. 1900-cü ildə dünya: imperiyalar və sənaye dövlətləri
+2. Birinci Dünya müharibəsi (1914-1918)
+3. İnqilablar və sülh nizamlanması: 1917, Versal, Millətlər Liqası
+4. 1918-1920-ci illərdə Cənubi Qafqaz və sovetləşmə
+5. Müharibələrarası illər və totalitar rejimlərin yüksəlişi
+6. İkinci Dünya müharibəsi (1939-1945)
+7. Soyuq müharibə və dekolonizasiya
+8. SSRİ-nin dağılması (1991) və yeni müstəqil dövlətlər
+9. Qloballaşma, AB, 1990-cı və 2000-ci illər
+10. XXI əsr: terrorizm, maliyyə böhranı, yeni güclərin yüksəlişi
+# Əsas ideyalar
+- XX əsr imperiyaların süqutu, iki dünya müharibəsi, soyuq müharibə və milli dövlətlərin yayılması dövrüdür.
+- Birinci Dünya müharibəsinin səbəbləri çox vaxt militarizm, ittifaqlar, imperializm və millətçilik kimi ümumiləşdirilir; təkan Sarayevo qətli oldu (1914).
+- İkinci Dünya müharibəsi Avropada Almaniyanın Polşaya hücumu ilə (1 sentyabr 1939) başladı və 1945-ci ildə bitdi; BMT də həmin il yaradıldı.
+- Soyuq müharibə ABŞ ilə SSRİ arasında ideologiya, silahlanma yarışı və vasitəçi müharibələr vasitəsilə gedən, birbaşa toqquşmasız rəqabət idi.
+- SSRİ 1991-ci ilin dekabrında dağıldı; Azərbaycan 18 oktyabr 1991-ci ildə müstəqilliyini bərpa etdi.
+# Terminlər, düsturlar və modellər
+- **Versal müqaviləsi (1919)**: Almaniya ilə sərt sülh; sonrakı qeyri-sabitliyin səbəblərindən biri sayılır.
+- **Totalitarizm**: tam nəzarətə can atan rejimlər (nasist Almaniyası, Stalin dövründə SSRİ).
+- **Çəkindirmə, Trumen doktrinası (1947), Marşall planı**: soyuq müharibədə ABŞ siyasəti.
+- **Dekolonizasiya**: 1945-ci ildən sonra Asiya və Afrikada müstəmləkələrin müstəqillik qazanması.
+- **Detant**: 1970-ci illərdə soyuq müharibə gərginliyinin azalması.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Bakı mühüm neft mənbəyi idi; ona nəzarət hər iki dünya müharibəsində əhəmiyyət daşıyırdı (məsələn, Almaniyanın 1942-ci il Qafqaz kampaniyası Bakını hədəfləyirdi).
+- Karib böhranı (1962) supergüclərin nüvə müharibəsinə ən çox yaxınlaşdığı an idi.
+- 20 yanvar 1990-cı ildə sovet qoşunları Bakıda dinc sakinləri qətlə yetirdi ("Qara Yanvar"), bu da müstəqillik hərəkatını gücləndirdi.
+- 11 sentyabr terror aktları (2001) və 2008-ci il maliyyə böhranı təhlükəsizlik və iqtisadi siyasəti dəyişdi.
+# İmtahan tələləri
+- 1917-ci ildə Rusiyada iki inqilab olub: Fevral (çarın devrilməsi) və Oktyabr (bolşeviklərin hakimiyyətə gəlməsi).
+- Soyuq müharibə mərhələlərlə "bitdi": 1989 (Berlin divarı), 1990 (Almaniyanın birləşməsi), 1991 (SSRİ-nin dağılması).
+- Dünya müharibələrini tək səbəblə izah etməkdən çəkinin.
+# Özünü yoxla
+- Birinci Dünya müharibəsinin əsas uzunmüddətli və qısamüddətli səbəblərini qiymətləndirin.
+- SSRİ 1991-ci ildə niyə dağıldı?
+- Neft XX əsrdə Qafqazı necə əhəmiyyətli regiona çevirdi?
+## cards
+Birinci Dünya müharibəsinə hansı hadisə səbəb oldu? :: 28 iyun 1914-cü ildə Sarayevoda ersherzoq Frans Ferdinandın qətli.
+Versal müqaviləsi nə vaxt imzalanıb? :: 1919-cu ildə.
+İkinci Dünya müharibəsi Avropada nə vaxt başladı? :: 1 sentyabr 1939-cu ildə, Almaniyanın Polşaya hücumu ilə.
+BMT nə vaxt yaradılıb? :: 1945-ci ildə.
+Trumen doktrinası (1947) nə idi? :: ABŞ-ın kommunizmə müqavimət göstərən ölkələri dəstəkləmək öhdəliyi (çəkindirmə).
+Karib böhranı nədir? :: 1962-ci ildə Kubadakı sovet raketləri üstündə ABŞ-SSRİ qarşıdurması, nüvə müharibəsinə ən yaxın an.
+Berlin divarı nə vaxt yıxıldı? :: 9 noyabr 1989-cu ildə.
+SSRİ nə vaxt dağıldı? :: 1991-ci ilin dekabrında.
+Qara Yanvar nədir? :: 20 yanvar 1990-cı ildə sovet qoşunlarının Bakıda dinc sakinləri qətlə yetirməsi.
+Detant nədir? :: 1970-ci illərdə soyuq müharibə gərginliyinin azalması.
+## quiz
+Bolşeviklər hakimiyyətə nə vaxt gəldi? | 1917-ci ilin fevralında | *1917-ci ilin oktyabrında | 1905-ci ildə | 1921-ci ildə || 1917-ci il Oktyabr inqilabı.
+Marşall planının məqsədi? | SSRİ-ni silahlandırmaq | *Qərbi Avropanın iqtisadiyyatını bərpa etmək | NATO-nu yaratmaq | Almaniyanı bölmək || 1948-ci ildən Avropanın bərpası üçün ABŞ yardımı.
+Almaniyanın 1942-ci il Qafqaz əməliyyatının hədəfi? | Moskva | *Bakı nefti | Leninqrad | Kiyev || Neft müharibə üçün həyati əhəmiyyət daşıyırdı.
+1962-ci ildə hansı böhran baş verdi? | Berlin blokadası | *Karib böhranı | Koreya müharibəsi | Süveyş böhranı || 1962-ci ilin oktyabrı.
+Azərbaycan müstəqilliyini nə vaxt bərpa etdi? | 28 may 1918 | *18 oktyabr 1991 | 20 yanvar 1990 | 26 dekabr 1991 || Dövlət Müstəqilliyi haqqında Konstitusiya Aktı.
+Millətlər Liqası nədən sonra yaradıldı? | İkinci Dünya müharibəsindən | *Birinci Dünya müharibəsindən | Soyuq müharibədən | Napoleon müharibələrindən || Onu 1919-cu il sülh nizamlanması təsis etdi.
+
+@@ Political Theory
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Siyasi nəzəriyyə nədir: normativ və empirik suallar
+2. Platon və Aristotel
+3. Makiavelli və siyasi realizm
+4. İctimai müqavilə: Hobbs, Lokk, Russo
+5. Liberalizm: Mill və hüquqlar
+6. Mühafizəkarlıq: Berk
+7. Sosializm və Marks
+8. Demokratiya: nəzəriyyələr və modellər
+9. Ədalət: Rouls və Nozik
+10. Müasir müzakirələr: millətçilik, multikulturalizm, feminizm
+# Əsas ideyalar
+- Siyasi nəzəriyyə normativ suallar verir: hakimiyyəti nə legitim edir, ədalət nə tələb edir, azadlıqla bərabərliyi necə uzlaşdırmalı.
+- İctimai müqavilə nəzəriyyəçiləri hakimiyyəti idarə olunanların razılığına əsaslandırır.
+- Liberalizm fərdi hüquqları və məhdud hökuməti, sosializm isə bərabərliyi və kollektiv mülkiyyəti vurğulayır.
+- Demokratiya **birbaşa** və ya **təmsilçi**, **prosedur** və ya **məzmunlu** ola bilər.
+- Roulsun ədalət nəzəriyyəsi və Noziqin libertarianizmi əsas müasir mübahisədir.
+# Terminlər, düsturlar və modellər
+- **Legitimlik**: idarə olunanların qəbul etdiyi hakimiyyət hüququ.
+- **Hobbs**: təbii vəziyyətdə həyat "tənha, yoxsul, iyrənc, qəddar və qısadır"; insanlar güclü suverenə razılaşır.
+- **Lokk**: həyat, azadlıq və mülkiyyət üzrə təbii hüquqlar; tiran hakimiyyətə müqavimət hüququ.
+- **Russo**: legitim qanunun əsası kimi "ümumi iradə".
+- **Millin zərər prinsipi**: hakimiyyət fərdə yalnız başqalarına zərərin qarşısını almaq üçün tətbiq oluna bilər.
+- **Rouls**: "cəhalət pərdəsi" və fərq prinsipi (bərabərsizlik ən az təmin olunanlara fayda verərsə, ədalətlidir).
+# Nəzəriyyələr, nümunələr və sübutlar
+- Platon "Dövlət" əsərində filosof-hökmdarların idarəçiliyini müdafiə edirdi; Aristotel idarəetmə formalarını kimin və kimin maraqları naminə idarə etdiyinə görə təsnif edirdi.
+- Makiavellinin "Hökmdar" əsəri (1532) siyasəti adi əxlaqdan ayırdı.
+- Berk ənənəni və tədrici dəyişikliyi Fransa inqilabının radikalizminə qarşı müdafiə edirdi.
+- Marks tarixi siniflər mübarizəsi kimi görür və kapitalizmin sonunu proqnozlaşdırırdı.
+# İmtahan tələləri
+- Hobbs da, Lokk da ictimai müqavilədən istifadə edir, amma idarəçiliyə çox fərqli baxışlara gəlirlər.
+- Neqativ azadlıq (müdaxilədən azadlıq) və pozitiv azadlıq (özünügerçəkləşdirmə azadlığı; Yesaya Berlin).
+- Nozik yenidən bölüşdürməni ədalətli əldə edilmiş əmlaka olan hüquqların pozulması kimi tənqid edir.
+# Özünü yoxla
+- Hobbs və Lokku təbii vəziyyət və üsyan hüququ baxımından müqayisə edin.
+- Roulsun cəhalət pərdəsini və fərq prinsipini izah edin.
+- Millin zərər prinsipini siqaret qadağası mübahisəsinə tətbiq edin.
+## cards
+Millin zərər prinsipi nədir? :: Hakimiyyət fərdə yalnız başqalarına zərərin qarşısını almaq üçün tətbiq oluna bilər.
+Roulsun cəhalət pərdəsi nədir? :: İnsanların cəmiyyətdəki yerlərini bilmədən ədalət prinsiplərini seçdiyi fikri təcrübə.
+Fərq prinsipi nədir? :: Bərabərsizlik yalnız ən az təmin olunanlara fayda verərsə ədalətlidir.
+Hobbs təbii vəziyyətdə həyatı necə təsvir edirdi? :: "Tənha, yoxsul, iyrənc, qəddar və qısa."
+Lokka görə təbii hüquqlar? :: Həyat, azadlıq və mülkiyyət.
+Russonun ümumi iradəsi nədir? :: Ümumi rifaha yönələn kollektiv iradə, legitim qanunun əsası.
+"Hökmdar"ı kim yazıb? :: Nikkolo Makiavelli (1532-ci ildə nəşr olunub).
+Neqativ və pozitiv azadlıq arasında fərq? :: Neqativ azadlıq müdaxilədən azadlıq, pozitiv azadlıq isə özünügerçəkləşdirmə qabiliyyətidir.
+Fransa inqilabına qarşı ənənəni kim müdafiə edirdi? :: Edmund Berk.
+Legitimlik nədir? :: İdarə olunanların qəbul etdiyi hakimiyyət hüququ.
+## quiz
+Tiran hökmdarlara müqavimət hüququnu kim əsaslandırırdı? | Hobbs | *Lokk | Makiavelli | Platon || Lokk hakimiyyət təbii hüquqları pozduqda inqilaba icazə verirdi.
+"Cəhalət pərdəsi" kimə məxsusdur? | Nozik | *Rouls | Mill | Berk || "Ədalət nəzəriyyəsi" (1971).
+Ümumi iradə hansı mütəfəkkirlə bağlıdır? | Lokk | Hobbs | *Russo | Marks || "İctimai müqavilə haqqında" (1762).
+Millin zərər prinsipi nəyi məhdudlaşdırır? | Azad ticarəti | *Dövlətin fərdi azadlığa müdaxiləsini | Seçkiləri | Yalnız vergiləri || Yalnız başqalarına zərər məcburiyyəti əsaslandırır.
+Yenidən bölüşdürməni mülkiyyət hüquqlarının pozulması kimi kim tənqid edirdi? | Rouls | Marks | *Nozik | Russo || "Anarxiya, dövlət və utopiya" (1974).
+Neqativ və pozitiv azadlığı kim fərqləndirib? | Hobbs | *Yesaya Berlin | Aristotel | Makiavelli || "Azadlığın iki konsepsiyası" (1958).
+
+@@ Foreign Language I
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Səviyyələr və məqsədlər: CEFR şkalası (A1-C2)
+2. Tələffüz və səs sistemi
+3. Əsas qrammatika: indiki zamanlar və söz sırası
+4. Gündəlik leksika və ən çox işlənən sözlər
+5. Keçmiş zamanlar və hadisələri danışmaq
+6. Gələcək zaman formaları və planlar
+7. Qısa mətnlərin oxu strategiyaları
+8. Dinləmə strategiyaları
+9. Qısa məktub və abzasların yazılması
+10. Danışıq: tanışlıq, fikirlər və müzakirə
+# Əsas ideyalar
+- Birinci kurs dil kurslarının çoxu CEFR şkalasında təxminən **A2-dən B1-ə** aparır.
+- Ən çox işlənən 1 000-2 000 söz gündəlik nitqin böyük hissəsini əhatə edir, buna görə onları birinci öyrənin.
+- **Fasiləli təkrar** (sözləri unutmazdan bir az əvvəl təkrarlamaq) əzbərçilikdən daha effektivdir.
+- Dörd bacarığın hamısını məşq edin: oxu, dinləmə, yazı və danışıq.
+- Səhvlər normaldır; dili müntəzəm istifadə etdikcə səlislik artır.
+# Terminlər, düsturlar və modellər
+- **CEFR**: Dillər üzrə Ümumavropa İstinad Çərçivəsi: A1-A2 baza, B1-B2 müstəqil, C1-C2 səlis istifadəçi.
+- **Kollokasiya**: təbii birləşən sözlər ("make a decision", "do a decision" yox).
+- **Ötəri oxu (skimming)**: əsas fikri tez tutmaq; **axtarış oxusu (scanning)**: konkret məlumatı tapmaq.
+- **Aktiv və passiv lüğət**: istifadə etdiyiniz sözlər və yalnız tanıdığınız sözlər.
+- **Şedouinq**: tələffüzü yaxşılaşdırmaq üçün danışanın ardınca dərhal təkrarlamaq.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Kraşenin giriş hipotezi: dil səviyyəmizdən bir az yuxarı olan anlaşılan materialdan mənimsənilir (i + 1).
+- Test effekti: xatırlama məşqi (kartlar, testlər) yaddaşı təkrar oxumaqdan daha çox yaxşılaşdırır.
+- Qısa gündəlik məşq (15-30 dəqiqə) həftədə bir uzun məşğələdən daha effektivdir.
+# İmtahan tələləri
+- Felləri ayrılıqda deyil, idarə modelləri və önlüklərlə birlikdə öyrənin.
+- "Tərcüməçinin yalançı dostları" dilinizdəki sözlərə oxşayır, amma başqa məna verir.
+- Yazı tapşırıqlarında sualın bütün hissələrinə cavab verin və söz limitinə əməl edin.
+# Özünü yoxla
+- Yeni qrup yoldaşına özünüzü təqdim edən 100 sözlük məktub yazın.
+- "Make" və "do" ilə (və ya öyrəndiyiniz dildəki qarşılıqları ilə) 10 kollokasiya tərtib edin.
+- Qısa xəbəri ötəri oxuyun və iki cümlə ilə danışın.
+## cards
+CEFR nə deməkdir? :: Dillər üzrə Ümumavropa İstinad Çərçivəsi.
+CEFR-də hansı səviyyələr var? :: A1, A2 (baza), B1, B2 (müstəqil), C1, C2 (səlis).
+Fasiləli təkrar nədir? :: Materialı artan fasilələrlə, unutmazdan bir az əvvəl təkrarlamaq.
+Ötəri oxu ilə axtarış oxusu arasında fərq? :: Ötəri oxu əsas fikri, axtarış oxusu isə konkret detalları tapır.
+Kollokasiya nədir? :: Təbii olaraq birlikdə işlənən sözlər, məsələn "make a decision".
+"Yalançı dost" nədir? :: Dilinizdəki sözə oxşayan, amma başqa mənası olan söz.
+Kraşenin hipotezi nədir? :: Dil öyrənənin səviyyəsindən bir az yuxarı olan anlaşılan material vasitəsilə mənimsənilir (i + 1).
+Şedouinq nədir? :: Tələffüzü və ritmi yaxşılaşdırmaq üçün audioyazını danışanın ardınca dərhal təkrarlamaq.
+Aktiv və passiv lüğət arasında fərq? :: Aktiv sözləri istifadə edirsiniz; passiv sözləri yalnız tanıyırsınız.
+Test effekti nədir? :: Xatırlama məşqi uzunmüddətli yaddaşı təkrar oxumaqdan daha çox yaxşılaşdırır.
+## quiz
+CEFR-in hansı səviyyəsi "müstəqil istifadəçi"dir? | A2 | *B1 | C2 | A1 || B1 və B2 müstəqil istifadəçi səviyyələridir.
+Əsas fikir üçün tez oxumaq nədir? | Axtarış oxusu | *Ötəri oxu | Şedouinq | Tərcümə || Ötəri oxu mahiyyətə fokuslanır.
+Söz öyrənməyin ən effektiv üsulu hansıdır? | Siyahıları təkrar oxumaq | *Xatırlama ilə fasiləli təkrar | Sözləri bir dəfə köçürmək | Markerlə qeyd etmək || Fasilələrlə xatırlama yadda saxlamanı yaxşılaşdırır.
+Hansı ingilis kollokasiyası düzgündür? | Do a decision | *Make a decision | Take a decision mistake | Make homework || "Make a decision" təbii birləşmədir.
+Kraşenin "i + 1"i nə deməkdir? | Qrammatik çalışmalar | *Cari səviyyədən bir az yuxarı material | Yalnız danışıq | Tərcümə || Anlaşılan material dilin mənimsənilməsini irəli aparır.
+Yazılı imtahanda ən vacibi? | Mümkün qədər çox yazmaq | *Söz limiti daxilində bütün hissələrə cavab vermək | Yalnız sadə sözlər işlətmək | Tapşırığa məhəl qoymamaq || Adətən ilk növbədə tapşırığın yerinə yetirilməsi qiymətləndirilir.

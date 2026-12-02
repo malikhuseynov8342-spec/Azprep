@@ -1,0 +1,397 @@
+@@ Programming Fundamentals
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Proqramlar necə işləyir: mənbə kodu, kompilyatorlar və interpretatorlar
+2. Dəyişənlər, verilənlərin tipləri və ifadələr
+3. Daxiletmə, çıxış və sətirlərlə iş
+4. Şərtlər və məntiqi ifadələr
+5. Dövrlər və iterasiya
+6. Funksiyalar, parametrlər və görünmə sahəsi
+7. Massivlər və siyahılar
+8. Sazlama və test
+9. Rekursiya
+10. Obyektlərə və fayllara giriş
+# Əsas ideyalar
+- Proqram dəqiq təlimatlar ardıcıllığıdır; kompüter nə yazılıbsa, məhz onu edir.
+- Məsələləri kiçik addımlara (dekompozisiya) və təkrar istifadə olunan funksiyalara bölün.
+- İcra ardıcıllığı hansı kodun işləyəcəyini müəyyən edir: **ardıcıllıq, şaxələnmə (if), təkrar (dövrlər)**.
+- Verilənlərin tipləri icazə verilən qiymətləri və əməliyyatları müəyyən edir (int, float, string, boolean).
+- Test və sazlama proqramlaşdırmanın bir hissəsidir, sonda əlavə mərhələ deyil.
+# Terminlər, düsturlar və modellər
+- **Dəyişən**: qiyməti saxlamaq üçün adlandırılmış yer.
+- **Funksiya**: parametrlər qəbul edən və qiymət qaytara bilən adlandırılmış kod bloku.
+- **Görünmə sahəsi**: dəyişənin harada əlçatan olduğu (lokal və ya qlobal).
+- **Bir vahid səhvi (off-by-one)**: dövr lazım olandan bir dəfə çox və ya az işləyir.
+- **Rekursiya**: funksiyanın özünü çağırması; dayanmaq üçün **baza halı** lazımdır.
+- **Psevdokod**: kod yazmazdan əvvəl alqoritmin addımlarının adi dillə təsviri.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Siyahının cəmi: total = 0; siyahıdakı hər x üçün: total = total + x; total-u qaytar.
+- Rekursiv faktorial: fact(0) = 1; fact(n) = n × fact(n − 1).
+- Verilənlərlə bağlı tez-tez rast gəlinən səhvlər: tam bölmə (bəzi dillərdə 7 / 2 = 3), sürüşən vergüllü ədədlərin xətası (0,1 + 0,2 tam olaraq 0,3 deyil).
+# İmtahan tələləri
+- = qiymət mənimsədir; == qiymətləri müqayisə edir.
+- Siyahılar və massivlər adətən 0 indeksindən başlayır, buna görə sonuncu indeks uzunluq − 1-dir.
+- Baza halı olmadıqda rekursiya sonsuz olur və stekin daşmasına səbəb olur.
+# Özünü yoxla
+- Siyahıda ən böyük ədədi tapan psevdokod yazın.
+- 1-dən 5-ə qədər ədədləri toplayan dövrdə i və total qiymətlərini izləyin.
+- Rekursiv faktorial funksiyasını dövrlə yenidən yazın.
+## cards
+Dəyişən nədir? :: Qiymət saxlayan adlandırılmış yer.
+Kompilyator ilə interpretator arasında fərq? :: Kompilyator bütün proqramı işə salmazdan əvvəl tərcümə edir; interpretator onu sətir-sətir tərcümə edib icra edir.
+Üç əsas idarəetmə konstruksiyası? :: Ardıcıllıq, şaxələnmə (if/else) və təkrar (dövrlər).
+= ilə == arasında fərq? :: = qiymət mənimsədir; == bərabərliyi yoxlayır.
+Görünmə sahəsi nədir? :: Proqramın dəyişənlərin əlçatan olduğu hissəsi.
+Massivlərin çoxunda birinci elementin indeksi? :: 0.
+Bir vahid səhvi nədir? :: Bir addım irəli gedən və ya bir addım tez dayanan dövr və ya indeks.
+Hər rekursiv funksiyaya nə lazımdır? :: Rekursiyanı dayandıran baza halı.
+Psevdokod nədir? :: Alqoritmin addımlarının adi dillə təsviri.
+Kodda 0,1 + 0,2 niyə 0,3-ə bərabər olmaya bilər? :: Sürüşən vergüllü ədədlər ikilik formada saxlanılır və bəzi onluq kəsrləri dəqiq göstərə bilmir.
+## quiz
+Siyahıda 10 element var. Sonuncunun indeksi? | 10 | *9 | 11 | 1 || İndeksləmə 0-dan başlayır, buna görə sonuncu indeks uzunluq − 1-dir.
+While dövrünü ən yaxşı nə təsvir edir? | Düz bir dəfə işləyir | *Şərt doğru olduqca təkrarlanır | Həmişə sabit sayda işləyir | Heç vaxt bitmir || Hər təkrardan əvvəl şərti yoxlayır.
+Rekursiv funksiyanın baza halı olmasa nə olar? | 0 qaytarar | *Rekursiya stek daşanadək davam edər | Bir dəfə işləyər | Kompilyator düzəldər || Dayanma şərti olmadan çağırışlar yığılır.
+Doğru və ya yalanı hansı tip saxlayır? | Tam ədəd | Sətir | *Məntiqi (boolean) | Həqiqi || Məntiqi tip məntiqi qiymətləri saxlayır.
+fact(n) = n × fact(n−1) və fact(0) = 1 olarsa, fact(3) nə qaytarar? | 3 | 9 | *6 | 0 || 3 × 2 × 1 × 1 = 6.
+Funksiyanın daxilində yaradılan dəyişən adətən? | Qlobaldır | *Həmin funksiya üçün lokaldır | Hər yerdə görünür | Sabitdir || Lokal dəyişənlər yalnız funksiyanın görünmə sahəsində mövcuddur.
+
+@@ Discrete Mathematics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Mülahizələr məntiqi və doğruluq cədvəlləri
+2. Predikatlar məntiqi və kvantorlar
+3. İsbat üsulları: birbaşa, əksini fərz etmə, kontrapozisiya, induksiya
+4. Çoxluqlar və onlar üzərində əməllər
+5. Münasibətlər və onların xassələri
+6. Funksiyalar: inyeksiya, syurinyeksiya, biyeksiya
+7. Kombinatorika: yerdəyişmələr, birləşmələr, Dirixle prinsipi
+8. Rekurrent münasibətlər
+9. Qraflar nəzəriyyəsinin əsasları
+10. Ağaclar və ədədlər nəzəriyyəsinə giriş
+# Əsas ideyalar
+- Diskret riyaziyyat informatikanın əsasında duran ayrı-ayrı, sayıla bilən strukturları öyrənir.
+- Məntiq düzgün mühakimə qaydalarını verir; isbat iddianın bütün hallarda doğru olduğunu göstərir.
+- Riyazi induksiya iddiaları bütün natural ədədlər üçün isbat edir: baza + induksiya addımı.
+- Sayma prinsipləri variantları sadalamadan onların sayını tapmağa imkan verir.
+- Qraflar şəbəkələri modelləşdirir: tillərlə birləşən təpələr (düyünlər).
+# Terminlər, düsturlar və modellər
+- **İmplikasiya** p → q yalnız p doğru, q isə yalan olduqda yalandır.
+- **De Morqan qanunları**: ¬(p ∧ q) ≡ ¬p ∨ ¬q; ¬(p ∨ q) ≡ ¬p ∧ ¬q.
+- **Yerləşdirmələr**: P(n, r) = n!/(n − r)!; **birləşmələr**: C(n, r) = n!/(r!(n − r)!).
+- **Ekvivalentlik münasibəti**: refleksiv, simmetrik və tranzitiv.
+- **Əl sıxma lemması**: bütün təpələrin dərəcələri cəmi = 2 × tillərin sayı.
+- n təpəli **ağacın** n − 1 tili var.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Dirixle prinsipi: n + 1 əşyanı n qutuya yerləşdirsək, bir qutuda ən azı iki əşya olar.
+- Eyler: əlaqəli qrafda Eyler dövrü yalnız və yalnız bütün təpələrin dərəcələri cüt olduqda var.
+- İnduksiya ilə isbat nümunəsi: 1 + 2 + … + n = n(n + 1)/2.
+# İmtahan tələləri
+- Kontrapozisiya (¬q → ¬p) p → q ilə eynigüclüdür; tərs iddia (q → p) isə yox.
+- Yerləşdirmələrdə sıra vacibdir, birləşmələrdə isə yox.
+- İnduksiyada n = k + 1 üçün isbatda n = k fərziyyəsindən istifadə etməlisiniz.
+# Özünü yoxla
+- (p → q) ∧ (q → p) üçün doğruluq cədvəlini qurun.
+- 10 nəfərdən 3 nəfərlik komissiyanı neçə üsulla seçmək olar?
+- İnduksiya ilə bütün n ≥ 1 üçün 2ⁿ > n olduğunu isbat edin.
+## cards
+p → q nə vaxt yalandır? :: Yalnız p doğru, q isə yalan olduqda.
+De Morqan qanunlarını ifadə edin. :: ¬(p ∧ q) ≡ ¬p ∨ ¬q və ¬(p ∨ q) ≡ ¬p ∧ ¬q.
+C(n, r) birləşmələr düsturu? :: n! / (r!(n − r)!).
+Riyazi induksiyanın iki addımı? :: Bazanı isbat etmək, sonra k üçün doğru olmasının k + 1 üçün də doğru olduğunu isbat etmək.
+Ekvivalentlik münasibətinin üç xassəsi? :: Refleksivlik, simmetriklik və tranzitivlik.
+Biyeksiya nədir? :: Həm inyektiv (qarşılıqlı birqiymətli), həm də syurinyektiv (bütün çoxluğa) olan funksiya.
+Dirixle prinsipini ifadə edin. :: n + 1 əşyanı n qutuya yerləşdirsək, ən azı bir qutuda iki və ya daha çox əşya olar.
+Əl sıxma lemması nə deyir? :: Bütün təpələrin dərəcələri cəmi tillərin sayının iki mislinə bərabərdir.
+n təpəli ağacın neçə tili var? :: n − 1.
+p → q ilə hansı eynigüclüdür: tərs iddia, yoxsa kontrapozisiya? :: Kontrapozisiya, ¬q → ¬p.
+## quiz
+5 nəfərdən 2 nəfəri neçə üsulla seçmək olar? | 20 | *10 | 25 | 5 || C(5,2) = 10.
+p → q ilə məntiqi eynigüclü olan hansıdır? | q → p | ¬p → ¬q | *¬q → ¬p | p ∧ q || Kontrapozisiya ilkin implikasiya ilə eynigüclüdür.
+Qrafın təpə dərəcələri: 3, 3, 2, 2. Neçə til var? | 10 | *5 | 4 | 6 || Dərəcələr cəmi 10-dur, deməli tillər 10/2.
+Funksiya inyektivdir, amma syurinyektiv deyil. Bu? | Biyeksiya | *İnyeksiya | Syurinyeksiya | Funksiya deyil || İnyeksiya müxtəlif arqumentləri müxtəlif qiymətlərə köçürür.
+5 kitabdan 3-nü rəfə neçə üsulla düzmək olar? | 10 | *60 | 15 | 120 || P(5,3) = 5 × 4 × 3 = 60.
+Otaqda 13 nəfər var. Nə mütləq doğrudur? | İkisi eyni gündə doğulub | *Ən azı ikisi eyni ayda doğulub | Hamısının doğum ayı fərqlidir | Heç nə || 13 nəfər 12 aya bölünəndə təkrar qaçılmazdır.
+
+@@ Calculus I
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Funksiyalar və onların qrafikləri
+2. Limitlər və kəsilməzlik
+3. Törəmə dəyişmə sürəti və meyl kimi
+4. Diferensiallama qaydaları: qüvvət, hasil, nisbət, mürəkkəb funksiya
+5. Üstlü, loqarifmik və triqonometrik funksiyaların törəmələri
+6. Tətbiqlər: toxunanlar, əlaqəli sürətlər, xətti yaxınlaşma
+7. Maksimumlar, minimumlar və qrafiklərin qurulması
+8. Optimallaşdırma məsələləri
+9. İbtidai funksiyalar və müəyyən inteqral
+10. Analizin əsas teoremi və sadə inteqrallama
+# Əsas ideyalar
+- **Limit** x müəyyən qiymətə yaxınlaşanda funksiyanın nəyə yaxınlaşdığını təsvir edir.
+- **Törəmə** f′(x) ani dəyişmə sürətidir: toxunanın meyli.
+- Kritik nöqtələr (f′ = 0 və ya mövcud deyil) maksimum və minimum namizədləridir.
+- **Müəyyən inteqral** toplanmış dəyişməni və ya əyri altındakı işarəli sahəni ölçür.
+- Diferensiallama və inteqrallama qarşılıqlı tərs əməliyyatlardır (analizin əsas teoremi).
+# Terminlər, düsturlar və modellər
+- **Tərif**: f′(x) = lim(h→0) [f(x + h) − f(x)]/h.
+- **Qüvvət qaydası**: (xⁿ)′ = n xⁿ⁻¹. **Hasil**: (uv)′ = u′v + uv′. **Nisbət**: (u/v)′ = (u′v − uv′)/v².
+- **Mürəkkəb funksiya qaydası**: (f(g(x)))′ = f′(g(x)) · g′(x).
+- (eˣ)′ = eˣ; (ln x)′ = 1/x; (sin x)′ = cos x; (cos x)′ = −sin x.
+- **Nyuton-Leybnis düsturu**: ∫ₐᵇ f(x) dx = F(b) − F(a), burada F′ = f.
+# Nəzəriyyələr, nümunələr və sübutlar
+- İkinci törəmə əlaməti: f′(c) = 0 və f″(c) > 0 — lokal minimum; f″(c) < 0 — lokal maksimum.
+- Lopital qaydası 0/0 və ∞/∞ qeyri-müəyyənliklərini surət və məxrəcin törəmələri ilə açır.
+- Optimallaşdırma addımları: kəmiyyəti təyin et, bir dəyişənlə ifadə et, törəmə al, sıfıra bərabərləşdir, uc nöqtələri yoxla.
+# İmtahan tələləri
+- Ən çox rast gəlinən səhv mürəkkəb funksiya qaydasında daxili funksiyanın törəməsini unutmaqdır.
+- Kəsilməz funksiya mütləq diferensiallanan deyil (sıfırda |x|).
+- Qeyri-müəyyən inteqrala + C əlavə edin.
+# Özünü yoxla
+- f(x) = x² sin(3x) funksiyasının törəməsini tapın.
+- Perimetri 20 olan düzbucaqlının ən böyük sahəsini tapın.
+- ∫₀² (3x² + 1) dx hesablayın.
+## cards
+Törəmənin tərifi? :: f′(x) = h→0 olduqda [f(x + h) − f(x)]/h-ın limiti.
+Qüvvət qaydası? :: (xⁿ)′ = n·xⁿ⁻¹.
+Hasil qaydası? :: (uv)′ = u′v + uv′.
+Mürəkkəb funksiya qaydası? :: (f(g(x)))′ = f′(g(x))·g′(x).
+ln x-in törəməsi? :: 1/x.
+sin x-in törəməsi? :: cos x.
+Kritik nöqtə nədir? :: f′(x) = 0 olan və ya f′(x) mövcud olmayan nöqtə.
+Minimum üçün ikinci törəmə əlaməti? :: f′(c) = 0 və f″(c) > 0.
+Nyuton-Leybnis düsturu? :: ∫ₐᵇ f(x)dx = F(b) − F(a), burada F f-in ibtidai funksiyasıdır.
+Lopital qaydasını nə vaxt tətbiq etmək olar? :: 0/0 və ya ∞/∞ şəklində limitlər üçün.
+## quiz
+(x³)′ nəyə bərabərdir? | x² | *3x² | 3x³ | x⁴/4 || Qüvvət qaydasına görə: 3x².
+(sin(2x))′ nəyə bərabərdir? | cos(2x) | *2cos(2x) | −2cos(2x) | 2sin(2x) || Mürəkkəb funksiya qaydası daxili törəməyə, 2-yə vurur.
+∫₀¹ 2x dx bərabərdir? | 2 | *1 | 0,5 | 0 || İbtidai funksiya x² 1 − 0 verir.
+f′(c) = 0 və f″(c) < 0 o deməkdir ki, c? | Minimumdur | *Maksimumdur | Əyilmə nöqtəsidir | Müəyyən deyil || Mənfi əyrilik lokal maksimum verir.
+Hansı funksiya sıfırda kəsilməzdir, amma diferensiallanmır? | x² | *|x| | eˣ | sin x || |x|-in sıfırda iti bucağı var.
+lim(x→0) sin x / x bərabərdir? | 0 | *1 | ∞ | Mövcud deyil || Məşhur limit, Lopital qaydası ilə də tapılır.
+
+@@ Linear Algebra
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Xətti tənliklər sistemləri və Qauss üsulu
+2. Matrislər və onlar üzərində əməllər
+3. Tərs matrislər
+4. Determinantlar
+5. Vektorlar və vektor fəzaları
+6. Altfəzalar, xətti örtük, xətti asılılıq, bazis və ölçü
+7. Xətti çevirmələr
+8. Ranq və nüvə
+9. Məxsusi qiymətlər və məxsusi vektorlar
+10. Ortoqonallıq və tətbiqlər (ən kiçik kvadratlar üsulu, kompüter qrafikası)
+# Əsas ideyalar
+- Xətti cəbr vektorları, matrisləri və xətti inikasları öyrənir; bu, verilənlər elminin, qrafikanın və maşın öyrənməsinin dilidir.
+- Ax = b sistemi ya həllsizdir, ya bir həlli var, ya da sonsuz sayda həlli var.
+- Kvadrat matris yalnız və yalnız determinantı sıfırdan fərqli olduqda tərsinə çevrilir.
+- Bazis fəzanı doğuran minimal vektorlar çoxluğudur; vektorların sayı ölçüdür.
+- Məxsusi vektorlar çevirmədə istiqamətini saxlayır; məxsusi qiymətlər uzanma əmsalıdır.
+# Terminlər, düsturlar və modellər
+- **Matrislərin hasili**: (AB)ᵢⱼ = k üzrə Aᵢₖ Bₖⱼ-nin cəmi; ümumi halda AB ≠ BA.
+- **2×2 determinant**: det [[a, b], [c, d]] = ad − bc.
+- **2×2 tərs matris**: (1/(ad − bc)) [[d, −b], [−c, a]].
+- **Məxsusi qiymət tənliyi**: Av = λv; λ det(A − λI) = 0-dan tapılır.
+- **Ranq və defekt teoremi**: rank(A) + dim ker(A) = sütunların sayı.
+- **Skalyar hasil**: u·v = |u||v|cos θ; u·v = 0 ortoqonallıq deməkdir.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Pilləli formaya gətirmə aparıcı elementləri, ranqı və həlləri göstərir.
+- det(AB) = det(A)·det(B); iki sətrin yerini dəyişmək determinantın işarəsini dəyişir.
+- Google-un ilkin PageRank alqoritmi keçidlər matrisinin məxsusi vektorundan istifadə edirdi.
+# İmtahan tələləri
+- Matrislərin vurulması kommutativ deyil.
+- Rⁿ-də xətti asılı olmayan vektorların sayı n-dən çox ola bilməz.
+- Məxsusi vektor sıfır vektor ola bilməz.
+# Özünü yoxla
+- 3×3 sistemi Qauss üsulu ilə həll edin.
+- [[2, 1], [1, 2]] matrisinin məxsusi qiymətlərini tapın.
+- (1, 2, 3), (2, 4, 6) və (0, 1, 0) xətti asılı deyilmi?
+## cards
+Kvadrat matris nə vaxt tərsinə çevrilir? :: Determinantı sıfırdan fərqli olduqda.
+[[a, b], [c, d]] matrisinin determinantı? :: ad − bc.
+Bazis nədir? :: Fəzanı doğuran xətti asılı olmayan vektorlar çoxluğu.
+Av = λv nə deməkdir? :: v A-nın λ məxsusi qiymətli məxsusi vektorudur.
+Məxsusi qiymətləri necə tapmaq olar? :: det(A − λI) = 0 tənliyini həll etməklə.
+Ranq və defekt teoremini ifadə edin. :: rank(A) + dim ker(A) = A-nın sütunlarının sayı.
+Matrislərin vurulması kommutativdirmi? :: Xeyr, ümumi halda AB ≠ BA.
+İki vektor nə vaxt ortoqonaldır? :: Skalyar hasilləri sıfır olduqda.
+Xətti sistemin neçə həlli ola bilər? :: Heç biri, düz bir və ya sonsuz sayda.
+det(AB) nəyə bərabərdir? :: det(A)·det(B).
+## quiz
+det [[3, 2], [1, 4]] bərabərdir? | 14 | *10 | 12 | 5 || 3×4 − 2×1 = 10.
+[[2, 0], [0, 5]] matrisinin məxsusi qiymətləri? | 0 və 7 | *2 və 5 | 10 | Yalnız 7 || Diaqonal matrisin məxsusi qiymətləri diaqonal elementləridir.
+3×5 matrisin ranqı 3-dür. Nüvənin ölçüsü? | 3 | *2 | 5 | 0 || 5 sütun − ranq 3 = 2.
+Hansı çoxluq xətti asılıdır? | (1,0), (0,1) | *(1,2), (2,4) | (1,1), (1,−1) | (3,0), (0,3) || (2,4) (1,2)-nin iki mislidir.
+Matrisin iki sətrinin yerini dəyişmək determinanta nə edir? | Heç nə | *İşarəsini dəyişir | İkiqat artırır | Sıfırlayır || Sətirlərin yerdəyişməsi determinantı −1-ə vurur.
+Sıfırdan fərqli vektorlar üçün u·v = 0 nə deməkdir? | Paraleldirlər | *Perpendikulyardırlar | Bərabərdirlər | Əks istiqamətlidirlər || Sıfır skalyar hasil 90° bucaq deməkdir.
+
+@@ Introduction to Computer Science
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. İnformatika nədir
+2. Say sistemləri: ikilik, onaltılıq və çevirmə
+3. Verilənlərin təqdimatı: tam ədədlər, mətn (ASCII, Unicode), şəkillər, səs
+4. Bul məntiqi və məntiqi ventillər
+5. Aparat təminatına baxış: prosessor, yaddaş, yaddaş qurğuları, daxiletmə-çıxış
+6. Əməliyyat sistemləri
+7. Alqoritmlər və mürəkkəbliyin əsasları
+8. Şəbəkələr və internet
+9. Verilənlər bazaları və proqram təminatının hazırlanması
+10. Təhlükəsizlik, etika və cəmiyyətdə süni intellekt
+# Əsas ideyalar
+- Kompüter hər şeyi **bitlər** (0 və 1) şəklində saxlayır; məna bitlərin necə şərh edildiyindən asılıdır.
+- **Alqoritm** məsələni həll edən sonlu, dəqiq addımlar ardıcıllığıdır.
+- Səmərəlilik vacibdir: alqoritmlər işləmə müddətinin giriş ölçüsü ilə necə artmasına görə müqayisə olunur (Böyük-O).
+- İnternet qatlardan ibarətdir: tətbiqlər nəqliyyat (TCP/UDP) və şəbəkə (IP) qatları üzərində protokollardan (HTTP) istifadə edir.
+- Proqram təminatı qatlarla qurulub: aparat, əməliyyat sistemi, tətbiqlər.
+# Terminlər, düsturlar və modellər
+- **Bit / bayt**: 1 bayt = 8 bit; n bit 2ⁿ qiymət kodlaşdıra bilər.
+- **İkilikdən onluğa**: 1011₂ = 8 + 0 + 2 + 1 = 11.
+- **Onaltılıq sistem**: əsas 16 (0-9, A-F); bir rəqəm = 4 bit.
+- **Məntiqi ventillər**: AND, OR, NOT, NAND, NOR, XOR.
+- **Böyük-O**: O(1) sabit, O(log n), O(n), O(n log n), O(n²).
+- **Fon Neyman arxitekturası**: proqram və verilənlər eyni yaddaşda saxlanılır.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Xətti axtarış O(n), sıralanmış verilənlərdə ikili axtarış O(log n)-dir.
+- Türinq maşını (1936) ümumiyyətlə nəyin hesablana biləcəyini müəyyən etdi.
+- Unicode (UTF-8) demək olar ki, bütün dillərin simvollarını, o cümlədən ə kimi Azərbaycan hərflərini kodlaşdırır.
+# İmtahan tələləri
+- İkili axtarış yalnız sıralanmış verilənlərdə işləyir.
+- Operativ yaddaş enerjidən asılıdır (söndürəndə məlumat itir); yaddaş qurğuları (SSD, HDD) isə yox.
+- IP ünvanları qurğuları müəyyən edir; DNS domen adlarını IP ünvanlarına çevirir.
+# Özünü yoxla
+- 45-i ikilik və onaltılıq sistemə çevirin.
+- XOR üçün doğruluq cədvəlini qurun.
+- Böyük sıralanmış siyahı üçün ikili axtarış niyə xətti axtarışdan sürətlidir?
+## cards
+Bir baytda neçə bit var? :: 8.
+n bit neçə qiymət kodlaşdıra bilər? :: 2ⁿ.
+1011₂-ni onluq sistemə çevirin. :: 11.
+Bir onaltılıq rəqəm neçə bitə uyğundur? :: 4.
+Alqoritm nədir? :: Məsələni həll edən sonlu, dəqiq addımlar ardıcıllığı.
+İkili axtarışın mürəkkəbliyi? :: O(log n).
+XOR nə vaxt doğrudur? :: Girişlərdən düz biri doğru olduqda.
+DNS nə edir? :: Domen adlarını IP ünvanlarına çevirir.
+Operativ yaddaş enerjidən asılıdırmı? :: Bəli, enerji kəsiləndə məzmunu itir.
+Fon Neyman arxitekturası nədir? :: Əmrlərin və verilənlərin eyni yaddaşda saxlandığı sxem.
+## quiz
+1101₂ onluq sistemdə nəyə bərabərdir? | 11 | *13 | 15 | 9 || 8 + 4 + 0 + 1 = 13.
+Hansı sıralanmış verilənlər tələb edir? | Xətti axtarış | *İkili axtarış | Qabarcıq sıralaması | Heşləmə || İkili axtarış hər dəfə sıralanmış diapazonu yarıya bölür.
+FF onluq sistemdə nəyə bərabərdir? | 15 | 16 | *255 | 256 || F = 15, deməli 15 × 16 + 15 = 255.
+Hansı ventil yalnız hər iki giriş 1 olanda 1 verir? | OR | *AND | XOR | NOT || AND hər iki girişin doğru olmasını tələb edir.
+Hansı mürəkkəblik ən sürətlə artır? | O(n) | O(log n) | *O(n²) | O(1) || Kvadratik artım xətti və loqarifmik artımı ötür.
+Paketləri şəbəkələr arasında hansı protokol qatı marşrutlaşdırır? | HTTP | *IP | HTML | DNS || IP ünvanlama və marşrutlaşdırmaya cavabdehdir.
+
+@@ Computer Architecture
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Abstraksiya səviyyələri: tranzistorlardan proqramlara
+2. Rəqəmsal məntiq: ventillər, kombinasion və ardıcıl sxemlər
+3. Verilənlərin təqdimatı: əlavə kod və sürüşən vergül
+4. Prosessor: ALQ, registrlər, idarəetmə qurğusu
+5. Əmrlər sistemi arxitekturası (ISA) və assembler dili
+6. Seçmə, deşifrə və icra dövrü
+7. Konveyer və konfliktlər
+8. Yaddaş iyerarxiyası və keşlər
+9. Virtual yaddaş
+10. Daxiletmə-çıxış, şinlər və çoxnüvəli prosessorlar
+# Əsas ideyalar
+- Prosessor maşın əmrlərini təkrarlanan **seçmə-deşifrə-icra** dövründə yerinə yetirir.
+- **Yaddaş iyerarxiyası** sürət üçün həcmi qurban verir: registrlər → keş → OYQ → SSD/HDD.
+- Keşlər **lokallıq** sayəsində işləyir: proqramlar son verilənləri (zaman lokallığı) və qonşu verilənləri (məkan lokallığı) təkrar istifadə edir.
+- **Konveyer** ötürmə qabiliyyətini artırmaq üçün əmr mərhələlərini üst-üstə salır, amma konfliktlər dayanmalara səbəb olur.
+- Məhsuldarlıq əmrlərin sayından, əmr başına taktlardan (CPI) və takt tezliyindən asılıdır.
+# Terminlər, düsturlar və modellər
+- **Prosessor vaxtı** = əmrlərin sayı × CPI × taktın müddəti (və ya ÷ takt tezliyi).
+- **Əlavə kod**: bitləri inversiya et və 1 əlavə et; n bitin diapazonu −2ⁿ⁻¹-dən 2ⁿ⁻¹ − 1-ə qədər.
+- **RISC və CISC**: az sayda sadə əmr (ARM, RISC-V) və ya çox sayda mürəkkəb əmr (x86).
+- **Konfliktlər**: struktur, verilənlərə görə və idarəetməyə görə (keçidlər).
+- **Amdal qanunu**: sürətlənmə = 1 / ((1 − p) + p/s), burada p sürətləndirilən hissədir.
+- **Keşə düşmə payı**: keşdə tapılan yaddaş müraciətlərinin hissəsi.
+# Nəzəriyyələr, nümunələr və sübutlar
+- 5 mərhələli konveyer: IF, ID, EX, MEM, WB.
+- Ötürmə (forwarding) verilən konfliktlərindən yaranan dayanmaları, keçidlərin proqnozlaşdırılması isə idarəetmə konfliktlərini azaldır.
+- Mur qanunu: tranzistorların sayı onilliklər boyu təxminən hər iki ildən bir ikiqat artıb.
+# İmtahan tələləri
+- CPI artırsa, yalnız yüksək tezlik daha yaxşı məhsuldarlıq zəmanəti vermir.
+- Amdal qanunu sürətlənməni yaxşılaşdırıla bilməyən hissə ilə məhdudlaşdırır.
+- Əlavə kodda mənfi ədədlər müsbətlərdən bir dənə çoxdur (məsələn, 8 bitdə −128-dən 127-yə).
+# Özünü yoxla
+- −6-nı 8 bitlik əlavə kodda yazın.
+- Proqramın 80%-i 4 dəfə sürətləndirilsə, ümumi sürətlənmə nə qədər olar?
+- Keş buraxılışının niyə baha başa gəldiyini izah edin.
+## cards
+Əmr dövrünün mərhələləri? :: Seçmə, deşifrə, icra (çox vaxt həm də yaddaşa müraciət və nəticənin yazılması).
+Prosessor vaxtı düsturu? :: Əmrlərin sayı × CPI × taktın müddəti.
+8 bitlik əlavə kodun diapazonu? :: −128-dən 127-yə qədər.
+Əlavə kodda ədədin mənfisini necə almaq olar? :: Bütün bitləri inversiya edib 1 əlavə etməklə.
+Zaman lokallığı nədir? :: Bu yaxınlarda istifadə olunan verilənlər tezliklə yenidən lazım olacaq.
+Məkan lokallığı nədir? :: Bu yaxınlarda istifadə olunan verilənlərin qonşuları tezliklə lazım olacaq.
+Üç konveyer konflikti növünü adlandırın. :: Struktur, verilənlərə görə və idarəetməyə görə konfliktlər.
+Amdal qanununu ifadə edin. :: Sürətlənmə = 1 / ((1 − p) + p/s).
+RISC ilə CISC arasında fərq? :: RISC kiçik sadə əmrlər çoxluğundan, CISC isə çox sayda mürəkkəb əmrdən istifadə edir.
+Yaddaş iyerarxiyasını sürətlidən yavaşa sıralayın. :: Registrlər, keş, operativ yaddaş, xarici yaddaş (SSD/HDD).
+## quiz
+8 bitlik əlavə kodda −6? | 10000110 | *11111010 | 11111001 | 00000110 || 6 = 00000110; inversiya 11111001 verir; üstəgəl 1 — 11111010.
+Proqramın 80%-i 4 dəfə sürətləndirilib. Ümumi sürətlənmə? | 4× | 3,2× | *2,5× | 2× || 1 / (0,2 + 0,8/4) = 1 / 0,4 = 2,5.
+Verilən konfliktlərindən dayanmaları hansı üsul azaldır? | Daha böyük disklər | *Ötürmə (forwarding) | Tezliyin azaldılması | Daha çox OYQ || Ötürmə nəticələri birbaşa növbəti mərhələlərə verir.
+Hansı ən sürətlidir? | OYQ | SSD | *Registrlər | L3 keşi || Registrlər prosessor nüvəsinin daxilindədir.
+ARM prosessorları əsasən? | CISC | *RISC | Analoq | Kvant || ARM RISC arxitekturasıdır.
+Keşlər əsasən nədən istifadə edir? | Təsadüfilikdən | *Müraciətlərin lokallığından | Konveyerdən | Kəsilmələrdən || Proqramlar son və qonşu verilənləri təkrar istifadə edir.
+
+@@ Academic Writing
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Akademik üslub: formal, dəqiq və obyektiv
+2. Tapşırığı anlamaq və planlaşdırmaq
+3. Mənbələrin tapılması və qiymətləndirilməsi
+4. Tənqidi oxu və qeydlər
+5. Tezis və arqumentasiya
+6. Abzasın quruluşu
+7. Parafraz, ümumiləşdirmə və sitat
+8. İstinad üslubları (APA, Harvard, MLA)
+9. Plagiatdan qaçmaq
+10. Redaktə, korrektura və rəylərlə iş
+# Əsas ideyalar
+- Akademik mətn sübutlarla və düzgün göstərilmiş mənbələrlə dəstəklənən aydın arqument təqdim edir.
+- Yazmazdan əvvəl planlaşdırın: sualı anlayın, mənbələri toplayın, plan qurun.
+- **Tezis** əsas fikri ifadə edir; hər abzas onu dəstəkləməlidir.
+- Etibarlı mənbələrdən istifadə edin: resenziyalı jurnallar, elmi kitablar və rəsmi məlumatlar.
+- Başqalarının fikirlərinin, sözlərinin və məlumatlarının müəllifini həmişə göstərin.
+# Terminlər, düsturlar və modellər
+- **Esse quruluşu**: giriş (kontekst, tezis, plan), əsas abzaslar, nəticə (yekun, çıxarışlar).
+- **PEEL abzası**: Point (fikir), Evidence (sübut), Explanation (izah), Link (əlaqə).
+- **Parafraz**: başqasının fikri öz sözlərinizlə və öz quruluşunuzla, istinadla.
+- **Ehtiyatlı ifadələr (hedging)**: qəti olmayan iddialar üçün "göstərir ki", "ola bilər", "görünür" kimi sözlər.
+- **Mətndaxili istinad** (APA): (Müəllif, İl); sonda tam ədəbiyyat siyahısı.
+- Mənbələr üçün **CRAAP testi**: aktuallıq, uyğunluq, nüfuz, dəqiqlik, məqsəd.
+# Nəzəriyyələr, nümunələr və sübutlar
+- İlkin mənbələr orijinal məlumat və ya sənədlərdir; ikinci dərəcəli mənbələr onları şərh edir.
+- Əlaqələndirici sözlər ("lakin", "əksinə", "buna görə də") oxucunu arqument boyunca aparır.
+- Qaralamalara verilən rəylər son anda edilən düzəlişlərdən daha çox kömək edir.
+# İmtahan tələləri
+- Mənbənin bir neçə sözünü istinadsız dəyişmək yenə də plagiatdır.
+- Danışıq ifadələrindən, jarqondan və əsassız ümumiləşdirmələrdən ("hamı bilir") qaçın.
+- Nəticədə yeni sübut gətirilmir.
+# Özünü yoxla
+- "Universitetlər tədrisdə Aİ alətlərindən istifadə etməlidirmi?" mövzusu üçün tezis yazın.
+- Uzun sitatı düzgün istinadlı parafraza çevirin.
+- Bir mənbəni CRAAP testi ilə qiymətləndirin.
+## cards
+Tezis nədir? :: Essenin əsas fikrini və ya arqumentini ifadə edən aydın cümlə.
+PEEL nə deməkdir? :: Point, Evidence, Explanation, Link: fikir, sübut, izah, əlaqə.
+Parafraz nədir? :: Mənbənin fikrini öz sözlərinizlə və öz quruluşunuzla, istinadla ifadə etmək.
+APA üzrə mətndaxili istinad formatı? :: (Müəllif, İl), məsələn (Smith, 2021).
+Ehtiyatlı ifadələr nədir? :: Qəti olmayan iddialar üçün "ola bilər" və ya "göstərir ki" kimi sözlərdən istifadə.
+CRAAP testi nəyi yoxlayır? :: Mənbənin aktuallığını, uyğunluğunu, nüfuzunu, dəqiqliyini və məqsədini.
+İlkin və ikinci dərəcəli mənbələr arasında fərq? :: İlkinlər orijinal məlumat və ya sənədlərdir; ikinci dərəcəlilər onları təhlil edir.
+Girişdə nə olmalıdır? :: Kontekst, tezis və essenin planı.
+Nəticədə yeni sübut gətirmək lazımdırmı? :: Xeyr; nəticə yekun vurur və çıxarışlar edir.
+Mənbənin bir neçə sözünü istinadsız dəyişmək olarmı? :: Xeyr, bu plagiatdır.
+## quiz
+Akademik esse üçün ən etibarlı mənbə hansıdır? | Təsadüfi bloq | *Resenziyalı jurnalda məqalə | Sosial şəbəkə paylaşımı | Reklam || Resenziya dərcdən əvvəl keyfiyyəti yoxlayır.
+Hansı söz ehtiyatlı ifadədir? | Sübut edir | Həmişə | *Göstərir ki | Heç vaxt || "Göstərir ki" ehtiyatlı iddiaya işarədir.
+PEEL-də "E" hərfləri nəyi bildirir? | Ending və Example | *Evidence və Explanation | Essay və Edit | Effect və Extra || Point, Evidence, Explanation, Link.
+Hansı plagiatdır? | İstinadlı sitat | İstinadlı parafraz | *Başqasının arqumentini istinadsız istifadə etmək | Mənbələri göstərmək || Fikirlər öz sözlərinlə yazılsa belə istinad tələb edir.
+Tezis adətən harada olur? | Nəticədə | *Girişin sonunda | Ədəbiyyat siyahısında | Haşiyədə || O, esseni əvvəldən çərçivəyə salır.
+Hansı daha akademikdir? | "Çox adam bunun pis olduğunu düşünür" | *"Bir sıra tədqiqatlar mənfi təsirlər barədə məlumat verir" | "Hamı bilir ki, pisdir" | "Bu, super zərərlidir" || Konkret, məlumata əsaslanan və formal üslubdadır.

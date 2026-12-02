@@ -2391,16 +2391,17 @@ setInterval(()=>{if(!document.hidden&&cur.view==='home')renderQuests()},60000);
 /* ---------- ready-made course content (courses/<lang>/<slug>.json) ---------- */
 const CRS={};
 const crsSlug=n=>String(n).toLowerCase().replace(/&/g,'and').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
-async function crsLoad(sub){if(CRS[sub]!==undefined)return CRS[sub]&&typeof CRS[sub]==='object';CRS[sub]='loading';
-  for(const l of [...new Set([LANG||'en','en'])]){try{const r=await fetch(`courses/${l}/${crsSlug(sub)}.json`);if(r.ok){const d=await r.json();d.lang=l;CRS[sub]=d;return true}}catch(e){}}
-  CRS[sub]=null;return false}
-function crsApply(t){if(!t||!t.startsWith('s:')||cur.focus)return false;const d=CRS[t.slice(2)];if(!d||typeof d!=='object')return false;
+async function crsLoad(sub){const k=(LANG||'en')+'|'+sub;if(CRS[k]!==undefined)return CRS[k]&&typeof CRS[k]==='object';CRS[k]='loading';
+  for(const l of [...new Set([LANG||'en','en'])]){try{const r=await fetch(`courses/${l}/${crsSlug(sub)}.json`);if(r.ok){const d=await r.json();d.lang=l;CRS[k]=d;return true}}catch(e){}}
+  CRS[k]=null;return false}
+function crsApply(t){if(!t||!t.startsWith('s:')||cur.focus)return false;const d=CRS[(LANG||'en')+'|'+t.slice(2)];if(!d||typeof d!=='object')return false;
   const key=deckKey(),o=S.decks[key]||{key};let ch=false;
-  for(const f of ['guide','cards','quiz'])if(!(o[f]&&o[f].length)&&d[f]&&d[f].length){o[f]=JSON.parse(JSON.stringify(d[f]));(o.ready=o.ready||{})[f]=d.lang;ch=true}
+  for(const f of ['guide','cards','quiz']){if(!d[f]||!d[f].length)continue;const mine=o.ready&&o.ready[f];
+    if(!(o[f]&&o[f].length)||(mine&&mine!==d.lang)){o[f]=JSON.parse(JSON.stringify(d[f]));(o.ready=o.ready||{})[f]=d.lang;ch=true;if(f==='cards')fc=null;if(f==='quiz')qz=null}}
   if(ch){S.decks[key]=o;try{put('d-'+slug(key),o)}catch(e){}}return ch}
 {const _rs=renderStage;renderStage=function(){const t=cur.target;
   if(t&&t.startsWith('s:')&&!cur.focus&&!TESTS[t.slice(2)]){const sub=t.slice(2);
-    if(CRS[sub]===undefined)crsLoad(sub).then(ok=>{if(ok&&crsApply(t)&&cur.view==='study'&&cur.target===t)renderStage()});else crsApply(t)}
+    if(CRS[(LANG||'en')+'|'+sub]===undefined)crsLoad(sub).then(ok=>{if(ok&&crsApply(t)&&cur.view==='study'&&cur.target===t)renderStage()});else crsApply(t)}
   _rs();
   try{const o=holder(),f=cur.mode==='summary'?'guide':cur.mode;if(o&&o.ready&&o.ready[f]&&o[f]&&o[f].length&&!(gen&&gen.key===deckKey())){const st=$('#stage');if(st&&!st.querySelector('.ready'))st.insertAdjacentHTML('afterbegin',`<p class="ready">${svgI(IC.check)}<span>${tr('Ready-made by AzPrep. Written with AI as a general course overview, so check it against your own syllabus.')}</span></p>`)}}catch(e){}}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-act^="gen-"]');if(!b)return;const f={'gen-guide':'guide','gen-cards':'cards','gen-quiz':'quiz'}[b.dataset.act];try{const o=holder();if(f&&o&&o.ready)delete o.ready[f]}catch(x){}},true);

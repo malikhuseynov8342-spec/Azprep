@@ -1,0 +1,388 @@
+@@ Human Anatomy I
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Anatomik vəziyyət, müstəvilər, istiqamətlər və bədən nahiyələri
+2. Sümüklər: quruluşu, təsnifatı və ox skeleti
+3. Ətraf skeleti: yuxarı və aşağı ətraf sümükləri
+4. Oynaqlar: lifli, qığırdaqlı və sinovial; hərəkət növləri
+5. Əzələ toxuması və skelet əzələlərinin quruluşu
+6. Yuxarı ətraf əzələləri və bazu kələfi
+7. Aşağı ətraf əzələləri və bel-oma kələfi
+8. Kürək, döş qəfəsinin divarı və qarın divarı
+9. Baş və boyun: kəllə, kəllə çuxurları və dəlikləri
+10. Səth anatomiyası və vizualizasiyanın əsasları
+# Əsas ideyalar
+- Bütün təsvirlər **anatomik vəziyyətə** əsaslanır: ayaq üstə, üz qabağa, ovuclar qabağa, ayaqlar bir yerdə.
+- Quruluş funksiyanı müəyyən edir: sümüyün forması, oynaq səthləri və əzələ bərkimə yerləri mümkün hərəkətləri izah edir.
+- Əzələ üzərindən keçdiyi oynaqlara təsir edir; onun funksiyası **başlanğıc**, **bərkimə** nöqtəsi və dartılma istiqaməti ilə müəyyən olunur.
+- Sinirlər əzələləri bölmələr üzrə innervasiya edir, buna görə bir sinirin zədəsi tanınan zəiflik mənzərəsi yaradır.
+- Skelet 206 sümükdən ibarətdir: **ox skeleti** (kəllə, onurğa sütunu, qabırğalar, döş sümüyü) və **ətraf skeleti** (ətraflar və onların qurşaqları).
+# Terminlər, düsturlar və modellər
+- **Sagittal / frontal / horizontal müstəvilər**: bədəni sağ-sol, ön-arxa və yuxarı-aşağı hissələrə ayırır.
+- **Proksimal / distal**: ətrafın gövdəyə birləşdiyi yerə daha yaxın və ya daha uzaq.
+- **Sinovial oynaq**: boşluğu, oynaq qığırdağı, sinovial qişası və kapsulu olan oynaq; ən hərəkətli növ.
+- **Bükülmə / açılma, aparma / gətirmə, fırlanma, dairəvi hərəkət**: əsas hərəkətlər.
+- **Dermatom / miotom**: bir onurğa beyni siniri ilə innervasiya olunan dəri sahəsi / əzələ qrupu.
+# Nəzəriyyələr, nümunələr və sübutlar
+- **Bazu kələfi (C5-T1)** əzələ-dəri, qoltuqaltı, mil, orta və dirsək sinirlərini verir.
+- Erb iflici (yuxarı kötük, C5-C6) "ofisiant əli" vəziyyəti yaradır; Klümpke iflici (C8-T1) əlin kiçik əzələlərini zədələyir.
+- Bazu sümüyünün cərrahi boynunun sınığı qoltuqaltı siniri, diafizin sınığı isə mil sinirini təhlükəyə atır ("sallanan əl").
+# İmtahan tələləri
+- Pronasiya və supinasiya bilək oynağında deyil, mil-dirsək oynaqlarında baş verir.
+- "Anatomik tabaqqabı" nahiyəsindən mil arteriyası keçir; burada ağrı qayıqvari sümüyün sınığına işarədir.
+- Hər əzələ qrupunun sinirini, arteriyasını və funksiyasını ayrı-ayrı siyahılarla deyil, birlikdə öyrənin.
+# Özünü yoxla
+- Bazu sümüyü diafizinin sınığında hansı sinir təhlükədədir və hansı əlamət görünəcək?
+- Diz və bud oynaqlarını təsnif edin və onların sabitliyini müqayisə edin.
+- Xəstə qolunu 15°-dən çox kənara apara bilmir: hansı əzələlər və sinir zədələnmiş ola bilər?
+## cards
+Anatomik vəziyyət nədir? :: Düz dayanmaq, üz qabağa, qollar yanda ovuclar qabağa, ayaqlar bir yerdə.
+Bədəni sağ və sol hissələrə hansı müstəvi bölür? :: Sagittal (median) müstəvi.
+Yetkin insanın skeletində neçə sümük var? :: 206.
+Quruluşa görə oynaqların üç əsas növünü adlandırın. :: Lifli, qığırdaqlı və sinovial.
+Bazu kələfini hansı köklər əmələ gətirir? :: C5-dən T1-ə qədər.
+"Sallanan əl" hansı sinirin zədəsində olur? :: Mil sinirinin.
+Fırladıcı manjeti hansı əzələlər təşkil edir? :: Tinüstü, tinaltı, kiçik girdə və kürəkaltı əzələlər.
+Qoltuqaltı sinir nəyi innervasiya edir? :: Deltayabənzər və kiçik girdə əzələləri, həmçinin deltayabənzər əzələnin aşağı hissəsi üzərindəki dərini.
+Uzadılmış əl üstə yıxılanda tabaqqabı nahiyəsində ağrı ilə hansı sümük tez-tez sınır? :: Qayıqvari sümük.
+Dermatom nədir? :: Bir onurğa beyni sinirinin hiss lifləri ilə innervasiya olunan dəri sahəsi.
+## quiz
+Mil-dirsək oynaqlarında hansı hərəkət baş verir? | Bükülmə | *Pronasiya və supinasiya | Aparma | Dairəvi hərəkət || Pronasiya və supinasiya mil sümüyünü dirsək sümüyü ətrafında fırladır; biləyin özü fırlanmır.
+İlk 15 dərəcədə qolun aparılmasını hansı əzələ başlayır? | Deltayabənzər | *Tinüstü | Trapesiyaşəkilli | Böyük girdə || Tinüstü əzələ aparmanı başlayır, sonra deltayabənzər davam etdirir.
+Erb iflici bazu kələfinin hansı hissəsini zədələyir? | Aşağı kötük C8-T1 | *Yuxarı kötük C5-C6 | Medial dəstə | Arxa dəstə || Yuxarı kötüyün zədəsi "ofisiant əli" vəziyyəti yaradır.
+Hansı oynaq növü ən hərəkətlidir? | Lifli | Qığırdaqlı | *Sinovial | Sindesmoz || Sinovial oynaqların boşluğu və kapsulu sərbəst hərəkətə imkan verir.
+"Gövdədən daha uzaq" mənasını hansı termin verir? | Proksimal | Medial | *Distal | Yuxarı || Distal ətrafın bərkimə yerindən uzaq hissələrini təsvir edir.
+Anatomik tabaqqabı nahiyəsində hansı struktur yerləşir? | Dirsək arteriyası | *Mil arteriyası | Orta sinir | Dirsək siniri || Mil arteriyası tabaqqabının dibindən keçir.
+
+@@ Histology and Cell Biology
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Mikroskopiya və preparatların hazırlanması (fiksasiya, hematoksilin-eozin və xüsusi boyalar)
+2. Hüceyrə membranı və nəqliyyat
+3. Orqanoidlər: nüvə, EPŞ, Holci kompleksi, mitoxondrilər, lizosomlar, peroksisomlar
+4. Sitoskelet və hüceyrələrarası əlaqələr
+5. Hüceyrə tsikli, mitoz, meyoz və hüceyrə ölümü
+6. Epitel toxuması: təsnifatı və vəzilər
+7. Birləşdirici toxuma: hüceyrələr, liflər və əsas maddə
+8. Qığırdaq və sümük toxuması
+9. Əzələ toxuması: skelet, ürək və saya
+10. Sinir toxuması: neyronlar və qliya
+# Əsas ideyalar
+- Orqanizm dörd əsas toxumadan qurulub: **epitel, birləşdirici, əzələ və sinir**.
+- Epitel **qatların sayına** (birqatlı və ya çoxqatlı) və **səth hüceyrələrinin formasına** (yastı, kubvari, prizmatik) görə təsnif olunur.
+- Orqanoidlər funksiyaya uyğundur: zülal ifraz edən hüceyrələrdə dənəvər EPŞ çoxdur; steroid sintez edən hüceyrələrdə hamar EPŞ; aktiv hüceyrələrdə mitoxondrilər çoxdur.
+- Hüceyrələrarası əlaqələr izolə edir (sıx), bərkidir (desmosomlar, adheziv) və ya sitoplazmanı birləşdirir (yarıqlı).
+- **H&E boyası**: hematoksilin turş strukturları (nüvələri) göy-bənövşəyi, eozin əsasi strukturları (sitoplazma, kollagen) çəhrayı rəngə boyayır.
+# Terminlər, düsturlar və modellər
+- **Maye-mozaik model**: hərəkətli zülallar və xolesterin olan fosfolipid ikiqatı.
+- **Apoptoz**: iltihabsız proqramlaşdırılmış hüceyrə ölümü; **nekroz**: iltihabla müşayiət olunan nəzarətsiz ölüm.
+- **I tip kollagen** (sümük, vətər), **II tip** (hialin qığırdaq), **III tip** (retikulyar liflər), **IV tip** (bazal membran).
+- **Ara disklər**: ürək əzələsi hüceyrələri arasındakı əlaqələr (yarıqlı əlaqələr və desmosomlar).
+# Nəzəriyyələr, nümunələr və sübutlar
+- Hüceyrə tsikli: G1, S (DNT replikasiyası), G2, M; nəzarət nöqtələrini siklinlər və CDK-lar idarə edir, p53 isə tsikli dayandıra bilər.
+- Keçid epiteli (urotel) sidik kisəsində dartılır; çoxsıralı kirpikli epitel tənəffüs yollarını örtür.
+- Mielini MSS-də **oliqodendrositlər**, periferik sinir sistemində **Şvann hüceyrələri** əmələ gətirir.
+# İmtahan tələləri
+- Çoxsıralı epitel nüvələr müxtəlif hündürlükdə yerləşsə də, birqatlıdır.
+- Ürək əzələsi eninəzolaqlıdır, amma iradəsizdir; saya əzələdə zolaqlılıq yoxdur.
+- Mitoxondrilərin öz DNT-si var və ana xətti ilə ötürülür.
+# Özünü yoxla
+- Qida borusunu, nazik bağırsağı və alveolları örtən epiteli müəyyən edin.
+- Apoptozu və nekrozu mexanizm və nəticələrə görə müqayisə edin.
+- Plazma hüceyrəsinin sitoplazması H&E boyasında niyə bazofildir?
+## cards
+Dörd əsas toxuma növünü adlandırın. :: Epitel, birləşdirici, əzələ və sinir toxuması.
+Hematoksilin nəyi boyayır? :: Nüvələr və dənəvər EPŞ kimi turş (bazofil) strukturları göy-bənövşəyi rəngə.
+Traxeyanı hansı epitel örtür? :: Qədəhvari hüceyrələri olan çoxsıralı kirpikli prizmatik epitel.
+Alveolları və damarları hansı epitel örtür? :: Birqatlı yastı epitel (damarlarda endotel).
+ATF-ni hansı orqanoid sintez edir? :: Oksidləşdirici fosforlaşma yolu ilə mitoxondri.
+Hansı əlaqə ionların hüceyrələr arasında keçməsinə imkan verir? :: Yarıqlı əlaqə (konnekson).
+Bazal membranı hansı tip kollagen əmələ gətirir? :: IV tip kollagen.
+MSS-də mielini hansı hüceyrələr əmələ gətirir? :: Oliqodendrositlər.
+S fazasında nə baş verir? :: DNT replikasiyası.
+Apoptoz nədir? :: Hüceyrənin büzüşməsi və apoptotik cisimciklərin yaranması ilə iltihabsız proqramlaşdırılmış hüceyrə ölümü.
+## quiz
+Dərinin epidermisi hansı epiteldir? | Birqatlı yastı | *Çoxqatlı yastı buynuzlaşan | Keçid | Birqatlı prizmatik || Keratinli yastı hüceyrə qatları sürtünmədən və su itkisindən qoruyur.
+Zülal ifraz edən hüceyrədə ən çox inkişaf etmiş orqanoid hansıdır? | Hamar EPŞ | *Dənəvər EPŞ | Peroksisom | Lizosom || Dənəvər EPŞ üzərindəki ribosomlar ixrac üçün zülal sintez edir.
+Hialin qığırdaqda hansı tip kollagen var? | I tip | *II tip | III tip | IV tip || II tip kollagen hialin və elastik qığırdaq üçün xarakterikdir.
+Hansı əzələ toxumasında ara disklər var? | Skelet | *Ürək | Saya | Hər üçündə || Ara disklər ürək əzələsi hüceyrələrini elektrik və mexaniki cəhətdən birləşdirir.
+Nekroz haqqında hansı fikir doğrudur? | Həmişə proqramlaşdırılıb | İltihab yaratmır | *Adətən iltihaba səbəb olur | Yalnız embrionlarda olur || Nekrotik hüceyrələr dağılır və onların möhtəviyyatı iltihabı başladır.
+Periferik sinirlərdə mielini nə əmələ gətirir? | Oliqodendrositlər | Astrositlər | *Şvann hüceyrələri | Mikroqliya || Şvann hüceyrələri periferik aksonları mielinləşdirir.
+
+@@ Medical Biochemistry
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Su, pH və buferlər
+2. Amin turşuları və zülalların quruluşu
+3. Fermentlər: kinetika, tənzimləmə və inhibisiya
+4. Karbohidratlar və qlikoliz
+5. Krebs tsikli və oksidləşdirici fosforlaşma
+6. Qlikogen mübadiləsi və qlükoneogenez
+7. Lipidlər: yağ turşularının oksidləşməsi və sintezi, keton cisimləri
+8. Xolesterin və lipoproteinlər
+9. Amin turşuları mübadiləsi və sidik cövhəri tsikli
+10. Vitaminlər, kofermentlər və mübadilənin inteqrasiyası
+# Əsas ideyalar
+- Mübadilə **əsas tənzimləyici fermentlər** və hormonlarla idarə olunur: insulin ehtiyat toplamağı, qlükaqon və adrenalin isə səfərbərliyi gücləndirir.
+- Qlikoliz qlükozanı 2 piruvata çevirir və xalis 2 ATF və 2 NADH verir.
+- Krebs tsikli və tənəffüs zənciri oksigendən istifadə edərək mitoxondrilərdə ATF-nin böyük hissəsini verir.
+- Aclıqda qaraciyər qlükoza (qlükoneogenez) və keton cisimləri sintez edir; uzun aclıqda beyin ketonlara keçir.
+- Zülalların birincili, ikincili, üçüncülü və dördüncülü quruluşu var; forma funksiyanı müəyyən edir.
+# Terminlər, düsturlar və modellər
+- **Henderson-Hasselbalx tənliyi**: pH = pKa + log([A−]/[HA]).
+- **Mixaelis-Menten tənliyi**: v = Vmax[S]/(Km + [S]); **Km** — sürətin Vmax-ın yarısına bərabər olduğu substrat qatılığı.
+- **Rəqabətli inhibitor**: görünən Km-i artırır, Vmax dəyişmir; **qeyri-rəqabətli**: Vmax-ı azaldır, Km dəyişmir.
+- **Limitləyici fermentlər**: FFK-1 (qlikoliz), HMG-KoA-reduktaza (xolesterin sintezi), karbamoilfosfatsintetaza I (sidik cövhəri tsikli).
+# Nəzəriyyələr, nümunələr və sübutlar
+- Statinlər HMG-KoA-reduktazanı inhibə edir və AŞSL xolesterini azaldır.
+- Fenilketonuriya: fenilalaninhidroksilaza çatışmazlığı; az fenilalaninli pəhrizlə müalicə olunur.
+- Diabetik ketoasidoz: insulin olmadıqda lipoliz və keton istehsalı nəzarətdən çıxır.
+# İmtahan tələləri
+- Aşağı Km yüksək sürət deyil, yüksək yaxınlıq deməkdir.
+- Eritrositlərdə mitoxondri yoxdur, buna görə yalnız qlikolizdən asılıdırlar.
+- Yağ turşularından qlükoza almaq olmaz (asetil-KoA xalis qlükoza sintezi vermir).
+# Özünü yoxla
+- Rəqabətli və qeyri-rəqabətli inhibisiya üçün Laynuiver-Berk qrafikini qurun.
+- 24 saatlıq aclıqdan sonra qaraciyərdə hansı yollar aktivdir?
+- 1-ci tip diabetli xəstədə asidozun niyə inkişaf edə biləcəyini izah edin.
+## cards
+Bir qlükoza molekulunun qlikolizindən xalis ATF çıxımı? :: 2 ATF (və 2 NADH).
+Km nədir? :: Reaksiya sürətinin Vmax-ın yarısına bərabər olduğu substrat qatılığı; aşağı Km yüksək yaxınlıq deməkdir.
+Rəqabətli inhibitor Km və Vmax-a necə təsir edir? :: Görünən Km-i artırır; Vmax dəyişmir.
+Qlikolizin limitləyici fermenti? :: Fosfofruktokinaza-1 (FFK-1).
+Xolesterin sintezinin limitləyici fermenti? :: HMG-KoA-reduktaza (statinlərin hədəfi).
+Sidik cövhəri tsikli harada gedir? :: Qaraciyərdə, qismən mitoxondrilərdə, qismən sitozolda.
+Qlikogen sintezini hansı hormon gücləndirir? :: İnsulin.
+Keton cisimləri hansılardır? :: Asetoasetat, beta-hidroksibutirat və aseton.
+Fenilketonuriyada hansı ferment çatışmır? :: Fenilalaninhidroksilaza.
+Hansı hüceyrələr ATF-ni yalnız qlikolizdən alır? :: Eritrositlər, çünki onlarda mitoxondri yoxdur.
+## quiz
+Qeyri-rəqabətli inhibitor hansı parametri dəyişir? | Yalnız Km | *Yalnız Vmax | Hər ikisi artır | Heç biri || O, substrata yaxınlığı (Km) dəyişmədən Vmax-ı azaldır.
+Statinlər hansı fermenti inhibə edir? | Lipoproteinlipaza | *HMG-KoA-reduktaza | Asetil-KoA-karboksilaza | Piruvatkinaza || HMG-KoA-reduktazanın bloklanması qaraciyərdə xolesterin sintezini azaldır.
+Hansı molekuldan xalis qlükoza sintez etmək olmaz? | Laktat | Alanin | Qliserin | *Asetil-KoA || Asetil-KoA Krebs tsiklinə daxil olur və xalis oksaloasetat vermir.
+Yağ turşularının beta-oksidləşməsi harada gedir? | Sitozolda | *Mitoxondri matriksində | Holci kompleksində | Nüvədə || Yağ turşuları karnitinlə daşınır və matriksdə oksidləşir.
+Diabetik ketoasidozda insulinə nisbətən hansı hormon yüksəkdir? | İnsulin | *Qlükaqon | Kalsitonin | Oksitosin || Aşağı insulin və yüksək qlükaqon lipolizi və ketogenezi gücləndirir.
+Henderson-Hasselbalx tənliyi nəyi təsvir edir? | Ferment sürətini | *Bufer məhlulunun pH-nı | Oksigenin birləşməsini | Osmotik təzyiqi || pH = pKa + əsasın turşuya nisbətinin loqarifmi.
+
+@@ Medical Physics and Biophysics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Vahidlər, ölçmə və xətalar
+2. Bədənin mexanikası: qüvvələr, ləngərlər və duruş
+3. Mayelər: təzyiq, axın və qan dövranı
+4. Termodinamika və istilik tənzimi
+5. Membran biofizikası: diffuziya, osmos və membran potensialı
+6. Orqanizmdə elektrik: fəaliyyət potensialı, EKQ və EEQ
+7. Səs və ultrasəs
+8. Gözün optikası və mikroskopiya
+9. İonlaşdırıcı şüalanma və rentgen
+10. Radiasiyadan mühafizə, KT, MRT və nüvə təbabəti
+# Əsas ideyalar
+- Fizika qanunları orqanizmin işini izah edir: ürək nasos, damarlar boru, sinirlər elektrik kabelidir.
+- Qan axını damarın radiusundan güclü asılıdır: radiusu yarıya endirmək axını 16 dəfə azaldır (Puazeyl).
+- Sükunət potensialı (təxminən −70 mV) ion qradiyentləri və əsasən K+ üçün seçici keçiricilik nəticəsində yaranır.
+- Vizualizasiya üsulları müxtəlif fizikaya əsaslanır: rentgen (zəifləmə), USM (əks-səda), MRT (maqnit sahəsində protonların spini).
+- İonlaşdırıcı şüalanma DNT-ni zədələyir; dozalar "ağlabatan dərəcədə mümkün qədər aşağı" saxlanılır (ALARA prinsipi).
+# Terminlər, düsturlar və modellər
+- **Puazeyl qanunu**: Q = πΔPr⁴ / 8ηL.
+- **Laplas qanunu**: divar gərginliyi T = P × r (silindr üçün); anevrizmaların böyüməsini və alveolların surfaktanta ehtiyacını izah edir.
+- **Nernst tənliyi**: E = (RT/zF) ln([ion]xaricdə/[ion]daxildə), K+ üçün təxminən −90 mV.
+- **Fikin diffuziya qanunu**: sürət ∝ sahə × qatılıq fərqi / qalınlıq.
+- **Yarımparçalanma dövrü**: aktivliyin yarıya düşdüyü vaxt; **Qrey (Qr)** udulmuş doza, **Zivert (Zv)** effektiv doza.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Ultrasəs 20 kHs-dən yuxarı tezliklərdir (tibbdə təxminən 2-15 MHs); yüksək tezlik daha yaxşı ayırdetmə, amma daha az dərinlik verir.
+- Doppler effekti qan axınının sürətini ölçməyə imkan verir.
+- MRT ionlaşdırıcı şüalanmadan istifadə etmir, amma metal implantlar və kardiostimulyatorlar təhlükəli ola bilər.
+# İmtahan tələləri
+- Qreyi (udulmuş enerji) və Ziverti (bioloji təsir) qarışdırmayın.
+- Turbulent axın (yüksək Reynolds ədədi) küylərə səbəb olur.
+- Miopiya səpici (çökük) linza, hipermetropiya isə toplayıcı (qabarıq) linza ilə düzəldilir.
+# Özünü yoxla
+- Arteriyanın kiçik daralması niyə qan axınını kəskin azaldır?
+- Nernst tənliyi ilə hiperkaliemiyanın sükunət potensialına təsirini izah edin.
+- Rentgeni, KT-ni, USM-ni və MRT-ni fiziki prinsip, risk və istifadə sahəsinə görə müqayisə edin.
+## cards
+Puazeyl qanununu ifadə edin. :: Axın Q = πΔPr⁴/8ηL, yəni axın radiusun dördüncü dərəcəsindən asılıdır.
+Silindr üçün Laplas qanununu ifadə edin. :: Divar gərginliyi T = təzyiq × radius.
+Neyronun tipik sükunət potensialı? :: Təxminən −70 mV.
+Sükunət potensialını əsasən hansı ion müəyyən edir? :: Kalium (K+).
+Tibbi ultrasəs hansı tezliklərdən istifadə edir? :: Təxminən 2-15 MHs.
+Tibbdə Doppler effekti nəyi ölçür? :: Qan axınının sürətini və istiqamətini.
+Qrey ilə Zivert arasında fərq nədir? :: Qrey kq başına udulmuş enerjidir; Zivert bioloji təsiri nəzərə alan dozadır.
+Miopiyanı hansı linza düzəldir? :: Səpici (çökük) linza.
+MRT ionlaşdırıcı şüalanmadan istifadə edirmi? :: Xeyr; güclü maqnit sahəsi və radiodalğalardan istifadə edir.
+ALARA nə deməkdir? :: Şüalanma dozaları ağlabatan dərəcədə mümkün qədər aşağı olmalıdır.
+## quiz
+Arteriyanın radiusu yarıya ensə, axın təxminən nəyə qədər azalar? | Yarıya | Dörddə birə | Səkkizdə birə | *On altıda birə || Axın r⁴-dən asılıdır, (1/2)⁴ = 1/16.
+Hansı vizualizasiya üsulu ionlaşdırıcı şüalanmadan istifadə etmir? | KT | Rentgen | *MRT | PET || MRT maqnit sahələri və radiodalğalardan istifadə edir.
+Nernst tənliyi nəyi hesablayır? | Arterial təzyiqi | *İonun tarazlıq potensialını | Şüalanma dozasını | Linzanın optik gücünü || İonun xalis axınının sıfır olduğu gərginliyi verir.
+Ultrasəsin tezliyi artanda nə olur? | *Ayırdetmə yaxşılaşır, dərinlik azalır | Ayırdetmə pisləşir, dərinlik artır | Şüalanma artır | Heç nə dəyişmir || Yüksək tezliklər tez udulur, amma daha incə detalları ayırır.
+Şüalanmanın bioloji təsirini hansı vahid ölçür? | Qrey | Bekkerel | *Zivert | Tesla || Zivert şüalanma növünü və toxumanın həssaslığını nəzərə alır.
+Laplas qanunu nəyi izah edir? | Mielinli sinirlər daha sürətli keçirir | *Böyük anevrizmalar daha tez partlayır | Ultrasəs əks olunur | Qlükoza diffuziya edir || Gərginlik radiusla artır, buna görə böyük anevrizmaların divarı daha çox yüklənir.
+
+@@ Medical Chemistry
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Atomun quruluşu, kimyəvi rabitə və molekullararası qüvvələr
+2. Məhlullar: qatılığın ifadə üsulları və kolliqativ xassələr
+3. Osmos, osmolyarlıq və toniklik
+4. Kimyəvi termodinamika və tarazlıq
+5. Reaksiya kinetikası və kataliz
+6. Turşular, əsaslar, pH və orqanizmin bufer sistemləri
+7. Oksidləşmə-reduksiya reaksiyaları və elektrokimya
+8. Kompleks birləşmələr və biologiyada metal ionları
+9. Üzvi kimyanın əsasları: funksional qruplar və izomeriya
+10. Bioloji əhəmiyyətli üzvi birləşmələr
+# Əsas ideyalar
+- Orqanizmin mayeləri məhluldur; onların qatılığı və osmotik təzyiqi suyun bölmələr arasında hərəkətini idarə edir.
+- Qanın pH-ı əsasən bikarbonat buferi, həmçinin fosfat və zülal (hemoqlobin) buferləri ilə **7,35-7,45** həddində saxlanılır.
+- Reaksiyalar sərbəst enerji ilə idarə olunur: mənfi ΔG öz-özünə getmə deməkdir; fermentlər reaksiyanı sürətləndirir, amma ΔG-ni dəyişmir.
+- Funksional qruplar dərmanların və biomolekulların reaksiya qabiliyyətini və həllolmasını müəyyən edir.
+- İzomerlərin təsiri çox fərqli ola bilər; fermentlər və reseptorlar adətən yalnız bir enantiomeri tanıyır.
+# Terminlər, düsturlar və modellər
+- **Molyarlıq** — bir litr məhlulda həll olmuş maddənin mol sayı; **osmolyarlıq** bütün həll olmuş hissəcikləri sayır.
+- **Fizioloji məhlul** — 0,9% NaCl, plazma ilə təxminən izotonikdir (təxminən 290 mOsm/l).
+- **ΔG = ΔH − TΔS**.
+- **pH = −lg[H+]**; bikarbonat sistemi: CO2 + H2O ⇌ H2CO3 ⇌ H+ + HCO3−.
+- **Xirallıq**: dörd müxtəlif qrupla birləşmiş karbon atomu iki güzgü enantiomer verir.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Hipotonik məhlulda eritrositlər şişir və partlayır (hemoliz); hipertonik məhlulda büzüşür.
+- Ağciyərlər CO2-ni (tez), böyrəklər HCO3−-ü (yavaş) tənzimləyərək pH pozuntularını düzəldir.
+- Hemoqlobin hemdə koordinasiya olunmuş Fe2+ saxlayır — klassik kompleks birləşmə.
+# İmtahan tələləri
+- NaCl iki iona ayrıldığı üçün onun osmolyarlığı molyarlığından təxminən iki dəfə çoxdur.
+- Katalizator aktivləşmə enerjisini azaldır, amma tarazlığı yerindən oynatmır.
+- Bikarbonat əvvəlcə normal görünsə belə, pH 7,35-dən aşağıdırsa, bu asidozdur.
+# Özünü yoxla
+- 0,15 M NaCl məhlulunun osmolyarlığını hesablayın.
+- Bikarbonat buferinin turşu əlavə olunanda necə reaksiya verdiyini izah edin.
+- Niyə dərmanın bir enantiomeri aktiv, digəri isə aktiv olmaya bilər?
+## cards
+Qanın normal pH həddi? :: 7,35-7,45.
+Əsas hüceyrəxarici bufer? :: Bikarbonat (HCO3−/CO2) bufer sistemi.
+Plazmanın normal osmolyarlığı? :: Təxminən 285-295 mOsm/l.
+Hipotonik məhlulda eritrositlərə nə olur? :: Su qəbul edir, şişir və partlaya bilər (hemoliz).
+Mənfi ΔG nə deməkdir? :: Reaksiya öz-özünə gedir (ekzerqonik).
+Katalizator tarazlıq sabitini dəyişirmi? :: Xeyr; yalnız tarazlığa çatmağı sürətləndirir.
+pH düsturu? :: pH = −lg[H+].
+Xiral karbon atomu nədir? :: Dörd müxtəlif qrupla birləşmiş, üst-üstə düşməyən iki güzgü izomer verən karbon atomu.
+Hemin mərkəzində hansı metal ionu var? :: Dəmir (Fe2+).
+Fizioloji məhlulun qatılığı? :: 0,9% NaCl.
+## quiz
+0,15 M NaCl-in osmolyarlığı təxminən? | 0,15 Osm/l | *0,30 Osm/l | 0,45 Osm/l | 0,075 Osm/l || NaCl iki hissəciyə dissosiasiya edir, osmolyarlıq iki dəfə artır.
+Bikarbonatı dəyişərək pH-ı hansı orqan düzəldir? | Ağciyərlər | Qaraciyər | *Böyrəklər | Dalaq || Böyrəklər saatlar və günlər ərzində HCO3− və H+-ı geri sorur və ya xaric edir.
+Katalizator necə təsir edir? | ΔG-ni artırır | Tarazlığı dəyişir | *Aktivləşmə enerjisini azaldır | Enerji əlavə edir || Daha az enerji tələb edən reaksiya yolu açır.
+Hipertonik məhlulda eritrositlər? | Partlayır | *Büzüşür | Dəyişmir | Bölünür || Su osmosla hüceyrədən çıxır.
+Hansı əlaqə düzgündür? | ΔG = ΔH + TΔS | *ΔG = ΔH − TΔS | ΔG = TΔS − ΔH | ΔG = ΔH × T || Gibbs enerjisi entalpiya və entropiyanı birləşdirir.
+Metabolik asidozun tənəffüs kompensasiyası? | Daha seyrək tənəffüs | *Daha tez və dərin tənəffüs | Dəyişiklik yoxdur | Nəfəsi saxlamaq || CO2-nin xaric edilməsi pH-ı yüksəldir.
+
+@@ Latin Medical Terminology
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Latın əlifbası, tələffüz və vurğu
+2. İsimlər: cins və beş hallanma
+3. Anatomik terminlər: adlıq və yiyəlik hal
+4. Sifətlər və onların isimlə uzlaşması
+5. Klinik terminlərdə yunan və latın kökləri
+6. Prefikslər və suffikslər
+7. Klinik terminologiya: xəstəliklər və prosedurlar
+8. Əczaçılıq terminologiyası və dərman adları
+9. Latın dilində resept
+10. Geniş yayılmış ixtisarlar
+# Əsas ideyalar
+- Tibbi terminlər **köklərdən**, **prefikslərdən** və **suffikslərdən** qurulur, buna görə tanış olmayan sözü açmaq olar.
+- Anatomiyada əsasən **latın dili** (musculus, vena), klinik terminlərdə isə çox vaxt **yunan** kökləri (cardio-, gastro-, -itis) işlədilir.
+- Anatomik adlar adətən belə qurulur: isim + yiyəlik haldakı isim + sifət: *musculus flexor carpi radialis*.
+- Sifət isimlə cinsdə, kəmiyyətdə və halda uzlaşır.
+- Reseptlərdə sabit latın ifadələri və ixtisarlar işlədilir.
+# Terminlər, düsturlar və modellər
+- **-itis** iltihab; **-ectomia** çıxarılma; **-tomia** kəsilmə; **-stomia** dəlik (fistula) yaradılması; **-algia** ağrı; **-aemia** qanın vəziyyəti; **-oma** şiş; **-logia** elm.
+- **hyper-** normadan yuxarı; **hypo-** normadan aşağı; **brady-** yavaş; **tachy-** sürətli; **dys-** pozulma; **a-/an-** olmama.
+- **Yunan və latın kökləri**: böyrək = nephr- (yun.) / ren- (lat.); qaraciyər = hepat- / jecur; ağız = stomat- / or-.
+- **Rp.** (Recipe, götür); **D.S.** (ver, işarələ); **t.i.d.** gündə üç dəfə; **p.o.** ağızdan.
+# Nəzəriyyələr, nümunələr və sübutlar
+- *Appendicitis*: appendix + -itis, soxulcanabənzər çıxıntının iltihabı.
+- *Nephrectomia*: böyrəyin çıxarılması; *gastrotomia*: mədənin kəsilməsi; *colostomia*: yoğun bağırsağın dəriyə çıxarılması.
+- *Vena cava superior*: "yuxarı boş vena", sifət qadın cinsli *vena* ismi ilə uzlaşır.
+# İmtahan tələləri
+- -tomia (kəsmək), -ectomia (çıxarmaq) və -stomia (dəlik yaratmaq) tez-tez qarışdırılır.
+- Yiyəlik hal sonluqları hallanmaya görə fərqlənir: *vertebra → vertebrae*, *musculus → musculi*, *os → ossis*.
+- Reseptdə dərman forması adından sonra dərmanın adı yiyəlik halda yazılır: *Tabulettae Paracetamoli*.
+# Özünü yoxla
+- Tərcümə edin və açın: *hepatomegalia*, *bradycardia*, *cholecystectomia*.
+- *Arteria* və *vena* sözlərini təkdə və cəmdə yiyəlik halda yazın.
+- Tabletlər üçün latın formasında sadə resept yazın.
+## cards
+-itis suffiksi nə deməkdir? :: İltihab.
+-ectomia nə deməkdir? :: Cərrahi çıxarılma.
+-tomia nə deməkdir? :: Kəsilmə, yarma.
+-stomia nə deməkdir? :: Cərrahi yolla dəlik (fistula) yaradılması.
+Böyrək üçün yunan kökü? :: Nephr- (latınca: ren-).
+Qaraciyər üçün yunan kökü? :: Hepat-.
+Tachycardia nə deməkdir? :: Sürətli ürək döyüntüsü.
+Reseptdə Rp. nə deməkdir? :: Recipe, "götür".
+Vertebra sözünün təkdə yiyəlik halı? :: Vertebrae.
+Hypoglycaemia nə deməkdir? :: Qanda qlükozanın aşağı olması.
+## quiz
+Cholecystectomia nə deməkdir? | Öd kisəsinin iltihabı | *Öd kisəsinin çıxarılması | Öd daşları | Öd kisəsində dəlik || chole- öd, cyst- kisə, -ectomia çıxarılma.
+"Yavaş" mənasını hansı prefiks verir? | Tachy- | *Brady- | Hyper- | Dys- || Brady- yavaş deməkdir, məsələn bradycardia.
+-algia nə deməkdir? | Ödem | Şiş | *Ağrı | Qan || Neuralgia sinir boyunca ağrıdır.
+Gastrotomia nə deməkdir? | Mədənin çıxarılması | *Mədənin kəsilməsi | Mədənin iltihabı | Mədənin dəriyə fistulası || -tomia kəsmək deməkdir.
+Musculus sözünün yiyəlik halının sonluğu hansıdır? | Musculus | *Musculi | Musculum | Musculae || İkinci hallanmanın kişi cinsli isimləri təkdə yiyəlik halda -i ilə bitir.
+Hepatomegalia nə deməkdir? | Qaraciyər ağrısı | *Qaraciyərin böyüməsi | Qaraciyərin çıxarılması | Qaraciyər şişi || -megalia böyümə deməkdir.
+
+@@ Introduction to Medicine
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Təbabətin tarixi və həkimin rolu
+2. Tibb etikası: prinsiplər və kodekslər
+3. Pasiyent yönümlü yardım və ünsiyyət
+4. Anamnezin toplanması
+5. Fiziki müayinənin əsasları və həyati göstəricilər
+6. Sübuta əsaslanan təbabət
+7. Səhiyyə sistemləri və ilkin tibbi yardım
+8. İnfeksiya nəzarəti və əl gigiyenası
+9. Pasiyent təhlükəsizliyi və tibbi səhvlər
+10. Peşəkarlıq, məxfilik və komanda işi
+# Əsas ideyalar
+- Təbabət elmi, klinik bacarıqları və etikanı birləşdirir; pasiyentin rifahı birinci yerdədir.
+- Tibb etikasının dörd prinsipi: **muxtariyyət, xeyirxahlıq, zərər verməmək və ədalət**.
+- Yaxşı toplanmış anamnez diaqnozların çoxunu verir; müayinə və analizlər onları təsdiqləyir və ya dəqiqləşdirir.
+- Sübuta əsaslanan təbabət ən yaxşı elmi dəlilləri, klinik təcrübəni və pasiyentin dəyərlərini birləşdirir.
+- Əl gigiyenası xəstəxanadaxili infeksiyalara qarşı ən effektiv tədbirdir.
+# Terminlər, düsturlar və modellər
+- **Məlumatlı razılıq**: fəaliyyət qabiliyyətli pasiyent riskləri, faydaları və alternativləri anlayaraq könüllü razılıq verir.
+- **Məxfilik**: pasiyent haqqında məlumat yalnız onun razılığı ilə və ya qanun tələb etdikdə ötürülür.
+- **Həyati göstəricilər**: bədən temperaturu, nəbz, tənəffüs tezliyi, arterial təzyiq, oksigen saturasiyası.
+- **Anamnezin quruluşu**: şikayətlər, hazırkı xəstəliyin tarixi, keçirilmiş xəstəliklər, dərmanlar və allergiyalar, ailə anamnezi, sosial anamnez, sistemlər üzrə sorğu.
+- **Sübut iyerarxiyası**: yuxarıda sistematik icmallar və meta-analizlər, sonra RNT, kohort, "hal-nəzarət" tədqiqatları, hal seriyaları və ekspert rəyi.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Hippokrat andı: "hər şeydən əvvəl zərər vermə" daxil olmaqla həkim vəzifələrinin erkən ifadəsi.
+- Zemmelveys 1840-cı illərdə əl yumağın doğuş qızdırmasından ölümləri azaltdığını göstərdi.
+- ÜST-ün "Əl gigiyenasının 5 anı" tibb işçisinin əllərini nə vaxt təmizləməli olduğunu müəyyən edir.
+# İmtahan tələləri
+- Razılıq konkret olmalıdır və istənilən vaxt geri götürülə bilər.
+- Xeyirxahlıq (yaxşılıq etmək) və zərər verməmək ayrı-ayrı prinsiplərdir.
+- Böyüklərdə sükunətdə normal nəbz dəqiqədə 60-100, tənəffüs tezliyi isə təxminən 12-20-dir.
+# Özünü yoxla
+- Tibb etikasının dörd prinsipini bir klinik nümunə ilə izah edin.
+- Tam anamnezin bölmələrini sadalayın.
+- RNT niyə hal seriyasından daha güclü sübut verir?
+## cards
+Tibb etikasının dörd prinsipini adlandırın. :: Muxtariyyət, xeyirxahlıq, zərər verməmək və ədalət.
+Məlumatlı razılıq nədir? :: Riskləri, faydaları və alternativləri anlayan fəaliyyət qabiliyyətli pasiyentin könüllü razılığı.
+Həyati göstəricilər hansılardır? :: Temperatur, nəbz, tənəffüs tezliyi, arterial təzyiq və oksigen saturasiyası.
+Böyüklərdə sükunətdə normal nəbz? :: Dəqiqədə 60-100 vurğu.
+Böyüklərdə normal tənəffüs tezliyi? :: Dəqiqədə təxminən 12-20 nəfəs.
+Sübuta əsaslanan təbabət nədir? :: Ən yaxşı elmi dəlillərin klinik təcrübə və pasiyentin dəyərləri ilə birləşdirilməsi.
+Sübut iyerarxiyasının zirvəsində nə var? :: Sistematik icmallar və meta-analizlər.
+Əl yumağın doğuş qızdırmasının qarşısını aldığını kim göstərdi? :: İqnas Zemmelveys, 1840-cı illərdə.
+Zərər verməmək prinsipi nə deməkdir? :: Pasiyentə zərər vurmaqdan çəkinmək.
+İnfeksiya nəzarətinin ən effektiv tədbiri hansıdır? :: Əl gigiyenası.
+## quiz
+Pasiyentin özünün qərar vermək hüququna hörməti hansı prinsip ifadə edir? | Ədalət | *Muxtariyyət | Xeyirxahlıq | Zərər verməmək || Muxtariyyət pasiyentin məlumatlı seçim hüququdur.
+Müalicə üçün ayrıca tədqiqatda ən güclü sübutu hansı dizayn verir? | Hal təsviri | Kohort tədqiqatı | *Randomizə olunmuş nəzarətli tədqiqat | Ekspert rəyi || Randomizasiya sistematik xətaları və qarışdırıcı amilləri azaldır.
+Hansı həyati göstərici DEYİL? | Nəbz | Arterial təzyiq | *Qanda qlükoza | Tənəffüs tezliyi || Qlükoza standart həyati göstərici deyil, analizdir.
+Fəaliyyət qabiliyyətli pasiyent müalicədən imtina edir. Həkim nə etməlidir? | Yenə də müalicə etsin | *Riskləri izah edib qərara hörmət etsin | Ailədən qərar versin deyə xahiş etsin | Qeydsiz evə buraxsın || Muxtariyyət fəaliyyət qabiliyyətli böyüyün müalicədən imtina edə bilməsi deməkdir.
+Zemmelveys nə ilə tanınır? | Penisilini kəşf etməklə | *Əl yumağı tətbiq etməklə | Stetoskopu ixtira etməklə | Tibb bacılığının əsasını qoymaqla || Onun əl yuma qaydası ana ölümünü azaltdı.
+Anamnezin hansı bölməsi siqaret çəkmə və peşəni əhatə edir? | Keçirilmiş xəstəliklər | Ailə anamnezi | *Sosial anamnez | Sistemlər üzrə sorğu || Sosial anamnez həyat tərzini, işi və yaşayış şəraitini əhatə edir.

@@ -1,0 +1,458 @@
+@@ Principles of Microeconomics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Qıtlıq, alternativ xərc və istehsal imkanları əyrisi
+2. Tələb, təklif və bazar tarazlığı
+3. Elastiklik
+4. Dövlət müdaxiləsi: qiymət nəzarəti və vergilər
+5. İstehlakçı seçimi və faydalılıq
+6. İstehsal və xərclər
+7. Tam rəqabət
+8. İnhisar
+9. İnhisarçı rəqabət və oliqopoliya
+10. Bazar uğursuzluqları: xarici effektlər və ictimai nemətlər
+# Əsas ideyalar
+- Resurslar məhduddur, buna görə hər seçimin **alternativ xərci** var: əldən verilən ən yaxşı imkan.
+- Bazar tələbin həcmi təklifin həcminə bərabər olduqda **tarazlığa** gəlir.
+- Qiymətin dəyişməsi əyri *boyunca* hərəkətdir; digər amillərin (gəlir, zövqlər, resurs qiyməti) dəyişməsi əyrini *sürüşdürür*.
+- Firma mənfəəti **son hədd gəliri = son hədd xərci (MR = MC)** nöqtəsində maksimuma çatdırır.
+- Xarici effektlər, ictimai nemətlər, bazar gücü və ya informasiya problemləri olduqda bazar uğursuz ola bilər.
+# Terminlər, düsturlar və modellər
+- **Tələbin qiymət elastikliyi** = tələb həcminin % dəyişməsi / qiymətin % dəyişməsi; |E| > 1 elastik, < 1 qeyri-elastik.
+- **Ümumi gəlir** = P × Q; elastik tələbdə qiymətin aşağı salınması gəliri artırır.
+- **İstehlakçı izafəsi**: alıcıların ödəməyə hazır olduğu məbləğ minus ödədikləri; **istehsalçı izafəsi**: alınan qiymət minus minimal qəbul edilən qiymət.
+- **Xalis itki**: vergilər, qiymət nəzarəti və ya inhisar səbəbindən itirilən ümumi izafə.
+- **Xərclər**: TC = FC + VC; ATC = TC/Q; MC = ΔTC/ΔQ.
+- **Bağlanma qaydası** (qısamüddətli dövr): qiymət < orta dəyişən xərclər olarsa, bağlanmaq.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Qüvvədə olan **qiymət tavanı** (kirayə nəzarəti) çatışmazlıq, qüvvədə olan **qiymət döşəməsi** (minimum əmək haqqı) isə artıqlıq yarada bilər.
+- Vergi yükü bazarın **daha az elastik** tərəfinin üzərinə daha çox düşür.
+- Mənfi xarici effektə (çirklənmə) Piqu vergisi istehsalı ictimai optimuma yaxınlaşdıra bilər.
+- Məhbus dilemması oliqopolistlərin niyə sövdələşməni saxlamaqda çətinlik çəkdiyini izah edir.
+# İmtahan tələləri
+- "Tələb artdı" (əyrinin sürüşməsi) ilə "tələbin həcmi artdı" (əyri boyunca hərəkət) eyni deyil.
+- Tam rəqabətdə uzunmüddətli dövrdə iqtisadi mənfəət sıfırdır.
+- İnhisar rəqabətli bazardan az istehsal edir və baha satır, xalis itki yaradır.
+# Özünü yoxla
+- Resurs xərclərinin artmasının tarazlıq qiymətinə və həcminə təsirini qrafikdə göstərin.
+- Qiymət 10% artdı, həcm 20% azaldı. Tələb elastikdirmi? Gəlirə nə olur?
+- Bazarın ictimai nemətləri niyə az istehsal etdiyini izah edin.
+## cards
+Alternativ xərc nədir? :: Seçim zamanı əldən verilən ən yaxşı alternativin dəyəri.
+Tələbin qiymət elastikliyi düsturu? :: Tələb həcminin % dəyişməsi ÷ qiymətin % dəyişməsi.
+Tələb nə vaxt elastikdir? :: Elastikliyin modulu 1-dən böyük olduqda.
+Firmanın mənfəəti maksimallaşdırma qaydası? :: Son hədd gəlirinin son hədd xərcinə bərabər olduğu yerdə istehsal etmək (MR = MC).
+Qüvvədə olan qiymət tavanı nəyə səbəb olur? :: Çatışmazlığa.
+Xalis itki nədir? :: Bazar təhrifi nəticəsində ümumi izafənin itirilməsi.
+Firma qısamüddətli dövrdə nə vaxt bağlanmalıdır? :: Qiymət orta dəyişən xərclərdən aşağı olduqda.
+Mənfi xarici effekt nədir? :: Sövdələşmədə iştirak etməyən üçüncü şəxslərin üzərinə düşən xərc, məsələn çirklənmə.
+İctimai nemətin iki əlaməti? :: İstisna olunmazlıq və istehlakda rəqabətsizlik.
+Verginin böyük hissəsini kim daşıyır? :: Bazarın daha az elastik əyrisi olan tərəfi.
+## quiz
+Gəlir artdı, mal normaldır. Nə baş verir? | Tələb əyrisi boyunca hərəkət | *Tələb sağa sürüşür | Təklif sola sürüşür | Heç nə || Gəlirin artması normal mallara tələbi artırır.
+Qiymət 10% düşdü, həcm 5% artdı. Tələb? | Elastik | *Qeyri-elastik | Vahid elastik | Tam elastik || |5/10| = 0,5 < 1.
+Tarazlıqdan aşağı kirayə nəzarəti nəyə səbəb olur? | Artıqlığa | *Çatışmazlığa | Heç nəyə | Qiymətlərin artmasına || Tələbin həcmi təklifin həcmini üstələyir.
+Tam rəqabətdə uzunmüddətli dövrdə iqtisadi mənfəət? | Müsbət | Mənfi | *Sıfır | Maksimal || Sərbəst giriş mənfəəti sıfıra endirir.
+Zavodun çirkləndirməsi nədir? | Müsbət xarici effekt | *Mənfi xarici effekt | İctimai nemət | Qiymət döşəməsi || Xərcləri üçüncü şəxslər daşıyır.
+Rəqabətli bazarla müqayisədə inhisarçı? | Çox istehsal, aşağı qiymət | *Az istehsal, yüksək qiymət | Eyni istehsal | Sıfır mənfəət || Bazar gücü qiyməti qaldırmaq üçün istehsalı məhdudlaşdırır.
+
+@@ Principles of Macroeconomics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. İqtisadiyyatın ölçülməsi: ÜDM və onun komponentləri
+2. İnflyasiya və qiymət indeksləri
+3. İşsizlik
+4. İqtisadi artım və məhsuldarlıq
+5. Yığım, investisiya və maliyyə sistemi
+6. Pul, banklar və pulun yaradılması
+7. Məcmu tələb və məcmu təklif
+8. Fiskal siyasət
+9. Pul siyasəti və mərkəzi banklar
+10. Açıq iqtisadiyyat: valyuta məzənnələri və tədiyə balansı
+# Əsas ideyalar
+- **ÜDM** ölkədə müəyyən dövrdə istehsal olunan bütün son mal və xidmətlərin bazar dəyəridir.
+- **Real ÜDM** inflyasiyanı nəzərə alır; real ÜDM-in artması istehsalın artımını göstərir.
+- Qısamüddətli tərəddüdlər **məcmu tələbin** və **məcmu təklifin** sürüşmələri ilə izah olunur.
+- **Fiskal siyasət** dövlət xərclərindən və vergilərdən, **pul siyasəti** isə faiz dərəcələrindən və pul kütləsindən istifadə edir.
+- Uzunmüddətli artım məhsuldarlıqdan asılıdır: kapital, əmək bacarıqları, texnologiya və institutlar.
+# Terminlər, düsturlar və modellər
+- **ÜDM = C + I + G + (X − M)**.
+- **İnflyasiya səviyyəsi** = (bu ilin İQİ − keçən ilin İQİ)/keçən ilin İQİ × 100.
+- **İşsizlik səviyyəsi** = işsizlər / işçi qüvvəsi × 100.
+- **Real faiz dərəcəsi** ≈ nominal dərəcə − inflyasiya (Fişer tənliyi).
+- **Pul multiplikatoru** = 1 / ehtiyat norması (sadə model).
+- **Pulun kəmiyyət nəzəriyyəsi**: MV = PY.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Keynsçi yanaşma: tənəzzül zamanı dövlət xərclərinin artırılması istehsalı artıra bilər (multiplikator effekti).
+- Monetaristlər (Fridman): uzunmüddətli dövrdə inflyasiya "həmişə və hər yerdə pul hadisəsidir".
+- Azərbaycan Respublikasının Mərkəzi Bankı uçot dərəcəsini müəyyən edir və pul siyasətini həyata keçirir.
+- Azərbaycan iqtisadiyyatı neft və qaz ixracından güclü asılıdır, buna görə neft qiymətləri ÜDM-ə və büdcəyə ciddi təsir edir.
+# İmtahan tələləri
+- Təkrar hesablamanın qarşısını almaq üçün aralıq məhsullar ÜDM-ə daxil edilmir.
+- Ümidini itirmiş işçilər işçi qüvvəsinə daxil deyil, bu da ölçülən işsizliyi azalda bilər.
+- Milli valyutanın möhkəmlənməsi ixracı əcnəbilər üçün bahalaşdırır.
+# Özünü yoxla
+- C, I, G, X və M verilənlərinə əsasən ÜDM-i hesablayın.
+- Mərkəzi bankın faiz dərəcəsini artırmasının inflyasiyaya təsirini izah edin.
+- Mənfi təklif şokunu AD-AS qrafikində göstərin.
+## cards
+Xərclər üzrə ÜDM düsturu? :: ÜDM = C + I + G + (X − M).
+Real və nominal ÜDM arasında fərq? :: Real ÜDM qiymət dəyişmələrindən təmizlənib; nominal ÜDM cari qiymətlərlə hesablanır.
+İşsizlik səviyyəsi düsturu? :: İşsizlər ÷ işçi qüvvəsi × 100.
+Fişer tənliyi (təxmini)? :: Real faiz dərəcəsi ≈ nominal faiz dərəcəsi − inflyasiya.
+Fiskal siyasət nədir? :: Dövlətin iqtisadiyyata təsir etmək üçün xərclərdən və vergilərdən istifadəsi.
+Pul siyasəti nədir? :: Mərkəzi bankın faiz dərəcələrini və pul kütləsini idarə etməsi.
+Kəmiyyət nəzəriyyəsinin tənliyi? :: MV = PY.
+Sadə pul multiplikatoru? :: 1 ÷ ehtiyat norması.
+Aralıq məhsullar niyə ÜDM-ə daxil edilmir? :: Eyni dəyəri iki dəfə saymamaq üçün.
+Staqflyasiya nədir? :: Yüksək inflyasiyanın yüksək işsizlik və zəif artımla birgə olması.
+## quiz
+C = 500, I = 150, G = 200, X = 100, M = 120. ÜDM = ? | 1070 | *830 | 950 | 730 || 500 + 150 + 200 + (100 − 120) = 830.
+İnflyasiyanı azaltmaq üçün mərkəzi bank adətən? | Dərəcələri azaldır | *Dərəcələri artırır | Daha çox pul çap edir | Dövlət xərclərini artırır || Yüksək dərəcələr kreditləşməni və tələbi azaldır.
+Hansı fiskal siyasətdir? | Ehtiyat normasının dəyişdirilməsi | *Gəlir vergisinin azaldılması | İstiqrazların alınması | Uçot dərəcəsinin müəyyən edilməsi || Vergilər və xərclər fiskal alətlərdir.
+Nominal dərəcə 8%, inflyasiya 5%. Real dərəcə ≈ ? | 13% | *3% | 1,6% | −3% || 8 − 5 = 3.
+AD-AS modelində mənfi təklif şoku nəyə səbəb olur? | Qiymətlərin enməsi, istehsalın artması | *Qiymətlərin artması, istehsalın azalması | Dəyişiklik yoxdur | Qiymətlərin və istehsalın azalması || Staqflyasiyaya bənzər nəticə.
+10% ehtiyat normasında sadə pul multiplikatoru? | 1 | *10 | 0,1 | 100 || 1 / 0,1 = 10.
+
+@@ Introduction to Statistics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Verilənlərin tipləri və ölçmə şkalaları
+2. Seçmə üsulları və tədqiqat dizaynı
+3. Verilənlərin təsviri: cədvəllər və qrafiklər
+4. Mərkəzi meyl ölçüləri: orta, median, moda
+5. Səpələnmə ölçüləri: diapazon, dispersiya, standart kənarlaşma, kvartillərarası diapazon
+6. Ehtimal nəzəriyyəsinin əsasları
+7. Diskret paylanmalar: binomial
+8. Normal paylanma və z-qiymətləri
+9. Seçmə paylanmaları və etibarlılıq intervalları
+10. Hipotezlərin yoxlanması, korrelyasiya və sadə reqressiya
+# Əsas ideyalar
+- Statistika verilənləri sübuta çevirir və qeyri-müəyyənliyi ölçür.
+- Yaxşı seçmə **təsadüfi** və **təmsiledici** olur; sürüşməni seçmənin ölçüsünü artırmaqla aradan qaldırmaq olmur.
+- Orta qiymət kənar qiymətlərə həssasdır; median dayanıqlıdır.
+- **Mərkəzi limit teoreminə** görə böyük seçmələrdə seçmə ortaları təxminən normal paylanır.
+- Hipotezin yoxlanması sıfır hipotezi doğru olarsa, verilənlərin təəccüblü olub-olmadığını soruşur.
+# Terminlər, düsturlar və modellər
+- **Orta** x̄ = Σx/n; **seçmə dispersiyası** s² = Σ(x − x̄)²/(n − 1).
+- **z-qiyməti** = (x − μ)/σ.
+- **Empirik qayda**: normal paylanmanın təxminən 68%, 95% və 99,7%-i ortadan 1, 2 və 3 standart kənarlaşma daxilindədir.
+- **Orta üçün 95% etibarlılıq intervalı** ≈ x̄ ± 1,96 × σ/√n (z) və ya kiçik seçmələr üçün t ilə.
+- **p-qiyməti**: H₀ doğru olduqda bu qədər kəskin nəticə alınması ehtimalı; p < α olarsa (çox vaxt 0,05) H₀ rədd edilir.
+- **Korrelyasiya əmsalı r**: −1-dən +1-ə qədər, xətti əlaqəni ölçür.
+# Nəzəriyyələr, nümunələr və sübutlar
+- I növ səhv: doğru H₀-ı rədd etmək (ehtimalı α); II növ səhv: yanlış H₀-ı rədd etməmək.
+- Sadə reqressiya: ŷ = a + bx, ən kiçik kvadratlar üsulu ilə qiymətləndirilir.
+- Simpson paradoksu: qruplardakı meyl qruplar birləşdirildikdə tərsinə çevrilə bilər.
+# İmtahan tələləri
+- Korrelyasiya səbəbiyyəti sübut etmir.
+- p-qiyməti H₀-ın doğru olması ehtimalı deyil.
+- Seçmə dispersiyası üçün n − 1-ə, baş məcmu üçün n-ə bölün.
+# Özünü yoxla
+- 4, 8, 6, 5, 7 üçün ortanı, medianı və standart kənarlaşmanı tapın.
+- Ballar N(70, 10) paylanıb. Hansı hissə 90-dan çox toplayıb?
+- (12,1; 15,3) 95% etibarlılıq intervalının mənasını izah edin.
+## cards
+z-qiyməti düsturu? :: z = (x − μ) / σ.
+Empirik qaydanı ifadə edin. :: Qiymətlərin təxminən 68%, 95% və 99,7%-i ortadan 1, 2 və 3 standart kənarlaşma daxilindədir.
+Hansı mərkəz ölçüsü kənar qiymətlərə dayanıqlıdır? :: Median.
+p-qiyməti nədir? :: Sıfır hipotezi doğru olduqda müşahidə olunandan az olmayan kəskinlikdə verilənlər alınması ehtimalı.
+I növ səhv nədir? :: Doğru sıfır hipotezini rədd etmək.
+II növ səhv nədir? :: Yanlış sıfır hipotezini rədd etməmək.
+Mərkəzi limit teoremi nə deyir? :: Böyük seçmələrdə seçmə ortalarının paylanması təxminən normaldır.
+Korrelyasiya əmsalı r-in diapazonu? :: −1-dən +1-ə qədər.
+Seçmə dispersiyası niyə n − 1-ə bölünür? :: Seçmədən baş məcmunun dispersiyasını qiymətləndirərkən sürüşməni aradan qaldırmaq üçün.
+Korrelyasiyadan səbəbiyyət çıxırmı? :: Xeyr.
+## quiz
+2, 4, 6, 8, 10 ədədlərinin ortası? | 5 | *6 | 7 | 8 || 30 / 5 = 6.
+N(100, 15) üçün 130-un z-qiyməti? | 1 | *2 | 3 | 1,5 || (130 − 100)/15 = 2.
+p = 0,03 və α = 0,05 olarsa, siz? | H₀-ı doğru kimi qəbul edirsiniz | *H₀-ı rədd edirsiniz | H₀-ı rədd etmirsiniz | α-nı artırırsınız || p < α rədd etməyə aparır.
+Normal verilənlərin hansı hissəsi 2 standart kənarlaşma daxilindədir? | 68% | *95% | 99,7% | 50% || Empirik qaydaya görə təxminən 95%.
+r = −0,9 nəyi göstərir? | Əlaqə yoxdur | Zəif müsbət əlaqə | *Güclü mənfi xətti əlaqə | Səbəbiyyət || −1-ə yaxın qiymət güclü mənfi əlaqə deməkdir.
+Kənar qiymətdən ən çox hansı təsirlənir? | Median | Moda | *Orta | Kvartillərarası diapazon || Orta hər qiymətin böyüklüyünü nəzərə alır.
+
+@@ Economic History
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. İqtisadi tarix niyə lazımdır
+2. Sənayeyəqədərki iqtisadiyyatlar və Maltus tələsi
+3. Ticarət yolları, Böyük İpək Yolu və Qafqaz
+4. Merkantilizm və böyük coğrafi kəşflər dövrü
+5. Böyük Britaniyada sənaye inqilabı
+6. Avropanın, ABŞ-ın və Yaponiyanın sənayeləşməsi
+7. Birinci qloballaşma və qızıl standartı (1870-1914)
+8. Böyük Depressiya və müharibələrarası iqtisadiyyat
+9. Sovet planlı iqtisadiyyatı və müharibədən sonrakı artım
+10. Neft, 1991-ci ildən sonrakı keçid dövrü və müasir qloballaşma
+# Əsas ideyalar
+- Tarixin böyük hissəsində gəlirlər demək olar ki, artmayıb; sənaye inqilabı adambaşına davamlı artımı başladı.
+- İnstitutlar (mülkiyyət hüquqları, qanunun aliliyi), texnologiya və ticarət bəzi regionların niyə daha sürətlə böyüdüyünü izah edir.
+- Qlobal böhranlar (1929, 2008) maliyyənin, siyasətin və ticarətin şokları necə yaydığını göstərir.
+- Planlı iqtisadiyyatlar sürətli ağır sənayeləşməyə nail oldu, amma səmərəsizlikdən və istehlak mallarının çatışmazlığından əziyyət çəkdi.
+- Neft bumu təxminən 1900-cü ildə Bakını dünyanın əsas neft hasilatı mərkəzlərindən birinə çevirdi.
+# Terminlər, düsturlar və modellər
+- **Maltus tələsi**: əhalinin artımı gəlir artımını udur və həyat səviyyəsini yaşayış minimumu yaxınlığında saxlayır.
+- **Merkantilizm**: sərvətin ticarət profisiti və qızıl yığımı ilə yarandığına inam.
+- **Qızıl standartı**: valyutalar qızıla bağlanır, bu da pul siyasətini məhdudlaşdırır.
+- **Yeni İqtisadi Siyasət (NEP)**: Sovet Rusiyasında məhdud bazar islahatları (1921-1928).
+- **Bretton-Vuds (1944)**: ABŞ dollarına bağlı sabit məzənnələr; BVF və Dünya Bankı yaradıldı.
+- **Şok terapiyası və tədricilik**: SSRİ-nin dağılmasından sonra bazara keçidə yanaşmalar.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Adam Smitin "Xalqların sərvəti" (1776) əmək bölgüsünü və azad ticarəti əsaslandırırdı.
+- Keynsin ideyaları Böyük Depressiyadan sonrakı siyasəti formalaşdırdı.
+- Nobel qardaşları və digər investorlar 1870-ci illərdən Bakı neft sənayesini inkişaf etdirdilər.
+- "Əsrin müqaviləsi" (1994) Azərbaycanın dəniz neft yataqlarını beynəlxalq şirkətlərə açdı; BTC neft kəməri 2006-cı ildə istifadəyə verildi.
+# İmtahan tələləri
+- Sənaye inqilabı bir anlıq hadisə deyil, tədrici proses idi.
+- Bretton-Vuds sistemi 1970-ci illərin əvvəlində, ABŞ dolların qızıla dəyişdirilməsini dayandıranda (1971) çökdü.
+- Tarixdə korrelyasiya (məsələn, ticarət və artım) yenə də diqqətli səbəb-nəticə təhlili tələb edir.
+# Özünü yoxla
+- Sənaye inqilabı niyə Böyük Britaniyada başladı?
+- Böyük Depressiyaya və 2008 böhranına reaksiyaları müqayisə edin.
+- 1994-cü ildən bəri neftin Azərbaycan iqtisadiyyatındakı rolunu izah edin.
+## cards
+Maltus tələsi nədir? :: Əhalinin artımı gəlir artımını udur və insanların çoxunu yaşayış minimumu yaxınlığında saxlayır.
+"Xalqların sərvəti" nə vaxt nəşr olunub? :: 1776-cı ildə, müəllifi Adam Smit.
+Merkantilizm nədir? :: Millətin sərvətinin ticarət profisiti və qızıl-gümüş yığımı ilə yarandığını iddia edən təlim.
+Bretton-Vuds (1944) nəyi təsis etdi? :: Dollara bağlı sabit məzənnələri, həmçinin BVF-ni və Dünya Bankını.
+Bretton-Vuds sistemi nə vaxt çökdü? :: 1970-ci illərin əvvəlində; 1971-ci ildə ABŞ dolların qızıla dəyişdirilməsini dayandırdı.
+NEP nə idi? :: Leninin Yeni İqtisadi Siyasəti (1921-1928), məhdud xüsusi ticarətə icazə verirdi.
+"Əsrin müqaviləsi" nədir? :: Azərbaycanın dəniz neft yataqlarını beynəlxalq şirkətlərə açan 1994-cü il sazişi.
+BTC neft kəməri nə vaxt istifadəyə verilib? :: 2006-cı ildə.
+Böyük Depressiya nə vaxt başladı? :: 1929-cu ildə, Uoll-strit birjasının çöküşü ilə.
+Böyük Depressiyadan sonra siyasəti kimin ideyaları formalaşdırdı? :: Con Meynard Keynsin.
+## quiz
+Sənaye inqilabı harada başladı? | Fransada | *Böyük Britaniyada | Almaniyada | ABŞ-da || Böyük Britaniya XVIII əsrin sonundan öndə idi.
+Qızıl standartı ilk növbədə nəyi məhdudlaşdırırdı? | Ticarəti | *Müstəqil pul siyasətini | Əhali artımını | Vergiləri || Pul kütləsi qızıl ehtiyatlarına bağlı idi.
+Bretton-Vuds nəyi yaratdı? | AB və NATO-nu | *BVF və Dünya Bankını | Yalnız ÜTT-ni | OPEK-i || Hər iki qurum 1944-cü il konfransından yarandı.
+"Əsrin müqaviləsi" nə vaxt imzalanıb? | 1991 | *1994 | 2001 | 2006 || 1994-cü ilin sentyabrında imzalanıb.
+Sovet Rusiyasında məhdud bazarı hansı siyasət tətbiq etdi? | Yenidənqurma | *NEP | Beşillik plan | Kollektivləşmə || NEP 1921-1928-ci illərdə qüvvədə idi.
+Maltus tələsi nəyi təsvir edir? | Sürətli artımı | *Əhali artımı ilə udulan gəlir artımını | İnflyasiyanı | Azad ticarəti || Həyat səviyyəsi yaşayış minimumu yaxınlığında qalırdı.
+
+@@ Financial Accounting
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Mühasibat uçotunun məqsədi və istifadəçiləri
+2. Mühasibat tənliyi
+3. İkili yazılış: debet və kredit
+4. Jurnallar, baş kitab və dövriyyə-saldo cədvəli
+5. Hesablanmalar, avanslar və düzəliş yazılışları
+6. Ehtiyatlar və satışın maya dəyəri
+7. Uzunmüddətli aktivlər və amortizasiya
+8. Debitor və kreditor borcları, ümidsiz borclar
+9. Maliyyə hesabatlarının hazırlanması
+10. Əmsallar təhlilinin əsasları və MHBS prinsipləri
+# Əsas ideyalar
+- Maliyyə uçotu biznesin nəticələri və vəziyyəti barədə xarici istifadəçilərə (investorlar, kreditorlar, vergi orqanları) məlumat verir.
+- Hər əməliyyat ən azı iki hesaba təsir edir və **Aktivlər = Öhdəliklər + Kapital** bərabərliyini saxlayır.
+- **Hesablama metodu** gəliri qazanılanda, xərcləri isə çəkiləndə tanıyır, pulun hərəkəti zamanı deyil.
+- Üç əsas hesabat: **maliyyə vəziyyəti haqqında hesabat (balans)**, **mənfəət və zərər haqqında hesabat**, **pul vəsaitlərinin hərəkəti haqqında hesabat**.
+- Maliyyə Hesabatlarının Beynəlxalq Standartları (MHBS) bir çox ölkədə, o cümlədən Azərbaycanın ictimai əhəmiyyətli qurumlarında tətbiq olunur.
+# Terminlər, düsturlar və modellər
+- **Mühasibat tənliyi**: Aktivlər = Öhdəliklər + Kapital.
+- **Debet** aktivləri və xərcləri artırır; **kredit** öhdəlikləri, kapitalı və gəlirləri artırır.
+- **Xalis mənfəət** = Gəlirlər − Xərclər.
+- **Düz xətli amortizasiya** = (Dəyər − Ləğvetmə dəyəri) / Faydalı istifadə müddəti.
+- **Satışın maya dəyəri** = İlin əvvəlinə ehtiyatlar + Alışlar − İlin sonuna ehtiyatlar.
+- **Cari likvidlik əmsalı** = dövriyyə aktivləri / qısamüddətli öhdəliklər.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Nümunə: avadanlığın kreditə alınması aktivləri (Dt Avadanlıq) və öhdəlikləri (Kt Kreditor borcu) artırır.
+- Hesablanmış xərc: dekabrda istifadə olunan, amma yanvarda hesabı gələn elektrik enerjisi dekabrda əks etdirilir.
+- Fəaliyyətin fasiləsizliyi fərziyyəsi: biznes yaxın gələcəkdə fəaliyyətini davam etdirəcək.
+# İmtahan tələləri
+- Sahibkarın götürdüyü vəsait kapitalı azaldır; bu, xərc deyil.
+- Amortizasiya dəyəri bölüşdürür, amma pul vermir.
+- Dövriyyə-saldo cədvəli bərabər ola bilər və yenə də səhv saxlaya bilər (məsələn, buraxılmış əməliyyatlar).
+# Özünü yoxla
+- Nağd satışı və kreditə satışı ikili yazılışla əks etdirin.
+- Dəzgahın dəyəri 12 000, ləğvetmə dəyəri 2 000, müddəti 5 il: illik amortizasiya?
+- Dövriyyə-saldo cədvəli əsasında sadə mənfəət və zərər hesabatı hazırlayın.
+## cards
+Mühasibat tənliyini ifadə edin. :: Aktivlər = Öhdəliklər + Kapital.
+Debet nəyi artırır? :: Aktivləri və xərcləri (və götürülmüş vəsaitləri).
+Kredit nəyi artırır? :: Öhdəlikləri, kapitalı və gəlirləri.
+Hesablama metodu nədir? :: Pulun hərəkət vaxtından asılı olmayaraq gəliri qazanılanda, xərcləri çəkiləndə tanımaq.
+Düz xətli amortizasiya düsturu? :: (Dəyər − Ləğvetmə dəyəri) ÷ Faydalı istifadə müddəti.
+Satışın maya dəyəri düsturu? :: İlin əvvəlinə ehtiyatlar + Alışlar − İlin sonuna ehtiyatlar.
+Üç əsas maliyyə hesabatını adlandırın. :: Maliyyə vəziyyəti haqqında, mənfəət və zərər haqqında və pul vəsaitlərinin hərəkəti haqqında hesabatlar.
+Fəaliyyətin fasiləsizliyi fərziyyəsi nədir? :: Biznesin yaxın gələcəkdə fəaliyyətini davam etdirəcəyi fərziyyəsi.
+Sahibkarın götürdüyü vəsait xərcdirmi? :: Xeyr, birbaşa kapitalı azaldır.
+Cari likvidlik əmsalının düsturu? :: Dövriyyə aktivləri ÷ qısamüddətli öhdəliklər.
+## quiz
+Ehtiyatların kreditə alınması nəyə təsir edir? | Aktivlər artır, kapital artır | *Aktivlər artır, öhdəliklər artır | Aktivlər azalır, öhdəliklər artır | Yalnız kapital || Ehtiyatlar və kreditor borcu artır.
+Dəzgah 12 000, ləğvetmə dəyəri 2 000, müddət 5 il. İllik amortizasiya? | 2 400 | *2 000 | 2 800 | 1 000 || (12 000 − 2 000)/5 = 2 000.
+Hansı hesabın adətən kredit saldosu olur? | Kassa | İcarə xərcləri | *Bank krediti | Ehtiyatlar || Öhdəliklər kreditlə artır.
+Qabaqcadan ödənilmiş icarə haqqı necə əks etdirilir? | Dərhal xərc kimi | *Avans (aktiv) kimi | Öhdəlik kimi | Gəlir kimi || Ödənilmiş dövr gələnə qədər aktivdir.
+İlin əvvəlinə ehtiyatlar 5 000, alışlar 20 000, ilin sonuna ehtiyatlar 7 000. Maya dəyəri = ? | 32 000 | *18 000 | 22 000 | 15 000 || 5 000 + 20 000 − 7 000.
+Hansı hesabat müəyyən tarixə maliyyə vəziyyətini göstərir? | Mənfəət və zərər haqqında hesabat | *Balans | Pul vəsaitlərinin hərəkəti haqqında hesabat | Qeydlər || Balans müəyyən tarixə "şəkil"dir.
+
+@@ Business Mathematics
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Faizlər, nisbətlər və proporsiyalar
+2. Xətti tənliklər və onların biznesdə tətbiqi
+3. Zərərsizlik təhlili
+4. Sadə və mürəkkəb faizlər
+5. Annuitetlər və kreditlərin ödənilməsi
+6. Diskontlaşdırılmış dəyər və xalis diskontlaşdırılmış dəyər
+7. Amortizasiya üsulları
+8. İndekslər
+9. Biznes məsələləri üçün matrislər
+10. Xətti proqramlaşdırmaya giriş
+# Əsas ideyalar
+- Biznes riyaziyyatı real qərarları (qiymətlər, kreditlər, investisiyalar) hesablamalara çevirir.
+- Pulun **zaman dəyəri** var: bu gün bir manat bir il sonrakı manatdan daha qiymətlidir.
+- Zərərsizlik nöqtəsi ümumi gəlirin ümumi xərclərə bərabər olduğu yerdir; ondan yuxarıda firma mənfəət əldə edir.
+- Mürəkkəb faizlər sadə faizlərdən sürətli artır, çünki faizə də faiz hesablanır.
+- Xətti proqramlaşdırma məhdudiyyətlər (əmək, materiallar, büdcə) şəraitində ən yaxşı nəticəni tapır.
+# Terminlər, düsturlar və modellər
+- **Faiz dəyişməsi** = (yeni − köhnə)/köhnə × 100.
+- **Sadə faiz**: I = P × r × t. **Yığılmış məbləğ**: A = P(1 + r/m)^(mt).
+- **Diskontlaşdırılmış dəyər**: PV = FV / (1 + r)ⁿ.
+- **Zərərsizlik nöqtəsi (vahidlə)** = Sabit xərclər / (Qiymət − Vahid başına dəyişən xərclər).
+- **Annuitetin PV-si** = PMT × [1 − (1 + r)⁻ⁿ]/r.
+- **Mənfəət** = Gəlir − Ümumi xərclər = (P − VC)Q − FC.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Nümunə: FC = 10 000, qiymət 50, VC 30: zərərsizlik nöqtəsi = 10 000/20 = 500 vahid.
+- Effektiv illik dərəcə = (1 + r/m)^m − 1; 12%-də aylıq hesablama təxminən 12,68% verir.
+- Laspeyres qiymət indeksi çəki kimi baza ilinin kəmiyyətlərindən istifadə edir.
+# İmtahan tələləri
+- 20% artım, sonra 20% azalma ilkin qiymətə qaytarmır (100 → 120 → 96).
+- Ödəniş dövrünə uyğun dövr üzrə dərəcədən istifadə edin.
+- Marjinal gəlir (P − VC) ümumi deyil, vahid başına hesablanır.
+# Özünü yoxla
+- 5 000 rüblük hesablama ilə 8%-lə 3 illiyə yatırılıb: yekun məbləğ?
+- 2 il sonra alınacaq 1 000-in 10%-də diskontlaşdırılmış dəyəri nə qədərdir?
+- FC = 24 000, P = 80, VC = 50 olduqda zərərsizlik nöqtəsini tapın.
+## cards
+Sadə faiz düsturu? :: I = P × r × t.
+Mürəkkəb faizdə yığılmış məbləğ düsturu? :: A = P(1 + r/m)^(mt).
+Diskontlaşdırılmış dəyər düsturu? :: PV = FV / (1 + r)ⁿ.
+Vahidlə zərərsizlik nöqtəsi düsturu? :: Sabit xərclər ÷ (Qiymət − Vahid başına dəyişən xərclər).
+Vahid başına marjinal gəlir nədir? :: Qiymət minus vahid başına dəyişən xərclər.
+Effektiv illik dərəcə düsturu? :: (1 + r/m)^m − 1.
+Faiz dəyişməsi düsturu? :: (Yeni − Köhnə) ÷ Köhnə × 100.
+Pulun zaman dəyəri nədir? :: Bu günkü pul eyni məbləğin sonrakı dəyərindən çoxdur, çünki faiz gətirə bilər.
+Annuitetin diskontlaşdırılmış dəyəri? :: PMT × [1 − (1 + r)⁻ⁿ] ÷ r.
+Xətti proqramlaşdırma nə edir? :: Xətti məhdudiyyətlər şəraitində məqsəd funksiyasının ən yaxşı qiymətini tapır.
+## quiz
+FC = 24 000, P = 80, VC = 50. Zərərsizlik nöqtəsi? | 300 | *800 | 480 | 1 200 || 24 000 / (80 − 50) = 800.
+2 il sonrakı 1 000-in 10%-də PV-si? | 800 | *826,45 | 900 | 1 210 || 1 000 / 1,21 ≈ 826,45.
+100 20% artıb, sonra 20% azalıb. Nəticə? | 100 | *96 | 104 | 80 || 120 × 0,8 = 96.
+2 000-ə 5%-lə 3 il üçün sadə faiz? | 100 | *300 | 315 | 600 || 2 000 × 0,05 × 3 = 300.
+Zamanla hansı daha sürətli artır? | Sadə faiz | *Mürəkkəb faiz | Eynidir | Heç biri || Mürəkkəb faizdə faizə faiz hesablanır.
+Aylıq hesablama ilə 12% nominal. Effektiv dərəcə ≈ ? | 12% | *12,68% | 13,5% | 11,5% || (1,01)¹² − 1 ≈ 0,1268.
+
+@@ Calculus for Business
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Biznesdə funksiyalar: xərclər, gəlir, mənfəət, tələb
+2. Xətti və kvadratik modellər
+3. Üstlü və loqarifmik funksiyalar (artım və azalma)
+4. Limitlər və kəsilməzlik
+5. Törəmə və dəyişmə sürəti
+6. Son hədd təhlili: son hədd xərcləri, gəliri və mənfəəti
+7. Optimallaşdırma: mənfəətin maksimallaşdırılması, xərclərin minimallaşdırılması
+8. Törəmə ilə tələbin elastikliyi
+9. İnteqrallama və toplanma (son hədd xərclərindən ümumi xərclər)
+10. İnteqrallarla istehlakçı və istehsalçı izafəsi
+# Əsas ideyalar
+- Biznes üçün riyazi analiz **son hədd dəyişmələrinə** fokuslanır: bir əlavə vahid xərcə, gəlirə və ya mənfəətə nə qədər əlavə edir.
+- Mənfəət **son hədd gəlirinin son hədd xərcinə bərabər** olduğu və mənfəət funksiyasının azalmağa başladığı yerdə maksimaldır.
+- Üstlü funksiyalar mürəkkəb artımı, amortizasiyanı və say dəyişməsini modelləşdirir.
+- İnteqrallar sürətləri (məsələn, son hədd xərclərini) yenidən yekun kəmiyyətlərə çevirir.
+- Törəmələrlə hesablanan elastiklik gəlirin qiymət dəyişməsinə necə reaksiya verdiyini göstərir.
+# Terminlər, düsturlar və modellər
+- **Mənfəət**: π(q) = R(q) − C(q); **son hədd mənfəəti**: π′(q) = R′(q) − C′(q).
+- **Gəlir**: R = p × q; p = a − bq olarsa, R = aq − bq² və MR = a − 2bq.
+- **Orta xərclər**: AC(q) = C(q)/q; MC = AC olduqda minimaldır.
+- **Nöqtə elastikliyi**: E = (dq/dp) × (p/q).
+- **Fasiləsiz hesablama**: A = Pe^(rt).
+- **İstehlakçı izafəsi** = ∫₀^Q D(q) dq − P × Q.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Nümunə: C(q) = 100 + 4q, p = 20 − 0,5q. R = 20q − 0,5q², MR = 20 − q. MR = MC: 20 − q = 4 → q = 16, p = 12.
+- İkinci törəmə yoxlaması: π″(q) < 0 maksimumu təsdiqləyir.
+- Gəlir |E| = 1 olduqda maksimaldır.
+# İmtahan tələləri
+- Son hədd xərcləri orta deyil, ümumi xərclərin törəməsidir.
+- Optimumun icazə verilən oblastda olduğunu yoxlayın (q ≥ 0, gücün məhdudiyyətləri).
+- Qiymət elastikliyinin işarəsini qarışdırmayın: tələbin elastikliyi adətən mənfidir.
+# Özünü yoxla
+- C(q) = 50 + 2q + 0,1q² üçün q = 10-da son hədd xərclərini tapın.
+- R(q) = 30q − q² və C(q) = 6q + 20 üçün mənfəəti maksimallaşdıran istehsalı tapın.
+- q = 10-da D(q) = 40 − 2q üçün istehlakçı izafəsini hesablayın.
+## cards
+Son hədd xərcləri nədir? :: Ümumi xərclərin törəməsi, C′(q): daha bir vahidin dəyəri.
+Mənfəətin maksimallaşdırılması şərti? :: Son hədd gəliri = son hədd xərcləri, π″(q) < 0 olduqda.
+p = a − bq olarsa, son hədd gəliri nəyə bərabərdir? :: MR = a − 2bq.
+Orta xərclər harada minimaldır? :: Son hədd xərclərinin orta xərclərə bərabər olduğu yerdə.
+Tələbin nöqtə elastikliyi düsturu? :: E = (dq/dp) × (p/q).
+Fasiləsiz hesablama düsturu? :: A = Pe^(rt).
+Son hədd xərclərindən ümumi xərcləri necə almaq olar? :: Son hədd xərclərini inteqrallayıb sabit xərcləri əlavə etməklə.
+Gəlir harada maksimaldır? :: Tələbin vahid elastik olduğu (|E| = 1), yəni MR = 0 olan yerdə.
+İnteqralla istehlakçı izafəsi düsturu? :: ∫₀^Q D(q)dq − P·Q.
+Maksimumu necə təsdiqləmək olar? :: Həmin nöqtədə ikinci törəmə mənfidir.
+## quiz
+C(q) = 50 + 2q + 0,1q². q = 10-da son hədd xərcləri? | 3 | *4 | 12 | 2 || C′(q) = 2 + 0,2q = 4.
+R(q) = 30q − q², C(q) = 6q + 20. Mənfəəti maksimallaşdıran q? | 15 | *12 | 6 | 24 || MR = 30 − 2q = 6 → q = 12.
+p = 20 − 0,5q. MR bərabərdir? | 20 − 0,5q | *20 − q | 20 − 2q | 0,5q || R = 20q − 0,5q², deməli MR = 20 − q.
+Tələbin elastikliyi nə olanda gəlir maksimaldır? | 0 | *−1 (vahid) | −2 | Sonsuz || Vahid elastiklikdə MR = 0.
+1 000, 5%-lə fasiləsiz hesablama ilə 2 il ≈ ? | 1 100 | *1 105,17 | 1 102,50 | 1 050 || 1 000·e^0,1 ≈ 1 105,17.
+Son hədd gəlirinin inteqrallanması nə verir? | Son hədd xərclərini | *Ümumi gəliri | Orta xərcləri | Elastikliyi || İnteqrallama sürəti yekun kəmiyyətə toplayır.
+
+@@ Introduction to Finance
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Maliyyə nədir: şəxsi, korporativ və dövlət maliyyəsi
+2. Maliyyə sistemi: bazarlar, institutlar və tənzimləyicilər
+3. Pulun zaman dəyəri
+4. Faiz dərəcələri və onların amilləri
+5. İstiqrazlar və onların qiymətləndirilməsi
+6. Səhmlər və onların qiymətləndirilməsi
+7. Risk və gəlirlilik
+8. Diversifikasiya və portfelin əsasları
+9. İnvestisiya layihələrinin qiymətləndirilməsi: NPV və IRR
+10. Maliyyə hesabatlarına və əmsallara giriş
+# Əsas ideyalar
+- Maliyyə qeyri-müəyyənlik şəraitində pulun zaman üzrə bölüşdürülməsidir.
+- Daha yüksək gözlənilən gəlirlilik daha yüksək risklə gəlir; investorlar risk üçün kompensasiya tələb edir.
+- Diversifikasiya **qeyri-sistematik (spesifik) riski** azaldır, **sistematik (bazar) riskini** isə yox.
+- **NPV > 0** olarsa, layihə dəyər yaradır.
+- İstiqraz qiymətləri faiz dərəcələrinin əksinə hərəkət edir.
+# Terminlər, düsturlar və modellər
+- **Gələcək dəyər**: FV = PV(1 + r)ⁿ; **diskontlaşdırılmış dəyər**: PV = FV/(1 + r)ⁿ.
+- **NPV** = −ilkin investisiya + Σ CFₜ/(1 + r)ᵗ.
+- **IRR**: NPV = 0 edən diskont dərəcəsi.
+- **İstiqrazın qiyməti** = Σ kupon/(1 + y)ᵗ + nominal/(1 + y)ⁿ.
+- **Qordon modeli**: P₀ = D₁/(r − g).
+- **CAPM**: E(R) = R_f + β(E(R_m) − R_f).
+# Nəzəriyyələr, nümunələr və sübutlar
+- Bazar dərəcələri istiqrazın kupon dərəcəsini üstələyəndə istiqraz diskontla satılır.
+- Beta bazara həssaslığı ölçür: β = 1 bazarla birlikdə hərəkət edir, β > 1 daha dəyişkəndir.
+- Bakı Fond Birjası Azərbaycanın əsas birjasıdır; ölkənin maliyyə bazarlarını Azərbaycan Mərkəzi Bankı tənzimləyir.
+# İmtahan tələləri
+- Qeyri-standart pul axınlarında və ya müxtəlif miqyaslı layihələri müqayisə edərkən IRR yanıldıcı ola bilər; NPV-yə üstünlük verin.
+- Nominal və real gəlirlilik: real gəlirliliyi almaq üçün inflyasiyanı çıxın (təxminən).
+- Dividendlər zəmanətli deyil; istiqraz kuponları adətən müqavilə ilə nəzərdə tutulur.
+# Özünü yoxla
+- 3 il ərzində 400-lük axınları olan, dəyəri 1 000 olan layihənin 10%-də NPV-sini hesablayın.
+- Səhm D₁ = 2 ödəyir, r = 10%, g = 4%: qiyməti nə qədərdir?
+- 30 səhmlik portfelin niyə bir səhmdən daha az riskli olduğunu izah edin.
+## cards
+NPV üzrə qərar qaydası? :: NPV-si sıfırdan böyük olan layihələri qəbul etmək.
+IRR nədir? :: Layihənin NPV-sini sıfıra bərabər edən diskont dərəcəsi.
+Gələcək dəyər düsturu? :: FV = PV(1 + r)ⁿ.
+Faiz dərəcələri artanda istiqraz qiymətləri necə reaksiya verir? :: Düşür.
+Qordon modeli düsturu? :: P₀ = D₁ ÷ (r − g).
+CAPM düsturu? :: E(R) = R_f + β(E(R_m) − R_f).
+Diversifikasiya hansı riski aradan qaldırır? :: Qeyri-sistematik (şirkətə xas) riski.
+Beta 1,5 nə deməkdir? :: Səhm adətən bazardan 1,5 dəfə güclü hərəkət edir.
+Sistematik risk nədir? :: Diversifikasiya ilə aradan qaldırıla bilməyən ümumbazar riski.
+Real gəlirliliyin təxmini düsturu? :: Nominal gəlirlilik − inflyasiya.
+## quiz
+Layihənin dəyəri 1 000; 3 il ərzində 400 axın; r = 10%. NPV ≈ ? | 200 | *−5 | 105 | 0 || Axınların PV-si ≈ 994,7, deməli NPV ≈ −5,3.
+D₁ = 2, r = 10%, g = 4%. Qiymət? | 20 | *33,33 | 50 | 12,5 || 2 / (0,10 − 0,04) = 33,33.
+Bazar dərəcələri artdı. Mövcud istiqrazların qiymətləri? | Artır | *Düşür | Dəyişmir | Sıfırlanır || Yeni istiqrazlar daha çox ödəyəndə sabit kuponlar daha az dəyərli olur.
+R_f = 3%, β = 1,2, bazar gəlirliliyi 8%. CAPM üzrə gözlənilən gəlirlilik? | 9,6% | *9% | 11% | 8% || 3 + 1,2 × 5 = 9.
+Yaxşı diversifikasiya olunmuş portfeldə hansı risk qalır? | Spesifik risk | *Bazar riski | Şirkət riski | Bir firmanın defolt riski || Sistematik risk bütün aktivlərə təsir edir.
+NPV = 0 edən dərəcə hansıdır? | Kupon dərəcəsi | *IRR | Risksiz dərəcə | Beta || IRR məhz belə müəyyən edilir.

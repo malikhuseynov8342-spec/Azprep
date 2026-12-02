@@ -1,0 +1,391 @@
+@@ Introduction to Law
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Hüquq nədir: qaydalar, əxlaq və sosial normalar
+2. Hüququn cəmiyyətdə funksiyaları
+3. Dünyanın hüquq sistemləri: roman-german, anqlo-sakson, dini və qarışıq
+4. Hüququn mənbələri: konstitusiya, qanunlar, normativ aktlar, adət, presedent, beynəlxalq müqavilələr
+5. Publik və xüsusi hüquq; hüquq sahələri
+6. Hüquq normaları: quruluşu və növləri
+7. Hüquq münasibətləri: subyektlər, obyektlər və məzmun
+8. Hüquq qabiliyyəti və fəaliyyət qabiliyyəti
+9. Hüquqpozmalar və hüquqi məsuliyyət
+10. Məhkəmə sistemi və hüquq peşələri
+# Əsas ideyalar
+- Hüquq dövlət tərəfindən müəyyən edilən və ya tanınan, dövlət gücü ilə təmin olunan məcburi qaydalar sistemidir.
+- Hüquq əxlaqdan fərqlənir: formal müəyyəndir, adətən yazılıdır və sanksiyalarla təmin olunur.
+- Azərbaycan **roman-german hüquq ailəsinə** aiddir: hüququn əsas mənbəyi məcəllələşdirilmiş qanunlardır.
+- Ümumi hüquq ölkələrində (İngiltərə, ABŞ) məhkəmə presedenti əsas mənbədir.
+- Hüquq münasibətləri **hüquqi faktlardan** yaranır: hadisələr (doğum, ölüm) və hərəkətlər (müqavilələr, hüquqpozmalar).
+# Terminlər, düsturlar və modellər
+- **Hüquq norması**: ümumi məcburi qayda; klassik quruluşu **hipoteza** (şərtlər), **dispozisiya** (qaydanın özü), **sanksiya** (nəticə).
+- **Hüquq qabiliyyəti**: hüquq və vəzifələrə malik olmaq qabiliyyəti (doğulduğu andan); **fəaliyyət qabiliyyəti**: onları öz hərəkətləri ilə həyata keçirmək qabiliyyəti (adətən 18 yaşdan tam).
+- **Publik hüquq**: dövlətin iştirak etdiyi münasibətlər (konstitusiya, inzibati, cinayət hüququ); **xüsusi hüquq**: bərabər tərəflər arasında münasibətlər (mülki, ailə hüququ).
+- **Hüquqi məsuliyyət**: cinayət, inzibati, mülki və intizam məsuliyyəti.
+- **Normaların iyerarxiyası**: konstitusiya ali qüvvəyə malikdir; qanunlar və normativ aktlar ona uyğun olmalıdır.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Təbii hüquq nəzəriyyəsi: hüquq ümumbəşəri əxlaqi prinsipləri əks etdirməlidir.
+- Hüquqi pozitivizm (Ostin, Hart, Kelzen): hüquq əxlaqdan asılı olmayaraq qaydasında qəbul edilmiş normalardır.
+- Kelzenin "piramidası" konstitusiyanı hüquq sisteminin zirvəsinə qoyur.
+# İmtahan tələləri
+- Hüquq qabiliyyəti və fəaliyyət qabiliyyəti eyni şey deyil.
+- Presedent roman-german ölkələrində də var, amma əsasən ali məhkəmələrin istiqamətverici qərarları kimi, əsas məcburi mənbə kimi deyil.
+- Hüquqpozma üçün hüquqazidd əməl, təqsir, zərər və səbəb əlaqəsi lazımdır; biri olmadıqda məsuliyyət aradan qalxa bilər.
+# Özünü yoxla
+- Roman-german və anqlo-sakson sistemlərini bir nümunə ilə müqayisə edin.
+- İstənilən hüquq normasını hipoteza, dispozisiya və sanksiyaya ayırın.
+- Konstitusiya niyə normalar iyerarxiyasının zirvəsindədir?
+## cards
+Hüquq norması nədir? :: Dövlət tərəfindən müəyyən edilən və ya tanınan, dövlət məcburiyyəti ilə təmin olunan ümumi davranış qaydası.
+Klassik hüquq normasının üç elementi? :: Hipoteza, dispozisiya və sanksiya.
+Azərbaycan hansı hüquq ailəsinə aiddir? :: Roman-german hüquq ailəsinə.
+Ümumi hüquq ölkələrində əsas mənbə? :: Məhkəmə presedenti (qanunlarla yanaşı).
+Hüquq qabiliyyəti ilə fəaliyyət qabiliyyəti arasında fərq? :: Hüquq qabiliyyəti hüquq və vəzifələrə malik olmaq, fəaliyyət qabiliyyəti isə onları öz hərəkətləri ilə həyata keçirmək qabiliyyətidir.
+Publik hüquq sahələrinə nümunələr? :: Konstitusiya, inzibati, cinayət və vergi hüququ.
+Xüsusi hüquq sahələrinə nümunələr? :: Mülki, ailə və ticarət hüququ.
+Hüquqi fakt nədir? :: Hüquq münasibətini yaradan, dəyişən və ya xitam verən hadisə və ya hərəkət.
+Dörd hüquqi məsuliyyət növünü adlandırın. :: Cinayət, inzibati, mülki və intizam məsuliyyəti.
+Hüquqi pozitivizm nəyi iddia edir? :: Hüquq səlahiyyətli orqanın qəbul etdiyi normalardır və əxlaqi qiymətləndirmədən ayrıdır.
+## quiz
+Hansı hüquq mənbəyi ən yüksək hüquqi qüvvəyə malikdir? | Qanun | Normativ akt | *Konstitusiya | Adət || Bütün digər normalar konstitusiyaya uyğun olmalıdır.
+Hansı hüquq ailəsində presedent əsas mənbədir? | Roman-german | *Anqlo-sakson | Dini | Adət hüququ || Ümumi hüquq sistemlərində ali məhkəmələrin qərarları presedent kimi məcburidir.
+Cinayət hüququ hansına aiddir? | Xüsusi hüquqa | *Publik hüquqa | Beynəlxalq xüsusi hüquqa | Ailə hüququna || O, dövlətlə hüquqpozan arasındakı münasibəti tənzimləyir.
+İnsanın ölümü nəyə nümunədir? | Hüquqi hərəkətə | *Hüquqi hadisəyə | Hüquq normasına | Sanksiyaya || Hadisələr insanların iradəsindən asılı olmadan baş verir.
+Hüquq normalarının "piramidası" kimin adı ilə bağlıdır? | Hobbs | *Kelzen | Russo | Lokk || Kelzenin xalis hüquq təlimi əsas normanı və konstitusiyanı zirvəyə qoyur.
+Normanın pozulmasının nəticəsini göstərən hissəsi? | Hipoteza | Dispozisiya | *Sanksiya | Preambula || Sanksiya pozuntunun nəticəsini müəyyən edir.
+
+@@ Theory of State and Law
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Dövlət və hüquq nəzəriyyəsinin predmeti və metodları
+2. Dövlətin mənşəyi: əsas nəzəriyyələr
+3. Dövlətin anlayışı və əlamətləri
+4. Dövlətin funksiyaları
+5. Dövlətin forması: idarəetmə forması, ərazi quruluşu, siyasi rejim
+6. Dövlət mexanizmi və hakimiyyət bölgüsü
+7. Hüquqi dövlət və vətəndaş cəmiyyəti
+8. Hüququn anlayışı və mahiyyəti
+9. Hüquq yaradıcılığı, sistemləşdirmə və hüququn şərhi
+10. Hüquq düşüncəsi, hüquqauyğun davranış və hüquqpozmalar
+# Əsas ideyalar
+- Dövlətin **ərazisi, əhalisi, publik hakimiyyəti, suverenliyi**, vergi toplamaq və qanun qəbul etmək hüququ var.
+- **Dövlətin forması** üç elementdən ibarətdir: idarəetmə forması (monarxiya, respublika), ərazi quruluşu (unitar, federativ) və siyasi rejim (demokratik, avtoritar, totalitar).
+- Hakimiyyət bölgüsü hakimiyyəti **qanunvericilik, icra və məhkəmə** hakimiyyətlərinə ayırır ki, onlar bir-birini çəksin.
+- Hüquqi dövlət hamının, o cümlədən dövlətin özünün, müstəqil məhkəmələr və qorunan hüquqlar şəraitində hüquqa tabe olması deməkdir.
+- Qanunlar şərh edilməlidir: hərfi, sistemli, tarixi və məqsədli (teleoloji) üsullar.
+# Terminlər, düsturlar və modellər
+- **Suverenlik**: ölkə daxilində hakimiyyətin aliliyi və xaricdə müstəqillik.
+- **Prezident və parlament respublikası**: hökumətin əsasən prezident, yoxsa parlament tərəfindən formalaşdırılıb nəzarət edilməsi.
+- **Unitar dövlət** (vahid mərkəz, məsələn Azərbaycan, Fransa) və **federasiya** (öz səlahiyyətləri olan subyektlər, məsələn Almaniya, ABŞ).
+- **Sistemləşdirmə**: inkorporasiya (qanunların toplanması), konsolidasiya (birləşdirilməsi), kodifikasiya (məcəllənin yaradılması).
+- **Hüququn analogiyası / qanunun analogiyası**: boşluqların oxşar normalar və ya ümumi prinsiplər tətbiq etməklə doldurulması.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Teoloji (ilahi mənşə), patriarxal (ailədən), müqavilə (Hobbs, Lokk, Russo), sinfi (Marks və Engels) və zorakılıq nəzəriyyələri.
+- Monteskye "Qanunların ruhu haqqında" (1748) əsərində klassik hakimiyyət bölgüsü nəzəriyyəsini işləyib hazırlamışdır.
+- Maks Veber: dövlət fiziki gücün legitim tətbiqi üzərində inhisara malikdir.
+# İmtahan tələləri
+- Siyasi rejim hakimiyyətin *kimə* deyil, *necə* həyata keçirildiyinə aiddir.
+- Konstitusiyalı monarxiya demokratik ola bilər; respublika avtoritar ola bilər.
+- Şərh normanı izah edir, yeni norma yaratmır.
+# Özünü yoxla
+- Hobbs və Lokkun müqavilə nəzəriyyələrini müqayisə edin.
+- Tanıdığınız bir dövlətin formasını hər üç elementə görə səciyyələndirin.
+- Hüququn şərhinin üç üsulunu nümunələrlə izah edin.
+## cards
+Dövlətin əsas əlamətlərini adlandırın. :: Ərazi, əhali, publik hakimiyyət, suverenlik, qanun yaradıcılığı və vergi toplama.
+Dövlət formasının üç elementi? :: İdarəetmə forması, ərazi quruluşu və siyasi rejim.
+Klassik hakimiyyət bölgüsü nəzəriyyəsini kim yaradıb? :: Monteskye, "Qanunların ruhu haqqında" (1748).
+Suverenlik nədir? :: Dövlət daxilində hakimiyyətin aliliyi və xarici münasibətlərdə müstəqillik.
+Unitar dövlət federasiyadan nə ilə fərqlənir? :: Unitar dövlətdə bir hakimiyyət mərkəzi var; federasiyada subyektlərin öz konstitusiya səlahiyyətləri var.
+Kodifikasiya nədir? :: Dağınıq normaları əvəz edən yeni vahid məcəllənin yaradılması yolu ilə sistemləşdirmə.
+Dövlətin mənşəyi haqqında nəzəriyyələri adlandırın. :: Müqavilə (Hobbs, Lokk, Russo), teoloji, patriarxal, sinfi və zorakılıq nəzəriyyələri.
+Maks Veber dövləti necə müəyyən edirdi? :: Ərazidə fiziki gücün legitim tətbiqi üzərində inhisarı ilə.
+Teleoloji şərh nədir? :: Normanın məqsədinə əsasən şərhi.
+Hüquqi dövlət nədir? :: Hamının, o cümlədən dövlətin hüquqa tabe olduğu və buna müstəqil məhkəmələrin nəzarət etdiyi sistem.
+## quiz
+Dövlət formasının hansı elementi hakimiyyətin həyata keçirilmə üsullarını təsvir edir? | İdarəetmə forması | Ərazi quruluşu | *Siyasi rejim | Suverenlik || Rejim hakimiyyətin həyata keçirilmə metodlarını təsvir edir.
+Almaniya nəyə nümunədir? | Unitar dövlətə | *Federasiyaya | Konfederasiyaya | Mütləq monarxiyaya || Almaniya federal torpaqlardan ibarətdir.
+"Leviafan"ı (1651) kim yazıb? | Lokk | Russo | *Hobbs | Monteskye || Hobbs "hamının hamıya qarşı müharibəsindən" qaçmaq üçün güclü suveren tələb edirdi.
+Çoxlu qanundan yeni vahid məcəllə yaradılması necə adlanır? | İnkorporasiya | Konsolidasiya | *Kodifikasiya | Şərh || Kodifikasiya yeni sistemləşdirilmiş akt yaradır.
+Hansı nəzəriyyə dövləti hakim sinfin aləti hesab edir? | Teoloji | Patriarxal | *Marksist sinfi | Orqanik || Marks və Engels dövləti sinfi hökmranlıq aləti kimi görürdü.
+Məhkəmə hakimiyyətini əsasən kim həyata keçirir? | Parlament | Prezident | *Məhkəmələr | Nazirliklər || Məhkəmələr mübahisələri həll edir və hüququ tətbiq edir.
+
+@@ Constitutional Law
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Konstitusiya hüququnun anlayışı, mənbələri və predmeti
+2. Konstitusiya: funksiyaları, qəbulu və dəyişdirilməsi
+3. Azərbaycan konstitusiyalarının tarixi
+4. Konstitusiya quruluşunun əsasları
+5. Əsas hüquq və azadlıqlar və onların məhdudlaşdırılması
+6. Vətəndaşlıq
+7. Dövlət başçısı
+8. Qanunvericilik hakimiyyəti (Milli Məclis)
+9. İcra hakimiyyəti
+10. Məhkəmə hakimiyyəti və konstitusiya nəzarəti
+# Əsas ideyalar
+- Konstitusiya hüququ dövlət hakimiyyətinin təşkilini və şəxsiyyətlə dövlət arasındakı münasibətləri tənzimləyir.
+- Konstitusiya **ali hüquqi qüvvəyə** və birbaşa qüvvəyə malikdir; digər qanunlar ona zidd olmamalıdır.
+- Azərbaycan Respublikasının Konstitusiyası **12 noyabr 1995-ci ildə referendumla** qəbul edilmiş və sonra referendumlarla dəyişdirilmişdir (2002, 2009, 2016).
+- Azərbaycan unitar, demokratik, dünyəvi respublikadır; hakimiyyət qanunvericilik, icra və məhkəmə hakimiyyətlərinə bölünür.
+- **Konstitusiya nəzarətini** (qanunların konstitusiyaya uyğunluğunun yoxlanılması) Konstitusiya Məhkəməsi həyata keçirir.
+# Terminlər, düsturlar və modellər
+- **Sərt və elastik konstitusiya**: dəyişiklik xüsusi prosedur (sərt) və ya adi qanunvericilik qaydası (elastik) tələb edirmi.
+- **Yazılı və yazılmamış konstitusiya**: dövlətlərin çoxunun vahid mətni var; Böyük Britaniyanın konstitusiyası məcəllələşdirilməyib.
+- **Neqativ hüquqlar** (dövlətin müdaxiləsindən azadlıq) və **pozitiv hüquqlar** (dövlətdən hərəkət tələb etmək hüququ, məsələn təhsil).
+- **Mütənasiblik testi**: hüququn məhdudlaşdırılmasının qanuni məqsədi olmalı, yararlı, zəruri və balanslı olmalıdır.
+- **Milli Məclis**: Azərbaycanın birpalatalı parlamenti.
+# Nəzəriyyələr, nümunələr və sübutlar
+- *Marberi Madisona qarşı* işi (ABŞ, 1803) məhkəmə konstitusiya nəzarətini təsis etdi.
+- Kelzen ilk ixtisaslaşmış konstitusiya məhkəməsini layihələşdirdi (Avstriya, 1920) — Avropanın çox yerində istifadə olunan model.
+- İnsan Hüquqları üzrə Avropa Konvensiyası Avropa Şurasının üzvləri, o cümlədən Azərbaycan (2001-ci ildən üzv) üçün məcburidir.
+# İmtahan tələləri
+- Bütün hüquqlar mütləq deyil: işgəncə qadağası mütləqdir, ifadə azadlığı isə qanuni olaraq məhdudlaşdırıla bilər.
+- Konstitusiya nəzarəti abstrakt (konkret işdən kənar) və konkret (iş üzrə) ola bilər.
+- Dəyişiklik prosedurunu və təşəbbüs hüququnun kimə məxsus olduğunu dəqiq öyrənin: bu tez-tez soruşulur.
+# Özünü yoxla
+- Sərt konstitusiya hüquqların müdafiəsi üçün niyə faydalıdır?
+- Mütənasiblik testini kütləvi toplantıların məhdudlaşdırılmasına tətbiq edin.
+- Konstitusiya nəzarətinin Amerika və Avropa modellərini müqayisə edin.
+## cards
+Azərbaycanın hazırkı Konstitusiyası nə vaxt qəbul edilib? :: 12 noyabr 1995-ci ildə referendumla.
+Hansı illərdə referendumla dəyişdirilib? :: 2002, 2009 və 2016-cı illərdə.
+Milli Məclis nədir? :: Azərbaycan Respublikasının birpalatalı parlamenti.
+Sərt konstitusiya nədir? :: Yalnız adi qanunlardan daha çətin, xüsusi prosedurla dəyişdirilə bilən konstitusiya.
+ABŞ-da məhkəmə nəzarətini hansı iş təsis edib? :: Marberi Madisona qarşı (1803).
+İlk ixtisaslaşmış konstitusiya məhkəməsini kim layihələşdirib? :: Hans Kelzen, 1920-ci ildə Avstriya üçün.
+Mütənasiblik testinin mərhələləri? :: Qanuni məqsəd, yararlılıq, zərurət və balans (dar mənada mütənasiblik).
+Neqativ və pozitiv hüquqlar arasında fərq? :: Neqativ hüquqlar dövlət müdaxiləsindən qoruyur; pozitiv hüquqlar dövlətdən hərəkət tələb edir.
+Mütləq hüquqa nümunə? :: İşgəncə və qeyri-insani və ya ləyaqəti alçaldan rəftar qadağası.
+Azərbaycan nə vaxtdan Avropa Şurasının üzvüdür? :: 2001-ci ildən.
+## quiz
+Azərbaycanda konstitusiya nəzarətini əsasən kim həyata keçirir? | Ali Məhkəmə | *Konstitusiya Məhkəməsi | Milli Məclis | Ombudsman || Konstitusiya Məhkəməsi qanunların Konstitusiyaya uyğunluğunu yoxlayır.
+Hansı ölkənin konstitusiyası məcəllələşdirilməyib? | Fransa | Almaniya | *Böyük Britaniya | ABŞ || Böyük Britaniyanın konstitusiyası qanunlarda, adətlərdə və presedentlərdə əks olunub.
+Zəruri olandan artıq gedən məhdudlaşdırma testin hansı mərhələsindən keçmir? | Qanunilik | *Zərurət | Aşkarlıq | Ərazi || Zərurət ən az məhdudlaşdırıcı effektiv tədbiri tələb edir.
+Təhsil hüququ adətən hansına aiddir? | Neqativ hüquqlara | *Pozitiv hüquqlara | Yalnız siyasi hüquqlara | Hüquq deyil || O, dövlətdən təhsili təmin etməyi və ya təşkil etməyi tələb edir.
+İHAK-a görə hansı hüquq mütləqdir? | İfadə azadlığı | Toplaşmaq azadlığı | *İşgəncə qadağası | Mülkiyyət hüququ || 3-cü maddə heç bir istisnaya yol vermir.
+Konstitusiya nəzarətinin Avropa modeli kimin adı ilə bağlıdır? | Monteskye | *Kelzen | Marşall | Russo || Kelzen ixtisaslaşmış konstitusiya məhkəməsi təklif edib.
+
+@@ Roman Law
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Roma hüququnun dövrləri və mənbələri
+2. XII cədvəl qanunları və pretorun rolu
+3. Yustinianın məcəlləsi (Corpus Juris Civilis)
+4. Roma mülki prosesi: legisaksion, formulyar və ekstraordinar
+5. Şəxslər: status libertatis, civitatis, familiae
+6. Ailə hüququ: paterfamilias, nikah və qəyyumluq
+7. Əşyalar və əşya hüquqları: sahiblik və mülkiyyət
+8. Öhdəliklər: müqavilələr və deliktlər
+9. Vərəsəlik: vəsiyyət və qanun üzrə
+10. Roma hüququnun müasir Avropada resepsiyası
+# Əsas ideyalar
+- Roma hüququ roman-german ənənəsinin, o cümlədən Azərbaycan mülki hüququnun anlayışlarının əsasıdır.
+- Hüquq ciddi formal qaydalardan (ius civile) hamı üçün çevik normalara (ius gentium) doğru, əsasən **pretor ediktləri** vasitəsilə inkişaf etmişdir.
+- Yustinianın kodifikasiyası (eramızın VI əsri) Roma hüququnu Avropa üçün qorudu.
+- Romalılar **sahibliyi** (faktiki nəzarət) və **mülkiyyəti** (hüquqi hüquq) aydın fərqləndirirdi.
+- Öhdəliklər əsasən **müqavilələrdən** və **deliktlərdən** yaranır.
+# Terminlər, düsturlar və modellər
+- **XII cədvəl qanunları** (təxminən e.ə. 451-450): Romanın ilk yazılı hüququ.
+- **Corpus Juris Civilis**: İnstitusiyalar (dərslik), Digestlər/Pandektlər (hüquqşünasların əsərləri), Kodeks (imperator qanunları), Novellalar (yeni qanunlar).
+- **Paterfamilias**: ailə üzvləri və əmlak üzərində hakimiyyəti olan kişi ailə başçısı.
+- **Dominium**: tam mülkiyyət; **usus, fructus, abusus**: istifadə, bəhrələrdən yararlanma və sərəncam hüquqları.
+- **Müqavilə növləri**: real (re), verbal (verbis), litteral (litteris), konsensual (consensu: alqı-satqı, kirayə, şirkət, tapşırıq).
+# Nəzəriyyələr, nümunələr və sübutlar
+- Qayın "İnstitusiyaları" (eramızın II əsri) hüququ şəxslərə, əşyalara və iddialara ayırdı — bu sxem məcəllələrdə indi də istifadə olunur.
+- XIX əsr alman pandektistləri Roma hüququnu Almaniya Mülki Məcəlləsinin (BGB) əsasında duran sistemə çevirdilər.
+- Bir çox maksimlər bu günə çatıb: *pacta sunt servanda* (müqavilələrə əməl edilməlidir), *nemo plus iuris* (heç kəs özündə olandan artıq hüquq verə bilməz).
+# İmtahan tələləri
+- Ius civile vətəndaşlara, ius gentium əcnəbilərlə münasibətlərə tətbiq edilirdi və ümumi hüquqa çevrildi.
+- Digestlər imperator qanunlarını deyil, hüquqşünasların rəylərini toplayır (qanunlar Kodeksdədir).
+- Sahiblik mülkiyyət hüququ olmadan da qorunur (sahiblik interdiktləri).
+# Özünü yoxla
+- Corpus Juris Civilis-in dörd hissəsini və məzmununu adlandırın.
+- Sahiblik və mülkiyyəti nümunə ilə fərqləndirin.
+- Dörd konsensual müqaviləni sadalayın və ticarət üçün əhəmiyyətini izah edin.
+## cards
+XII cədvəl qanunları nə vaxt yazılıb? :: Təxminən e.ə. 451-450-ci illərdə.
+Corpus Juris Civilis-i kim tərtib etdirib? :: İmperator Yustinian, eramızın VI əsrində.
+Corpus Juris Civilis-in dörd hissəsi? :: İnstitusiyalar, Digestlər (Pandektlər), Kodeks və Novellalar.
+Paterfamilias kimdir? :: Ailə üzvləri və əmlak üzərində hakimiyyəti olan Roma ailəsinin kişi başçısı.
+Sahiblik mülkiyyətdən nə ilə fərqlənir? :: Sahiblik əşya üzərində faktiki nəzarət, mülkiyyət isə ona tam hüquqi hüquqdur.
+Pacta sunt servanda nə deməkdir? :: Müqavilələrə əməl edilməlidir.
+Dörd konsensual müqaviləni adlandırın. :: Alqı-satqı (emptio venditio), kirayə (locatio conductio), şirkət (societas) və tapşırıq (mandatum).
+Ius civile və ius gentium arasında fərq? :: Ius civile Roma vətəndaşlarına, ius gentium əcnəbilərə tətbiq olunurdu və ümumi hüquqa çevrildi.
+Yustinian üçün nümunə olan İnstitusiyaları kim yazıb? :: Qay (eramızın II əsri).
+Mülkiyyət hansı üç səlahiyyətdən ibarətdir? :: İstifadə (usus), bəhrələrdən yararlanma (fructus) və sərəncam (abusus).
+## quiz
+Yustinian kodifikasiyasının hansı hissəsi hüquqşünasların əsərlərini toplayır? | İnstitusiyalar | *Digestlər | Kodeks | Novellalar || Digestlər (Pandektlər) klassik hüquqşünasların əsərlərindən çıxarışlardır.
+Roma hüququnu ediktlərlə hansı vəzifəli şəxs inkişaf etdirirdi? | Konsul | *Pretor | Senzor | Tribun || Pretorun ediktləri hüququ yeni vəziyyətlərə uyğunlaşdırırdı.
+Alqı-satqı hansı növ müqavilə idi? | Real | Verbal | Litteral | *Konsensual || O, tərəflərin sadə razılığı ilə bağlanırdı.
+Heç kəsin özündə olandan artıq hüquq verə bilməməsi hansı maksimdir? | Pacta sunt servanda | *Nemo plus iuris | Res judicata | Lex posterior || Nemo plus iuris ad alium transferre potest quam ipse habet.
+Almaniya BGB-si ən çox nəyə əsaslanır? | İngilis ümumi hüququna | *Pandektistlər vasitəsilə Roma hüququna | Yalnız kanon hüququna | Adət hüququna || Pandektistlər Roma hüququnu sistemləşdirdilər.
+Əşya üzərində faktiki nəzarət necə adlanır? | Dominium | *Sahiblik | Servitut | Uzufrukt || Sahiblik mülkiyyətdən ayrıca qorunur.
+
+@@ History of State and Law
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Dövlət və hüquq tarixinin metodu və dövrləşdirilməsi
+2. Qədim Şərq dövlətləri: Mesopotamiya və Hammurapi qanunları
+3. Qədim Yunanıstan: Afina demokratiyası
+4. Qədim Roma: respublika və imperiya
+5. Orta əsrlər Avropası: feodalizm, Böyük Azadlıqlar Xartiyası və ilk parlamentlər
+6. İslam hüququ və regionun orta əsr dövlətləri
+7. Azərbaycan ərazisindəki dövlətlər: Qafqaz Albaniyasından xanlıqlara qədər
+8. Burjua inqilabları: İngiltərə, ABŞ, Fransa
+9. Azərbaycan Xalq Cümhuriyyəti (1918-1920)
+10. Sovet dövrü və müstəqilliyin bərpası (1991)
+# Əsas ideyalar
+- Dövlət və hüquq cəmiyyət, iqtisadiyyat və ideyalarla birlikdə inkişaf edir.
+- Erkən qanun toplusu cəzaları və təbəqə fərqlərini yazılı şəkildə təsbit edirdi (Hammurapi, təxminən e.ə. 1750).
+- Konstitusiyalı idarəçilik hökmdarların hakimiyyətinin məhdudlaşdırılmasından yarandı: Böyük Azadlıqlar Xartiyası (1215), Hüquqlar haqqında Bill (1689), ABŞ Konstitusiyası (1787).
+- Fransanın İnsan və Vətəndaş Hüquqları Bəyannaməsi (1789) ümumbəşəri hüquqları elan etdi.
+- **Azərbaycan Xalq Cümhuriyyəti** (28 may 1918-ci ildə qurulub) müsəlman Şərqində ilk parlament respublikası idi və 1918-1919-cu illərdə qadınlara seçki hüququ verdi.
+# Terminlər, düsturlar və modellər
+- **Lex talionis**: "gözə göz", mütənasib qisas, Hammurapi qanunlarına xasdır.
+- **Feodalizm**: sədaqət və xidmət müqabilində torpağa sahiblik.
+- **Habeas corpus**: qanunsuz həbsdən müdafiə (1679-cu il İngilis aktı).
+- **Din ilə dövlətin ayrılması**, dünyəvilik.
+- **Müstəqilliyin bərpası**: Azərbaycanın 18 oktyabr 1991-ci il tarixli Dövlət Müstəqilliyi haqqında Konstitusiya Aktı.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Klisfenin islahatları (e.ə. 508) Afina demokratiyasının başlanğıcı sayılır.
+- Napoleonun Mülki Məcəlləsi (1804) bütün dünyada mülki məcəllələr üçün nümunə oldu.
+- AXC 1920-ci ilin aprelində Qırmızı Ordu tərəfindən devrildi və Azərbaycan SSR yaradıldı.
+# İmtahan tələləri
+- Böyük Azadlıqlar Xartiyası kral hakimiyyətini baronların xeyrinə məhdudlaşdırırdı; bu, müasir demokratiya deyil.
+- Bəyannamələri (prinsipləri elan edir) və konstitusiyaları (hakimiyyəti təşkil edir) fərqləndirin.
+- Azərbaycan dövlətçiliyinin tarixlərini dəqiq yadda saxlayın: 1918, 1920, 1991, 1995.
+# Özünü yoxla
+- AXC-nin hüquq tarixi üçün niyə vacib olduğunu izah edin.
+- Konstitusiyalı idarəçiliyə ingilis, amerikan və fransız yollarını müqayisə edin.
+- Hammurapi qanunlarının hansı cəhətləri sosial bərabərsizliyi göstərir?
+## cards
+Hammurapi qanunları nə vaxt yaradılıb? :: Təxminən e.ə. 1750-ci ildə, Babildə.
+Lex talionis nədir? :: Mütənasib qisas prinsipi, "gözə göz".
+Böyük Azadlıqlar Xartiyası nə vaxt imzalanıb? :: 1215-ci ildə.
+Azərbaycan Xalq Cümhuriyyəti nə vaxt qurulub? :: 28 may 1918-ci ildə.
+AXC tarixən nə ilə diqqətəlayiqdir? :: Müsəlman Şərqində qadınlara seçki hüququ verən ilk parlament demokratik respublikası idi.
+AXC nə vaxt süqut edib? :: 1920-ci ilin aprelində, Qırmızı Ordunun işğalından sonra.
+Azərbaycan müstəqilliyini nə vaxt bərpa edib? :: Dövlət Müstəqilliyi haqqında Konstitusiya Aktı 18 oktyabr 1991-ci ildə qəbul edilib.
+Habeas Corpus Aktı (1679) nəyi qoruyurdu? :: Qanunsuz həbsdən azadlığı.
+1804-cü ilin hansı məcəlləsi dünya üçün nümunə oldu? :: Fransa Mülki Məcəlləsi (Napoleon Məcəlləsi).
+1789-cu ilin hansı sənədi ümumbəşəri hüquqları elan etdi? :: İnsan və Vətəndaş Hüquqları Bəyannaməsi.
+## quiz
+1215-ci ildə İngiltərədə kral hakimiyyətini hansı sənəd məhdudlaşdırdı? | Hüquqlar haqqında Bill | *Böyük Azadlıqlar Xartiyası | Habeas Corpus Aktı | Hüquq haqqında petisiya || Böyük Xartiya krala məhdudiyyətlər qoydu.
+AXC hansı illərdə mövcud olub? | 1905-1907 | *1918-1920 | 1920-1922 | 1991-1995 || 1918-ci ilin mayında elan edilib, 1920-ci ilin aprelində süqut edib.
+Hansı qanun toplusu mütənasib qisasa əsaslanır? | Napoleon Məcəlləsi | *Hammurapi qanunları | XII cədvəl qanunları | Yustinian Kodeksi || Hammurapi qanunları lex talionis-dən istifadə edir.
+ABŞ Konstitusiyası nə vaxt qəbul edilib? | 1776 | *1787 | 1789 | 1803 || 1787-ci ildə imzalanıb, 1789-cu ildə qüvvəyə minib.
+Azərbaycanın Dövlət Müstəqilliyi haqqında Konstitusiya Aktı nə vaxt qəbul edilib? | 28 may 1918 | *18 oktyabr 1991 | 12 noyabr 1995 | 20 yanvar 1990 || Akt 1991-ci ildə dövlət müstəqilliyini bərpa etdi.
+Afina demokratiyasının başlanğıcı hansı islahatçının adı ilə bağlıdır? | Solon | *Klisfen | Perikl | Drakon || Klisfenin e.ə. 508-ci il islahatları vətəndaşları demlər üzrə yenidən bölüşdürdü.
+
+@@ Legal Writing and Research
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Hüquqi mətnlərin növləri: arayışlar, rəylər, prosessual sənədlər, məktublar
+2. Sadə hüquqi dil və aydınlıq
+3. Hüququn axtarışı: ilkin və ikinci dərəcəli mənbələr
+4. Qanunvericilik və məhkəmə təcrübəsi bazalarında axtarış
+5. Məhkəmə qərarının oxunması və qısa təhlili
+6. Hüquqi təhlildə IRAC metodu
+7. İstinadlar və sitat gətirmə
+8. Hüquqi arayışın quruluşu
+9. Müqavilələrin və şərtlərin tərtibi
+10. Redaktə, korrektura və plagiatdan qaçmaq
+# Əsas ideyalar
+- Yaxşı hüquqi mətn **aydın, dəqiq, yığcam və məntiqli qurulmuş** olur.
+- İlkin mənbələr hüququn özüdür (konstitusiya, qanunlar, məhkəmə qərarları); ikinci dərəcəli mənbələr onu izah edir (dərsliklər, şərhlər, məqalələr).
+- Qanuna istinad etməzdən əvvəl həmişə onun **qüvvədə** olduğunu (dəyişikliklər, ləğv) yoxlayın.
+- Hüquqi təhlil normaları faktlara məntiqli və şəffaf şəkildə tətbiq edir.
+- Hüquq haqqında hər iddia mənbəyə istinad tələb edir.
+# Terminlər, düsturlar və modellər
+- **IRAC**: Issue (məsələ), Rule (norma), Application (tətbiq), Conclusion (nəticə); variantları: CREAC, IRAAC.
+- **Qərarın təhlili (case brief)**: faktlar, prosessual tarix, məsələ, məhkəmənin nəticəsi, əsaslandırma, yekun.
+- **Ratio decidendi**: qərar üçün zəruri olan hüquqi əsaslandırma; **obiter dicta**: qərar üçün zəruri olmayan qeydlər.
+- **Arayışın quruluşu**: qoyulan sual, qısa cavab, faktlar, təhlil, nəticə.
+- **"Borcludur", "haqlıdır", "etməlidir"**: vəzifə və icazə; müqavilələrdə terminləri ardıcıl işlədin.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Sadə dil hərəkatı hüquqi mətnlərin hüquqşünas olmayanlar üçün də anlaşıqlı olmasını tələb edir.
+- Tədqiqat adətən ikinci dərəcəli mənbələrdən (ümumi baxış) ilkin mənbələrə (norma) doğru gedir.
+- Bir çox ölkədə qanunvericilik bazaları onlayn pulsuzdur; Azərbaycan hüquqi aktları rəsmi vahid baza olan e-qanun.az-da dərc edir.
+# İmtahan tələləri
+- Məhkəmənin nəticəsini (holding) faktlarla və ya məhkəmənin ümumi qeydləri ilə qarışdırmayın.
+- Müqavilələrdə müəyyən edilməmiş "ağlabatan" kimi qeyri-müəyyən sözlərdən qaçın.
+- İstinad etmədən fikri öz sözlərinizlə yazmaq da plagiatdır.
+# Özünü yoxla
+- Sadə müqavilə mübahisəsi üçün IRAC təhlili yazın.
+- Oxuduğunuz məhkəmə qərarını altı başlıq üzrə təhlil edin.
+- Uzun hüquqi cümləni mənasını dəyişmədən sadə dillə yenidən yazın.
+## cards
+IRAC nə deməkdir? :: Issue, Rule, Application, Conclusion: məsələ, norma, tətbiq, nəticə.
+İlkin və ikinci dərəcəli hüquq mənbələri arasında fərq? :: İlkin mənbələr hüququn özüdür (konstitusiya, qanunlar, qərarlar); ikinci dərəcəlilər onu izah edir (dərsliklər, məqalələr).
+Ratio decidendi nədir? :: Məhkəmə qərarı üçün zəruri olan hüquqi əsaslandırma.
+Obiter dicta nədir? :: Hakimin qərar üçün zəruri olmayan qeydləri.
+Məhkəmə qərarı təhlilinin hissələri? :: Faktlar, prosessual tarix, məsələ, məhkəmənin nəticəsi, əsaslandırma və yekun.
+Hüquqi arayışın standart hissələri? :: Qoyulan sual, qısa cavab, faktlar, təhlil və nəticə.
+Müqavilədə "borcludur" sözü adətən nəyi ifadə edir? :: Məcburi vəzifəni.
+Qanuna istinad etməzdən əvvəl həmişə nəyi yoxlamalı? :: Onun qüvvədə olduğunu, dəyişdirilmədiyini və ləğv edilmədiyini.
+Yaxşı hüquqi mətnin keyfiyyətləri? :: Aydınlıq, dəqiqlik, yığcamlıq və məntiqli quruluş.
+Azərbaycanın hüquqi aktları onlayn harada dərc olunur? :: Rəsmi vahid hüquqi aktlar bazası e-qanun.az-da.
+## quiz
+IRAC-ın hansı hissəsi normanı faktlara tətbiq edir? | Issue | Rule | *Application | Conclusion || Application normanı konkret faktlarla əlaqələndirir.
+Müqavilə hüququ üzrə dərslik nədir? | İlkin mənbə | *İkinci dərəcəli mənbə | Məcburi presedent | Qanun || O, hüququ izah edir, amma özü hüquq deyil.
+Presedentin məcburi hissəsi hansıdır? | Obiter dicta | *Ratio decidendi | Annotasiya | Xüsusi rəy || Ratio işin nəticəsi üçün zəruri olan əsaslandırmadır.
+Hansı söz icazəni ən yaxşı ifadə edir? | Borcludur | Etməlidir | *Haqlıdır | Edəcək || "Haqlıdır" vəzifə deyil, hüquq və ya imkan verir.
+Tədqiqata adətən nədən başlanır? | Nəticəni yazmaqdan | *Ümumi baxış üçün ikinci dərəcəli mənbələrdən | Müqavilə tərtibindən | Obiter-ə istinaddan || İkinci dərəcəli mənbələr lazımi ilkin normalara yönəldir.
+Başqasının fikrini istinadsız istifadə etmək nədir? | Öz sözlərinlə yazanda olar | *Plagiat | Hüquqi arayış | İmtahanlarda icazəlidir || Fikirlər öz sözlərinlə yazılsa belə istinad tələb edir.
+
+@@ Logic and Legal Argument
+## guide
+# Mövzular öyrənmə ardıcıllığı ilə
+1. Məntiq nədir və hüquqşünaslara niyə lazımdır
+2. Anlayışlar: tərif və təsnifat
+3. Hökmlər və məntiqi bağlayıcılar
+4. Deduktiv mühakimə və sillogizm
+5. İnduktiv mühakimə və analogiya
+6. Məntiq qanunları: eynilik, ziddiyyətsizlik, üçüncünün istisnası, kafi əsas
+7. Hüquqi sillogizm və tövsif
+8. Arqumentin quruluşu: iddia, əsaslar, əlaqə
+9. Hüquqi mübahisələrdə məntiqi səhvlər
+10. İnandırıcı arqumentasiya və təkzib
+# Əsas ideyalar
+- Arqument **müqəddimələrdən** və **nəticədən** ibarətdir; nəticə müqəddimələrdən zəruri olaraq çıxırsa, arqument düzgündür (validdir).
+- **Əsaslı** arqument düzgündür və müqəddimələri doğrudur.
+- Hüquqşünaslar **hüquqi sillogizmdən** istifadə edir: norma (böyük müqəddimə) + faktlar (kiçik müqəddimə) = hüquqi nəticə.
+- Analogiya məhkəmələrə normanı oxşar hala tətbiq etməyə imkan verir; əsas məsələ oxşarlıqların əhəmiyyətli olub-olmamasıdır.
+- Yaxşı arqument etirazları qabaqcadan nəzərə alır və onlara cavab verir.
+# Terminlər, düsturlar və modellər
+- **Deduksiya**: ümumidən xüsusiyə, forma düzgündürsə nəticə qətidir.
+- **İnduksiya**: ayrı-ayrı hallardan ümumi qaydaya, nəticə ehtimallıdır.
+- **Modus ponens**: əgər P, onda Q; P; deməli, Q. **Modus tollens**: əgər P, onda Q; Q deyil; deməli, P deyil.
+- **Tulmin modeli**: iddia, məlumat (əsaslar), zəmanət (əlaqə), dəstək, modal kvalifikator, təkzib.
+- **Sübut yükü**: iddianı kim və hansı dərəcədə sübut etməlidir.
+# Nəzəriyyələr, nümunələr və sübutlar
+- Aristotel sillogizmi formallaşdırdı ("Bütün insanlar ölümlüdür; Sokrat insandır; deməli, Sokrat ölümlüdür").
+- Tulmin (1958) öz modelini arqumentlərin məhkəmədə necə işlədiyi əsasında qurdu.
+- Argumentum a fortiori ("daha güclüdən"): böyük şey qadağandırsa, kiçik şey də qadağandır (və ya əksinə).
+# İmtahan tələləri
+- Müqəddimə yanlışdırsa, düzgün arqumentin nəticəsi də yanlış ola bilər.
+- **Konsekventin təsdiqi** (əgər P, onda Q; Q; deməli, P) məntiqi səhvdir.
+- Ad hominem arqumentə deyil, şəxsə hücum edir; "müqəvva" opponentin mövqeyini təhrif edir.
+# Özünü yoxla
+- Cinayət hüququ normasını konkret faktlar üçün hüquqi sillogizmə çevirin.
+- Səhvi tapın: "O, keçən işi uduzub, deməli, arqumenti yanlışdır."
+- İstənilən iddia üçün Tulmin modeli ilə arqument qurun.
+## cards
+Arqument nə vaxt düzgündür (validdir)? :: Nəticə müqəddimələrdən zəruri olaraq çıxanda.
+Arqument nə vaxt əsaslıdır? :: Düzgün olanda və bütün müqəddimələri doğru olanda.
+Hüquqi sillogizm nədir? :: Böyük müqəddimə (hüquq norması) + kiçik müqəddimə (faktlar), hüquqi nəticəyə aparan.
+Deduksiya ilə induksiya arasında fərq? :: Deduksiya ümumidən xüsusiyə qətiyyətlə, induksiya hallardan ehtimallı ümumi qaydaya gedir.
+Modus tollens nədir? :: Əgər P, onda Q; Q deyil; deməli, P deyil.
+Konsekventin təsdiqi nədir? :: Səhv: əgər P, onda Q; Q; deməli, P.
+Tulmin modelinin elementləri? :: İddia, əsaslar, zəmanət, dəstək, kvalifikator və təkzib.
+Ad hominem səhvi nədir? :: Arqument əvəzinə şəxsə hücum.
+"Müqəvva" nədir? :: Opponentin arqumentini asan təkzib etmək üçün təhrif etmək.
+Ziddiyyətsizlik qanununu ifadə edin. :: Bir hökm eyni mənada eyni zamanda həm doğru, həm yanlış ola bilməz.
+## quiz
+"Yağış yağsa, küçə yaş olar. Küçə yaşdır. Deməli, yağış yağıb." Bu nədir? | Modus ponens | *Konsekventin təsdiqi | Modus tollens | Əsaslı arqument || Küçənin yaş olmasının başqa səbəbləri ola bilər.
+Hüquqi sillogizmdə faktlar nədir? | Böyük müqəddimə | *Kiçik müqəddimə | Nəticə | Zəmanət || Hüquq norması böyük, faktlar isə kiçik müqəddimədir.
+Çoxlu haldan ümumi qaydaya mühakimə nədir? | Deduksiya | *İnduksiya | Sillogizm | Tavtologiya || İnduksiya ayrı-ayrı müşahidələri ümumiləşdirir.
+"Vəkil gəncdir, deməli, arqumenti zəifdir" nədir? | Müqəvva | *Ad hominem | Sürüşkən yamac | Yalançı dilemma || Bu, arqumentə deyil, şəxsə hücumdur.
+Tulmin modelində məlumatla iddia arasındakı əlaqə nədir? | Dəstək | *Zəmanət | Kvalifikator | Təkzib || Zəmanət əsasların iddianı niyə dəstəklədiyini izah edir.
+Arqument düzgündür, amma bir müqəddimə yanlışdır. O? | Əsaslıdır | *Əsassızdır | Düzgün deyil | İnduktivdir || Əsaslılıq həm düzgün formanı, həm də doğru müqəddimələri tələb edir.
