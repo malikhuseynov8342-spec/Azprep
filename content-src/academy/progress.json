@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 20,
+ "lessons": 21,
  "lessons_by_lang": {
-  "en": 20,
-  "ru": 20,
-  "az": 20
+  "en": 21,
+  "ru": 21,
+  "az": 21
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -23,6 +23,7 @@
   "az1-lang-vowel-and-consonant-sounds",
   "az1-lang-words-that-name-actions",
   "az1-lang-words-that-name-things",
+  "az1-lang-writing-short-dictations",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
