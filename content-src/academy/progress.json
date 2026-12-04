@@ -3,17 +3,18 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 11,
+ "lessons": 12,
  "lessons_by_lang": {
-  "en": 11,
-  "ru": 11,
-  "az": 11
+  "en": 12,
+  "ru": 12,
+  "az": 12
  },
  "lesson_ids": [
   "az1-lang-capital-and-small-letters",
   "az1-lang-syllables",
   "az1-lang-the-azerbaijani-alphabet",
   "az1-lang-vowel-and-consonant-sounds",
+  "az1-lang-words-that-name-things",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
