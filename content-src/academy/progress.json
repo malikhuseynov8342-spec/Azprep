@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 5,
+ "lessons": 6,
  "lessons_by_lang": {
-  "en": 5,
-  "ru": 5,
-  "az": 5
+  "en": 6,
+  "ru": 6,
+  "az": 6
  },
  "lesson_ids": [
+  "az10-bio-protein-synthesis",
   "az11-math-definition-of-the-derivative",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
