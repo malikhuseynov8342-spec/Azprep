@@ -1,0 +1,17 @@
+{
+ "school_topics": 983,
+ "uni_modules": 93,
+ "uni_topics": 456,
+ "majors": 99,
+ "lessons": 3,
+ "lessons_by_lang": {
+  "en": 3,
+  "ru": 3,
+  "az": 3
+ },
+ "lesson_ids": [
+  "az11-math-definition-of-the-derivative",
+  "az9-phys-newtons-laws-of-motion",
+  "m-introir-realism"
+ ]
+}
