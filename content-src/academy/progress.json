@@ -3,15 +3,16 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 4,
+ "lessons": 5,
  "lessons_by_lang": {
-  "en": 4,
-  "ru": 4,
-  "az": 4
+  "en": 5,
+  "ru": 5,
+  "az": 5
  },
  "lesson_ids": [
   "az11-math-definition-of-the-derivative",
   "az8-math-the-quadratic-formula-and-discriminant",
+  "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
