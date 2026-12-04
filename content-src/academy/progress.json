@@ -3,14 +3,15 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 10,
+ "lessons": 11,
  "lessons_by_lang": {
-  "en": 10,
-  "ru": 10,
-  "az": 10
+  "en": 11,
+  "ru": 11,
+  "az": 11
  },
  "lesson_ids": [
   "az1-lang-capital-and-small-letters",
+  "az1-lang-syllables",
   "az1-lang-the-azerbaijani-alphabet",
   "az1-lang-vowel-and-consonant-sounds",
   "az10-bio-protein-synthesis",
