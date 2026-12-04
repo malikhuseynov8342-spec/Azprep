@@ -3,14 +3,15 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 14,
+ "lessons": 15,
  "lessons_by_lang": {
-  "en": 14,
-  "ru": 14,
-  "az": 14
+  "en": 15,
+  "ru": 15,
+  "az": 15
  },
  "lesson_ids": [
   "az1-lang-capital-and-small-letters",
+  "az1-lang-full-stop-and-question-mark",
   "az1-lang-making-a-sentence",
   "az1-lang-syllables",
   "az1-lang-the-azerbaijani-alphabet",
