@@ -873,7 +873,7 @@ html.az-reveal:not(.az-revealed) body>:not(.intro):not(.aurora):not(.cglow):not(
  --ac2:light-dark(#0b5f8f,#6cc3ec);
  --acs:light-dark(#e6f0f6,#0f2636);
  --acink:#ffffff;
- --gold:light-dark(#a07e32,#d6b866);
+ --gold:light-dark(#86661f,#d6b866);
  --golds:light-dark(#f5eedc,#2a2416);
  --navy:#0f1f35;
  --glass:var(--card);
@@ -2268,7 +2268,7 @@ function motShow(kind,pool,v,o){o=o||{};if(!motOn()&&!o.preview)return false;con
   clearTimeout(motTm);el.classList.remove('out');
   $('#motK').textContent=tr(o.label||mk[0]);$('#motT').textContent=text;$('#motI').innerHTML=svgI(IC[o.icon||mk[1]]);
   el.classList.toggle('big',!!o.big);el.dataset.k=kind;el.hidden=true;void el.offsetWidth;el.hidden=false;
-  motLast=now;motGap=(6+Math.random()*3)*60000;motTm=setTimeout(motHide,o.ms||11500);return true}
+  motLast=now;motGap=(6+Math.random()*3)*60000;motTm=setTimeout(motHide,o.ms||8000);return true}
 function motHide(){const el=$('#mot');if(el.hidden)return;clearTimeout(motTm);el.classList.add('out');setTimeout(()=>{el.hidden=true;el.classList.remove('out')},340)}
 function motNext(){const k=Math.random()<.4?'tip':'push';motLast=0;motShow(k,k,null,{force:true})}
 function motBoot(){setTimeout(()=>{if(!motOn()||!S.setupDone)return;const td=today();
@@ -3064,7 +3064,7 @@ let had=false;
 try{const raw=localStorage.getItem(LS);if(raw){Object.assign(S,JSON.parse(raw));had=true}}catch(e){}
 
 if(!S.lang){const nl=(navigator.language||'').toLowerCase();S.lang='az'}
-migrate();applyLang();applyTheme();tLoad();renderTimer();setInterval(tTick,250);route();motBoot();
+migrate();applyLang();applyTheme();tLoad();renderTimer();setInterval(tTick,250);route();if(S.setupDone)motBoot();
 const use=n=>window.claude&&claude.use?claude.use(n).catch(()=>null):Promise.resolve(null);
 (async()=>{
   use('sample').then(async s=>{if(!s){aiOff();return}AI=s;try{const l=await s.limits();IMG=!!l.images}catch(e){}});
