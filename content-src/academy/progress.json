@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 7,
+ "lessons": 8,
  "lessons_by_lang": {
-  "en": 7,
-  "ru": 7,
-  "az": 7
+  "en": 8,
+  "ru": 8,
+  "az": 8
  },
  "lesson_ids": [
+  "az1-lang-vowel-and-consonant-sounds",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
