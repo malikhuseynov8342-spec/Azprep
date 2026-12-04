@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 28,
+ "lessons": 29,
  "lessons_by_lang": {
-  "en": 28,
-  "ru": 28,
-  "az": 28
+  "en": 29,
+  "ru": 29,
+  "az": 29
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -31,6 +31,7 @@
   "az1-math-meaning-of-subtraction",
   "az1-math-number-line",
   "az1-math-reading-and-writing-numbers-to-20",
+  "az1-math-simple-word-problems",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
