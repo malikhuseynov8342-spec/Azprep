@@ -8,7 +8,7 @@ Atom və molekullar bir-bir saymaq üçün çox kiçikdir: bir damla suda təxmi
 - Kütlə, maddə miqdarı, hissəciklərin sayı və normal şəraitdə qazın həcmi arasında keçid etmək.
 - Reaksiya tənlikləri üzrə hesablamalarda moldan istifadə etmək.
 ## explanation
-**Mol.** Bir mol dəqiq **6,022 × 10²³** göstərilmiş hissəcik (atom, molekul, ion və ya elektron) saxlayan maddə miqdarıdır. Bu ədəd **Avoqadro sabitidir**: N_A = 6,022 × 10²³ mol⁻¹. Maddə miqdarı **n** (bəzi dərsliklərdə ν) ilə işarə olunur, vahidi **moldur**.
+**Mol.** Bir mol dəqiq **6,022 × 10²³** göstərilmiş hissəcik (atom, molekul, ion və ya elektron) saxlayan maddə miqdarıdır. Bu ədəd **Avoqadro sabitidir**: Nₐ = 6,022 × 10²³ mol⁻¹. Maddə miqdarı **n** (bəzi dərsliklərdə ν) ilə işarə olunur, vahidi **moldur**.
 
 **Molyar kütlə.** **Molyar kütlə M** — maddənin bir molunun kütləsidir, vahidi **q/mol**. O, ədədi qiymətcə nisbi atom və ya molekul kütləsinə (Aᵣ və ya Mᵣ) bərabərdir:
 - M(C) = 12 q/mol, M(O) = 16 q/mol, M(H) = 1 q/mol.
@@ -18,7 +18,7 @@ Atom və molekullar bir-bir saymaq üçün çox kiçikdir: bir damla suda təxmi
 
 **Üç əsas düstur.**
 - Kütlə: **n = m / M**.
-- Hissəciklər: **N = n × N_A**.
+- Hissəciklər: **N = n × Nₐ**.
 - Qazlar: normal şəraitdə (n.ş.: 0 °C və 101,3 kPa) *istənilən* qazın bir molu **22,4 L** həcm tutur — bu, molyar həcmdir (V_m). Buna görə **n = V / 22,4**.
 
 **Qazlar niyə xüsusidir.** **Avoqadro qanununa** görə eyni temperatur və təzyiqdə müxtəlif qazların bərabər həcmlərində eyni sayda molekul olur. Buna görə formulasından asılı olmayaraq bütün qazlar üçün bir molyar həcm keçərlidir.
@@ -31,7 +31,7 @@ Atom və molekullar bir-bir saymaq üçün çox kiçikdir: bir damla suda təxmi
 - **Qazların nisbi sıxlığı**: D = M₁ / M₂, buna görə M = 2·D(H₂) və ya M = 29·D(hava).
 ## terms
 Mol :: BS-də maddə miqdarının vahidi; 6,022 × 10²³ hissəcik.
-Avoqadro sabiti :: N_A = 6,022 × 10²³ mol⁻¹.
+Avoqadro sabiti :: Nₐ = 6,022 × 10²³ mol⁻¹.
 Molyar kütlə :: maddənin bir molunun kütləsi, q/mol.
 Molyar həcm :: qazın bir molunun həcmi; n.ş.-də 22,4 L/mol.
 Normal şərait (n.ş.) :: 0 °C (273 K) və 101,3 kPa.
@@ -42,7 +42,7 @@ Avoqadro qanunu :: eyni temperatur və təzyiqdə qazların bərabər həcmləri
 ## steps
 1. Verilənləri və tapılmalı olanı vahidləri ilə yazın.
 2. Dövri cədvəldən lazımi maddələrin molyar kütlələrini tapın.
-3. Verilənləri **mollara** çevirin (n = m/M, n = V/22,4 və ya n = N/N_A).
+3. Verilənləri **mollara** çevirin (n = m/M, n = V/22,4 və ya n = N/Nₐ).
 4. Reaksiya varsa, tənlikdən **mol nisbətindən** istifadə edin.
 5. Axtarılan maddənin mollarını tələb olunan vahidə çevirin.
 6. **Nümunə:** 50 q CaCO₃ parçalandıqda neçə qram CaO alınır? CaCO₃ → CaO + CO₂. n(CaCO₃) = 50/100 = 0,5 mol; nisbət 1 : 1, deməli n(CaO) = 0,5 mol; m(CaO) = 0,5 × 56 = **28 q**.
@@ -59,7 +59,7 @@ $$ n = V / V_m ,  V_m = 22,4 L/mol (n.ş.) || n.ş.-də qazlar
 $$ D = M₁ / M₂ || qazların nisbi sıxlığı
 $$ ω(element) = (k × Aᵣ) / Mᵣ × 100% || elementin kütlə payı (k — onun atomlarının sayı)
 ## diagram
-<figure><svg viewBox="0 0 540 240" role="img" aria-label="Mol vasitəsilə kütlə, hissəciklərin sayı və qazın həcmi arasında keçid sxemi"><defs><marker id="mlar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="currentColor"/></marker></defs><circle cx="270" cy="100" r="36" fill="#c8b07e" fill-opacity=".18" stroke="#c8b07e" stroke-width="2.5"/><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="78" width="110" height="44" rx="8"/><rect x="410" y="78" width="110" height="44" rx="8"/><rect x="215" y="188" width="110" height="44" rx="8"/></g><g stroke="currentColor" stroke-width="1.5" marker-end="url(#mlar)"><path d="M136 92 H 228"/><path d="M228 110 H 136"/><path d="M404 92 H 312"/><path d="M312 110 H 404"/><path d="M258 138 V 182"/><path d="M282 182 V 138"/></g><g fill="currentColor" font-size="14" text-anchor="middle"><text x="270" y="98" font-weight="700">n</text><text x="270" y="115" font-size="12">mol</text><text x="75" y="105">m (q)</text><text x="465" y="105">N (hissəcik)</text><text x="270" y="215">V (L, qaz, n.ş.)</text><text x="182" y="85">÷ M</text><text x="182" y="128">× M</text><text x="358" y="85">÷ N<tspan font-size="10" dy="3">A</tspan></text><text x="358" y="128">× N<tspan font-size="10" dy="3">A</tspan></text><text x="222" y="165">× 22,4</text><text x="320" y="165">÷ 22,4</text></g></svg><figcaption>Hər keçid mol vasitəsilə olur: n-i tapmaq üçün M, N_A və ya 22,4-ə bölün; geri qayıtmaq üçün vurun.</figcaption></figure>
+<figure><svg viewBox="0 0 540 240" role="img" aria-label="Mol vasitəsilə kütlə, hissəciklərin sayı və qazın həcmi arasında keçid sxemi"><defs><marker id="mlar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="currentColor"/></marker></defs><circle cx="270" cy="100" r="36" fill="#c8b07e" fill-opacity=".18" stroke="#c8b07e" stroke-width="2.5"/><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="78" width="110" height="44" rx="8"/><rect x="410" y="78" width="110" height="44" rx="8"/><rect x="215" y="188" width="110" height="44" rx="8"/></g><g stroke="currentColor" stroke-width="1.5" marker-end="url(#mlar)"><path d="M136 92 H 228"/><path d="M228 110 H 136"/><path d="M404 92 H 312"/><path d="M312 110 H 404"/><path d="M258 138 V 182"/><path d="M282 182 V 138"/></g><g fill="currentColor" font-size="14" text-anchor="middle"><text x="270" y="98" font-weight="700">n</text><text x="270" y="115" font-size="12">mol</text><text x="75" y="105">m (q)</text><text x="465" y="105">N (hissəcik)</text><text x="270" y="215">V (L, qaz, n.ş.)</text><text x="182" y="85">÷ M</text><text x="182" y="128">× M</text><text x="358" y="85">÷ N<tspan font-size="10" dy="3">A</tspan></text><text x="358" y="128">× N<tspan font-size="10" dy="3">A</tspan></text><text x="222" y="165">× 22,4</text><text x="320" y="165">÷ 22,4</text></g></svg><figcaption>Hər keçid mol vasitəsilə olur: n-i tapmaq üçün M, Nₐ və ya 22,4-ə bölün; geri qayıtmaq üçün vurun.</figcaption></figure>
 ## mistakes
 - **Tənlik nisbətlərində qramlardan istifadə etmək.** Əmsallar mol nisbətləridir; həmişə əvvəlcə mollara keçin.
 - **22,4 L/mol-u maye və bərk maddələrə** və ya n.ş.-də olmayan qazlara tətbiq etmək. Bu, yalnız 0 °C və 101,3 kPa-da qazlar üçün doğrudur.
@@ -67,8 +67,8 @@ $$ ω(element) = (k × Aᵣ) / Mᵣ × 100% || elementin kütlə payı (k — on
 - **Molyar kütləni hesablayarkən indeksi unutmaq**: M(H₂SO₄) 49 deyil, 98-dir.
 - **M (q/mol) və m (q) qarışdırmaq.** Hər sətirdə vahidləri yazın.
 ## memorize
-- N_A = 6,022 × 10²³ mol⁻¹.
-- n = m/M = N/N_A = V/22,4.
+- Nₐ = 6,022 × 10²³ mol⁻¹.
+- n = m/M = N/Nₐ = V/22,4.
 - Molyar kütlə (q/mol) = nisbi molekul kütləsi.
 - Əmsallar = mol nisbətləri.
 - M = 2·D(H₂) = 29·D(hava).
@@ -81,11 +81,11 @@ Mövzu **nisbi atom və molekul kütlələrinə**, **kimyəvi formul və tənlik
 
 **Tarix.** Amedeo Avoqadro öz qanununu 1811-ci ildə irəli sürdü. Sabitin qiymətini ilk dəfə 1865-ci ildə Yozef Loşmidt qiymətləndirdi; onu Broun hərəkətinə görə ölçən Jan Perren isə sabiti Avoqadronun şərəfinə adlandırdı (Nobel mükafatı, 1926).
 ## summary
-Mol hissəcikləri sayır: bir molda onların 6,022 × 10²³-ü var. Q/mol ilə molyar kütlə nisbi molekul kütləsinə bərabərdir və kütləni mollarla əlaqələndirir (n = m/M); Avoqadro sabiti molları hissəciklərin sayı ilə əlaqələndirir (N = n·N_A); n.ş.-də istənilən qazın bir molu 22,4 L həcm tutur (n = V/22,4). Reaksiyalarda tənliyin əmsalları mol nisbətlərini verir, buna görə hər hesablama mollardan keçir.
+Mol hissəcikləri sayır: bir molda onların 6,022 × 10²³-ü var. Q/mol ilə molyar kütlə nisbi molekul kütləsinə bərabərdir və kütləni mollarla əlaqələndirir (n = m/M); Avoqadro sabiti molları hissəciklərin sayı ilə əlaqələndirir (N = n·Nₐ); n.ş.-də istənilən qazın bir molu 22,4 L həcm tutur (n = V/22,4). Reaksiyalarda tənliyin əmsalları mol nisbətlərini verir, buna görə hər hesablama mollardan keçir.
 ## revision
 - Mol = 6,022 × 10²³ hissəcik.
 - M formula görə, q/mol ilə.
-- n = m/M = N/N_A = V/22,4.
+- n = m/M = N/Nₐ = V/22,4.
 - Tənlik əmsalları — mol nisbətləridir.
 - Molekullar və atomlar — formuldakı atomların sayına vurun.
 ## practice

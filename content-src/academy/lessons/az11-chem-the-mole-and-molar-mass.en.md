@@ -8,7 +8,7 @@ Atoms and molecules are far too small to count one by one — a single drop of w
 - Convert between mass, amount of substance, number of particles and volume of gas at STP.
 - Use the mole in calculations based on chemical equations.
 ## explanation
-**The mole.** One mole is the amount of substance that contains exactly **6.022 × 10²³** specified particles (atoms, molecules, ions or electrons). This number is the **Avogadro constant**, N_A = 6.022 × 10²³ mol⁻¹. The symbol for amount of substance is **n**, and its unit is the **mole (mol)**.
+**The mole.** One mole is the amount of substance that contains exactly **6.022 × 10²³** specified particles (atoms, molecules, ions or electrons). This number is the **Avogadro constant**, Nₐ = 6.022 × 10²³ mol⁻¹. The symbol for amount of substance is **n**, and its unit is the **mole (mol)**.
 
 **Molar mass.** The **molar mass M** is the mass of one mole of a substance, in **g/mol**. It is numerically equal to the relative atomic or formula mass (Aᵣ or Mᵣ):
 - M(C) = 12 g/mol, M(O) = 16 g/mol, M(H) = 1 g/mol.
@@ -18,7 +18,7 @@ Atoms and molecules are far too small to count one by one — a single drop of w
 
 **The three key relationships.**
 - Mass: **n = m / M**.
-- Particles: **N = n × N_A**.
+- Particles: **N = n × Nₐ**.
 - Gases: at standard conditions (STP: 0 °C and 101.3 kPa) one mole of *any* gas occupies **22.4 L**, the molar volume V_m. So **n = V / 22.4**.
 
 **Why gases are special.** By **Avogadro's law**, equal volumes of different gases at the same temperature and pressure contain the same number of molecules. That is why one molar volume works for every gas, whatever its formula.
@@ -31,7 +31,7 @@ Atoms and molecules are far too small to count one by one — a single drop of w
 - **Relative density of gases**: D = M₁ / M₂, so M = 2·D(H₂) or M = 29·D(air).
 ## terms
 Mole :: the SI unit of amount of substance; 6.022 × 10²³ particles.
-Avogadro constant :: N_A = 6.022 × 10²³ mol⁻¹.
+Avogadro constant :: Nₐ = 6.022 × 10²³ mol⁻¹.
 Molar mass :: the mass of one mole of a substance, in g/mol.
 Molar volume :: the volume of one mole of gas; 22.4 L/mol at STP.
 STP :: standard temperature and pressure, 0 °C (273 K) and 101.3 kPa.
@@ -42,7 +42,7 @@ Avogadro's law :: equal volumes of gases at the same temperature and pressure co
 ## steps
 1. Write down what is given and what is asked, with units.
 2. Find the molar mass of each substance you need from the periodic table.
-3. Convert what is given into **moles** (n = m/M, n = V/22.4 or n = N/N_A).
+3. Convert what is given into **moles** (n = m/M, n = V/22.4 or n = N/Nₐ).
 4. If there is a reaction, use the **mole ratio** from the balanced equation.
 5. Convert moles of the wanted substance into the unit asked for.
 6. **Example:** What mass of CaO forms when 50 g of CaCO₃ decomposes? CaCO₃ → CaO + CO₂. n(CaCO₃) = 50/100 = 0.5 mol; ratio 1 : 1, so n(CaO) = 0.5 mol; m(CaO) = 0.5 × 56 = **28 g**.
@@ -59,7 +59,7 @@ $$ n = V / V_m ,  V_m = 22.4 L/mol (STP) || gases at STP
 $$ D = M₁ / M₂ || relative density of gases
 $$ ω(element) = (k × Aᵣ) / Mᵣ × 100% || mass fraction of an element (k = number of its atoms)
 ## diagram
-<figure><svg viewBox="0 0 540 240" role="img" aria-label="Mole map: converting between mass, number of particles and gas volume through moles"><defs><marker id="mlar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="currentColor"/></marker></defs><circle cx="270" cy="100" r="36" fill="#c8b07e" fill-opacity=".18" stroke="#c8b07e" stroke-width="2.5"/><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="78" width="110" height="44" rx="8"/><rect x="410" y="78" width="110" height="44" rx="8"/><rect x="215" y="188" width="110" height="44" rx="8"/></g><g stroke="currentColor" stroke-width="1.5" marker-end="url(#mlar)"><path d="M136 92 H 228"/><path d="M228 110 H 136"/><path d="M404 92 H 312"/><path d="M312 110 H 404"/><path d="M258 138 V 182"/><path d="M282 182 V 138"/></g><g fill="currentColor" font-size="14" text-anchor="middle"><text x="270" y="98" font-weight="700">n</text><text x="270" y="115" font-size="12">mol</text><text x="75" y="105">m (g)</text><text x="465" y="105">N (particles)</text><text x="270" y="215">V (L, gas, STP)</text><text x="182" y="85">÷ M</text><text x="182" y="128">× M</text><text x="358" y="85">÷ N<tspan font-size="10" dy="3">A</tspan></text><text x="358" y="128">× N<tspan font-size="10" dy="3">A</tspan></text><text x="222" y="165">× 22.4</text><text x="320" y="165">÷ 22.4</text></g></svg><figcaption>Every conversion passes through moles: divide by M, N_A or 22.4 to get n; multiply to get back.</figcaption></figure>
+<figure><svg viewBox="0 0 540 240" role="img" aria-label="Mole map: converting between mass, number of particles and gas volume through moles"><defs><marker id="mlar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10z" fill="currentColor"/></marker></defs><circle cx="270" cy="100" r="36" fill="#c8b07e" fill-opacity=".18" stroke="#c8b07e" stroke-width="2.5"/><g fill="none" stroke="currentColor" stroke-width="1.5"><rect x="20" y="78" width="110" height="44" rx="8"/><rect x="410" y="78" width="110" height="44" rx="8"/><rect x="215" y="188" width="110" height="44" rx="8"/></g><g stroke="currentColor" stroke-width="1.5" marker-end="url(#mlar)"><path d="M136 92 H 228"/><path d="M228 110 H 136"/><path d="M404 92 H 312"/><path d="M312 110 H 404"/><path d="M258 138 V 182"/><path d="M282 182 V 138"/></g><g fill="currentColor" font-size="14" text-anchor="middle"><text x="270" y="98" font-weight="700">n</text><text x="270" y="115" font-size="12">mol</text><text x="75" y="105">m (g)</text><text x="465" y="105">N (particles)</text><text x="270" y="215">V (L, gas, STP)</text><text x="182" y="85">÷ M</text><text x="182" y="128">× M</text><text x="358" y="85">÷ N<tspan font-size="10" dy="3">A</tspan></text><text x="358" y="128">× N<tspan font-size="10" dy="3">A</tspan></text><text x="222" y="165">× 22.4</text><text x="320" y="165">÷ 22.4</text></g></svg><figcaption>Every conversion passes through moles: divide by M, Nₐ or 22.4 to get n; multiply to get back.</figcaption></figure>
 ## mistakes
 - **Using grams in equation ratios.** Coefficients give mole ratios; always convert to moles first.
 - **Using 22.4 L/mol for liquids or solids**, or for gases not at STP. It applies only to gases at 0 °C and 101.3 kPa.
@@ -67,8 +67,8 @@ $$ ω(element) = (k × Aᵣ) / Mᵣ × 100% || mass fraction of an element (k = 
 - **Forgetting the index in molar mass**, e.g. M(H₂SO₄) is 98, not 49.
 - **Mixing up M (g/mol) and m (g).** Keep units in every line.
 ## memorize
-- N_A = 6.022 × 10²³ mol⁻¹.
-- n = m/M = N/N_A = V/22.4.
+- Nₐ = 6.022 × 10²³ mol⁻¹.
+- n = m/M = N/Nₐ = V/22.4.
 - Molar mass in g/mol = relative formula mass.
 - Coefficients = mole ratios.
 - M = 2·D(H₂) = 29·D(air).
@@ -81,11 +81,11 @@ This topic builds on **relative atomic and molecular mass** and **chemical formu
 
 **History.** Amedeo Avogadro proposed his law in 1811. The value of the constant was first estimated by Josef Loschmidt in 1865, and Jean Perrin, who measured it from Brownian motion, named it after Avogadro (Nobel Prize, 1926).
 ## summary
-The mole counts particles: one mole contains 6.022 × 10²³ of them. Molar mass, in g/mol, equals the relative formula mass and links mass to moles (n = m/M); the Avogadro constant links moles to particles (N = n·N_A); and at STP one mole of any gas occupies 22.4 L (n = V/22.4). In reactions, the coefficients of a balanced equation give mole ratios, so every calculation goes through moles.
+The mole counts particles: one mole contains 6.022 × 10²³ of them. Molar mass, in g/mol, equals the relative formula mass and links mass to moles (n = m/M); the Avogadro constant links moles to particles (N = n·Nₐ); and at STP one mole of any gas occupies 22.4 L (n = V/22.4). In reactions, the coefficients of a balanced equation give mole ratios, so every calculation goes through moles.
 ## revision
 - Mole = 6.022 × 10²³ particles.
 - M from the formula, in g/mol.
-- n = m/M = N/N_A = V/22.4.
+- n = m/M = N/Nₐ = V/22.4.
 - Equation coefficients are mole ratios.
 - Molecules vs atoms — multiply by the number of atoms in the formula.
 ## practice
