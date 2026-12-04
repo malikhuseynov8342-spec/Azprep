@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 27,
+ "lessons": 28,
  "lessons_by_lang": {
-  "en": 27,
-  "ru": 27,
-  "az": 27
+  "en": 28,
+  "ru": 28,
+  "az": 28
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -24,6 +24,7 @@
   "az1-lang-words-that-name-actions",
   "az1-lang-words-that-name-things",
   "az1-lang-writing-short-dictations",
+  "az1-math-adding-and-subtracting-through-10",
   "az1-math-comparing-numbers-more-less-equal",
   "az1-math-counting-objects",
   "az1-math-meaning-of-addition",
