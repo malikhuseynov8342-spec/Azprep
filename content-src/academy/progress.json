@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 17,
+ "lessons": 18,
  "lessons_by_lang": {
-  "en": 17,
-  "ru": 17,
-  "az": 17
+  "en": 18,
+  "ru": 18,
+  "az": 18
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -15,6 +15,7 @@
   "az1-lang-full-stop-and-question-mark",
   "az1-lang-making-a-sentence",
   "az1-lang-reading-short-texts-aloud",
+  "az1-lang-retelling-a-story",
   "az1-lang-syllables",
   "az1-lang-the-azerbaijani-alphabet",
   "az1-lang-vowel-and-consonant-sounds",
