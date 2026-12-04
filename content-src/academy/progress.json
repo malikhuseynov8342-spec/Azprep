@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 8,
+ "lessons": 9,
  "lessons_by_lang": {
-  "en": 8,
-  "ru": 8,
-  "az": 8
+  "en": 9,
+  "ru": 9,
+  "az": 9
  },
  "lesson_ids": [
+  "az1-lang-the-azerbaijani-alphabet",
   "az1-lang-vowel-and-consonant-sounds",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
