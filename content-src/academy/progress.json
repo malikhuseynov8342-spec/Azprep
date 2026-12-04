@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 25,
+ "lessons": 26,
  "lessons_by_lang": {
-  "en": 25,
-  "ru": 25,
-  "az": 25
+  "en": 26,
+  "ru": 26,
+  "az": 26
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -26,6 +26,7 @@
   "az1-lang-writing-short-dictations",
   "az1-math-comparing-numbers-more-less-equal",
   "az1-math-counting-objects",
+  "az1-math-meaning-of-addition",
   "az1-math-number-line",
   "az1-math-reading-and-writing-numbers-to-20",
   "az10-bio-protein-synthesis",
