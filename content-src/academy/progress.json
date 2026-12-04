@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 16,
+ "lessons": 17,
  "lessons_by_lang": {
-  "en": 16,
-  "ru": 16,
-  "az": 16
+  "en": 17,
+  "ru": 17,
+  "az": 17
  },
  "lesson_ids": [
+  "az1-lang-answering-questions-about-a-text",
   "az1-lang-capital-and-small-letters",
   "az1-lang-full-stop-and-question-mark",
   "az1-lang-making-a-sentence",
