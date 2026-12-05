@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 36,
+ "lessons": 37,
  "lessons_by_lang": {
-  "en": 36,
-  "ru": 36,
-  "az": 36
+  "en": 37,
+  "ru": 37,
+  "az": 37
  },
  "lesson_ids": [
+  "az1-eng-greetings-and-names",
   "az1-lang-answering-questions-about-a-text",
   "az1-lang-capital-and-small-letters",
   "az1-lang-copying-words-and-sentences",
