@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 66,
+ "lessons": 67,
  "lessons_by_lang": {
-  "en": 66,
-  "ru": 66,
-  "az": 66
+  "en": 67,
+  "ru": 67,
+  "az": 67
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -72,6 +72,7 @@
   "az2-lang-alphabetical-order",
   "az2-lang-dividing-words-into-syllables",
   "az2-lang-hard-and-soft-vowels",
+  "az2-lang-nouns",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
