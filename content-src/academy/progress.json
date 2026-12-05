@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 47,
+ "lessons": 48,
  "lessons_by_lang": {
-  "en": 47,
-  "ru": 47,
-  "az": 47
+  "en": 48,
+  "ru": 48,
+  "az": 48
  },
  "lesson_ids": [
   "az1-eng-animals",
@@ -32,6 +32,7 @@
   "az1-lang-writing-short-dictations",
   "az1-life-friendship-and-respect",
   "az1-life-helping-at-home",
+  "az1-life-my-daily-routine",
   "az1-life-my-family-members",
   "az1-life-school-rules",
   "az1-life-who-am-i",
