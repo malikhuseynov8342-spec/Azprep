@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 52,
+ "lessons": 53,
  "lessons_by_lang": {
-  "en": 52,
-  "ru": 52,
-  "az": 52
+  "en": 53,
+  "ru": 53,
+  "az": 53
  },
  "lesson_ids": [
   "az1-eng-animals",
@@ -31,6 +31,7 @@
   "az1-lang-words-that-name-things",
   "az1-lang-writing-short-dictations",
   "az1-life-friendship-and-respect",
+  "az1-life-healthy-food",
   "az1-life-helping-at-home",
   "az1-life-living-and-non-living-things",
   "az1-life-my-daily-routine",
