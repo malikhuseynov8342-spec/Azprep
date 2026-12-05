@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 32,
+ "lessons": 33,
  "lessons_by_lang": {
-  "en": 32,
-  "ru": 32,
-  "az": 32
+  "en": 33,
+  "ru": 33,
+  "az": 33
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -29,6 +29,7 @@
   "az1-math-comparing-numbers-more-less-equal",
   "az1-math-counting-objects",
   "az1-math-left-right-above-below",
+  "az1-math-longer-and-shorter",
   "az1-math-meaning-of-addition",
   "az1-math-meaning-of-subtraction",
   "az1-math-number-line",
