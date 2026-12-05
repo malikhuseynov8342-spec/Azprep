@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 63,
+ "lessons": 64,
  "lessons_by_lang": {
-  "en": 63,
-  "ru": 63,
-  "az": 63
+  "en": 64,
+  "ru": 64,
+  "az": 64
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -69,6 +69,7 @@
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
+  "az2-lang-hard-and-soft-vowels",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
