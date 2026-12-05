@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 84,
+ "lessons": 85,
  "lessons_by_lang": {
-  "en": 84,
-  "ru": 84,
-  "az": 84
+  "en": 85,
+  "ru": 85,
+  "az": 85
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -85,6 +85,7 @@
   "az2-math-checking-answers-with-the-inverse-operation",
   "az2-math-column-addition",
   "az2-math-column-subtraction",
+  "az2-math-equal-groups",
   "az2-math-even-and-odd-numbers",
   "az2-math-place-value",
   "az2-math-rounding-to-the-nearest-ten",
