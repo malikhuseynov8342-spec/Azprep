@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 58,
+ "lessons": 59,
  "lessons_by_lang": {
-  "en": 58,
-  "ru": 58,
-  "az": 58
+  "en": 59,
+  "ru": 59,
+  "az": 59
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -61,6 +61,7 @@
   "az1-math-reading-and-writing-numbers-to-20",
   "az1-math-simple-word-problems",
   "az1-music-high-and-low-sounds",
+  "az1-music-rhythm-and-beat",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
