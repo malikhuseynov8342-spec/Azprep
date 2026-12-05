@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 35,
+ "lessons": 36,
  "lessons_by_lang": {
-  "en": 35,
-  "ru": 35,
-  "az": 35
+  "en": 36,
+  "ru": 36,
+  "az": 36
  },
  "lesson_ids": [
   "az1-lang-answering-questions-about-a-text",
@@ -27,6 +27,7 @@
   "az1-math-adding-and-subtracting-through-10",
   "az1-math-centimetre",
   "az1-math-circle-triangle-square-rectangle",
+  "az1-math-coins-and-money",
   "az1-math-comparing-numbers-more-less-equal",
   "az1-math-counting-objects",
   "az1-math-days-of-the-week",
