@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 41,
+ "lessons": 42,
  "lessons_by_lang": {
-  "en": 41,
-  "ru": 41,
-  "az": 41
+  "en": 42,
+  "ru": 42,
+  "az": 42
  },
  "lesson_ids": [
+  "az1-eng-animals",
   "az1-eng-colours",
   "az1-eng-family-words",
   "az1-eng-greetings-and-names",
