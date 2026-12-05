@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 77,
+ "lessons": 78,
  "lessons_by_lang": {
-  "en": 77,
-  "ru": 77,
-  "az": 77
+  "en": 78,
+  "ru": 78,
+  "az": 78
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -82,6 +82,7 @@
   "az2-lang-verbs",
   "az2-lang-word-order",
   "az2-lang-writing-a-short-message",
+  "az2-math-place-value",
   "az2-math-tens-and-ones",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
