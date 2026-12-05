@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 60,
+ "lessons": 61,
  "lessons_by_lang": {
-  "en": 60,
-  "ru": 60,
-  "az": 60
+  "en": 61,
+  "ru": 61,
+  "az": 61
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -63,6 +63,7 @@
   "az1-music-childrens-songs-of-azerbaijan",
   "az1-music-high-and-low-sounds",
   "az1-music-rhythm-and-beat",
+  "az1-pe-walking-running-jumping",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
