@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 75,
+ "lessons": 76,
  "lessons_by_lang": {
-  "en": 75,
-  "ru": 75,
-  "az": 75
+  "en": 76,
+  "ru": 76,
+  "az": 76
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -71,6 +71,7 @@
   "az11-math-definition-of-the-derivative",
   "az2-lang-adjectives",
   "az2-lang-alphabetical-order",
+  "az2-lang-describing-a-picture",
   "az2-lang-dividing-words-into-syllables",
   "az2-lang-hard-and-soft-vowels",
   "az2-lang-nouns",
