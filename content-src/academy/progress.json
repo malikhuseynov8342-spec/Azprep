@@ -3,13 +3,14 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 56,
+ "lessons": 57,
  "lessons_by_lang": {
-  "en": 56,
-  "ru": 56,
-  "az": 56
+  "en": 57,
+  "ru": 57,
+  "az": 57
  },
  "lesson_ids": [
+  "az1-art-drawing-from-nature",
   "az1-art-lines-and-dots",
   "az1-art-primary-colours",
   "az1-eng-animals",
