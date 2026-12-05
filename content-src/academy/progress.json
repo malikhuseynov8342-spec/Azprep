@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 51,
+ "lessons": 52,
  "lessons_by_lang": {
-  "en": 51,
-  "ru": 51,
-  "az": 51
+  "en": 52,
+  "ru": 52,
+  "az": 52
  },
  "lesson_ids": [
   "az1-eng-animals",
@@ -35,6 +35,7 @@
   "az1-life-living-and-non-living-things",
   "az1-life-my-daily-routine",
   "az1-life-my-family-members",
+  "az1-life-personal-hygiene",
   "az1-life-plants-and-animals-near-us",
   "az1-life-school-rules",
   "az1-life-seasons-of-the-year",
