@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 43,
+ "lessons": 44,
  "lessons_by_lang": {
-  "en": 43,
-  "ru": 43,
-  "az": 43
+  "en": 44,
+  "ru": 44,
+  "az": 44
  },
  "lesson_ids": [
   "az1-eng-animals",
@@ -30,6 +30,7 @@
   "az1-lang-words-that-name-actions",
   "az1-lang-words-that-name-things",
   "az1-lang-writing-short-dictations",
+  "az1-life-my-family-members",
   "az1-life-who-am-i",
   "az1-math-adding-and-subtracting-through-10",
   "az1-math-centimetre",
