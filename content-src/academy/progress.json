@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 62,
+ "lessons": 63,
  "lessons_by_lang": {
-  "en": 62,
-  "ru": 62,
-  "az": 62
+  "en": 63,
+  "ru": 63,
+  "az": 63
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -64,6 +64,7 @@
   "az1-music-high-and-low-sounds",
   "az1-music-rhythm-and-beat",
   "az1-pe-ball-games",
+  "az1-pe-safety-during-exercise",
   "az1-pe-walking-running-jumping",
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
