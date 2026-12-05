@@ -3,14 +3,15 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 55,
+ "lessons": 56,
  "lessons_by_lang": {
-  "en": 55,
-  "ru": 55,
-  "az": 55
+  "en": 56,
+  "ru": 56,
+  "az": 56
  },
  "lesson_ids": [
   "az1-art-lines-and-dots",
+  "az1-art-primary-colours",
   "az1-eng-animals",
   "az1-eng-colours",
   "az1-eng-family-words",
