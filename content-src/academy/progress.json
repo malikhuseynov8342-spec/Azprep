@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 73,
+ "lessons": 74,
  "lessons_by_lang": {
-  "en": 73,
-  "ru": 73,
-  "az": 73
+  "en": 74,
+  "ru": 74,
+  "az": 74
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -77,6 +77,7 @@
   "az2-lang-punctuation-at-the-end-of-a-sentence",
   "az2-lang-singular-and-plural",
   "az2-lang-statements-questions-exclamations",
+  "az2-lang-title-and-main-idea",
   "az2-lang-verbs",
   "az2-lang-word-order",
   "az8-math-the-quadratic-formula-and-discriminant",
