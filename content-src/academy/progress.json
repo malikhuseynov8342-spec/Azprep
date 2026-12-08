@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 128,
+ "lessons": 129,
  "lessons_by_lang": {
-  "en": 128,
-  "ru": 128,
-  "az": 128
+  "en": 129,
+  "ru": 129,
+  "az": 129
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -132,6 +132,7 @@
   "az3-lang-nouns-common-and-proper",
   "az3-lang-numerals",
   "az3-lang-root-and-suffix",
+  "az3-lang-subject-and-predicate",
   "az3-lang-verbs-and-tense",
   "az3-lang-word-forming-and-form-changing-suffixes",
   "az8-math-the-quadratic-formula-and-discriminant",
