@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 89,
+ "lessons": 90,
  "lessons_by_lang": {
-  "en": 89,
-  "ru": 89,
-  "az": 89
+  "en": 90,
+  "ru": 90,
+  "az": 90
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -93,6 +93,7 @@
   "az2-math-place-value",
   "az2-math-rounding-to-the-nearest-ten",
   "az2-math-sharing-equally",
+  "az2-math-telling-the-time",
   "az2-math-tens-and-ones",
   "az2-math-two-step-word-problems",
   "az8-math-the-quadratic-formula-and-discriminant",
