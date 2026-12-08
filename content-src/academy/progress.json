@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 138,
+ "lessons": 139,
  "lessons_by_lang": {
-  "en": 138,
-  "ru": 138,
-  "az": 138
+  "en": 139,
+  "ru": 139,
+  "az": 139
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -141,6 +141,7 @@
   "az3-lang-word-forming-and-form-changing-suffixes",
   "az3-lang-writing-a-letter",
   "az3-math-comparing-and-ordering-three-digit-numbers",
+  "az3-math-division-as-the-inverse-of-multiplication",
   "az3-math-hundreds-tens-ones",
   "az3-math-multiplication-table-to-10-10",
   "az3-math-roman-numerals-i-xx",
