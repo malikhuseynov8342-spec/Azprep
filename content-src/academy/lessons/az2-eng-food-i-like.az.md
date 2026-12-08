@@ -68,7 +68,7 @@ $$ Do you like + yemək? — Yes, I do. / No, I don't. || sual
 - I like… / I don't like…
 - Do you like…? — Yes, I do. / No, I don't.
 ## connections
-Dərs **Rənglər** və **1–10 rəqəmləri** (1-ci sinif) mövzularına əsaslanır: *two red apples*. Növbəti dərslər — **Həftənin günləri** və **Mənim evim**. Sağlam qidalanma **Sağlam qida** (həyat bilgisi, 1-ci sinif) dərsində öyrənilir.
+Dərs **Rənglər** və **1–10 ədədləri** (1-ci sinif) mövzularına əsaslanır: *two red apples*. Növbəti dərslər — **Həftənin günləri** və **Mənim evim**. Sağlam qidalanma **Sağlam qida** (həyat bilgisi, 1-ci sinif) dərsində öyrənilir.
 ## advanced
 **Daha bir neçə ifadə:**
 - *I love ice cream!* — Dondurmanı çox sevirəm! (*like*-dan güclüdür).
