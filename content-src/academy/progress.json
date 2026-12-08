@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 97,
+ "lessons": 98,
  "lessons_by_lang": {
-  "en": 97,
-  "ru": 97,
-  "az": 97
+  "en": 98,
+  "ru": 98,
+  "az": 98
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -75,6 +75,7 @@
   "az2-eng-days-of-the-week",
   "az2-eng-food-i-like",
   "az2-eng-my-house",
+  "az2-inf-parts-of-a-computer",
   "az2-lang-adjectives",
   "az2-lang-alphabetical-order",
   "az2-lang-describing-a-picture",
