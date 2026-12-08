@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 115,
+ "lessons": 116,
  "lessons_by_lang": {
-  "en": 115,
-  "ru": 115,
-  "az": 115
+  "en": 116,
+  "ru": 116,
+  "az": 116
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -121,6 +121,7 @@
   "az2-math-telling-the-time",
   "az2-math-tens-and-ones",
   "az2-math-two-step-word-problems",
+  "az2-music-tempo-fast-and-slow",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
