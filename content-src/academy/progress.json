@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 92,
+ "lessons": 93,
  "lessons_by_lang": {
-  "en": 92,
-  "ru": 92,
-  "az": 92
+  "en": 93,
+  "ru": 93,
+  "az": 93
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -70,6 +70,7 @@
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
   "az2-eng-classroom-language",
+  "az2-eng-food-i-like",
   "az2-lang-adjectives",
   "az2-lang-alphabetical-order",
   "az2-lang-describing-a-picture",
