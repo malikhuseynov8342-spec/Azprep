@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 111,
+ "lessons": 112,
  "lessons_by_lang": {
-  "en": 111,
-  "ru": 111,
-  "az": 111
+  "en": 112,
+  "ru": 112,
+  "az": 112
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -97,6 +97,7 @@
   "az2-life-my-community",
   "az2-life-our-homeland-azerbaijan",
   "az2-life-professions",
+  "az2-life-safety-at-home",
   "az2-life-sleep-and-rest",
   "az2-life-the-human-body",
   "az2-life-water-around-us",
