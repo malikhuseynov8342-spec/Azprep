@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 144,
+ "lessons": 145,
  "lessons_by_lang": {
-  "en": 144,
-  "ru": 144,
-  "az": 144
+  "en": 145,
+  "ru": 145,
+  "az": 145
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -147,6 +147,7 @@
   "az3-math-halves-thirds-and-quarters",
   "az3-math-hundreds-tens-ones",
   "az3-math-kilogram-and-gram",
+  "az3-math-litre",
   "az3-math-multiplication-table-to-10-10",
   "az3-math-order-of-operations",
   "az3-math-roman-numerals-i-xx",
