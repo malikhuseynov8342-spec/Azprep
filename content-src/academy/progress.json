@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 90,
+ "lessons": 91,
  "lessons_by_lang": {
-  "en": 90,
-  "ru": 90,
-  "az": 90
+  "en": 91,
+  "ru": 91,
+  "az": 91
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -90,6 +90,7 @@
   "az2-math-line-segments-and-their-length",
   "az2-math-metre-and-centimetre",
   "az2-math-multiplication-tables-of-2-5-and-10",
+  "az2-math-perimeter-of-simple-shapes",
   "az2-math-place-value",
   "az2-math-rounding-to-the-nearest-ten",
   "az2-math-sharing-equally",
