@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 104,
+ "lessons": 105,
  "lessons_by_lang": {
-  "en": 104,
-  "ru": 104,
-  "az": 104
+  "en": 105,
+  "ru": 105,
+  "az": 105
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -91,6 +91,7 @@
   "az2-lang-verbs",
   "az2-lang-word-order",
   "az2-lang-writing-a-short-message",
+  "az2-life-domestic-and-wild-animals",
   "az2-life-my-community",
   "az2-life-our-homeland-azerbaijan",
   "az2-life-professions",
