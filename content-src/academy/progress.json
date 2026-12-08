@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 141,
+ "lessons": 142,
  "lessons_by_lang": {
-  "en": 141,
-  "ru": 141,
-  "az": 141
+  "en": 142,
+  "ru": 142,
+  "az": 142
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -143,6 +143,7 @@
   "az3-math-comparing-and-ordering-three-digit-numbers",
   "az3-math-division-as-the-inverse-of-multiplication",
   "az3-math-division-with-remainder",
+  "az3-math-halves-thirds-and-quarters",
   "az3-math-hundreds-tens-ones",
   "az3-math-multiplication-table-to-10-10",
   "az3-math-order-of-operations",
