@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 145,
+ "lessons": 146,
  "lessons_by_lang": {
-  "en": 145,
-  "ru": 145,
-  "az": 145
+  "en": 146,
+  "ru": 146,
+  "az": 146
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -150,6 +150,7 @@
   "az3-math-litre",
   "az3-math-multiplication-table-to-10-10",
   "az3-math-order-of-operations",
+  "az3-math-right-angles",
   "az3-math-roman-numerals-i-xx",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
