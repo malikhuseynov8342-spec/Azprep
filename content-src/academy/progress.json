@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 114,
+ "lessons": 115,
  "lessons_by_lang": {
-  "en": 114,
-  "ru": 114,
-  "az": 114
+  "en": 115,
+  "ru": 115,
+  "az": 115
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -69,6 +69,7 @@
   "az10-bio-protein-synthesis",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
+  "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
   "az2-art-warm-and-cool-colours",
   "az2-eng-can-and-cant",
