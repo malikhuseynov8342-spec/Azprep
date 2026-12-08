@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 119,
+ "lessons": 120,
  "lessons_by_lang": {
-  "en": 119,
-  "ru": 119,
-  "az": 119
+  "en": 120,
+  "ru": 120,
+  "az": 120
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -125,6 +125,7 @@
   "az2-music-singing-in-a-group",
   "az2-music-tempo-fast-and-slow",
   "az2-pe-balance-exercises",
+  "az2-pe-relay-races",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
