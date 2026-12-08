@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 147,
+ "lessons": 148,
  "lessons_by_lang": {
-  "en": 147,
-  "ru": 147,
-  "az": 147
+  "en": 148,
+  "ru": 148,
+  "az": 148
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -127,6 +127,7 @@
   "az2-pe-balance-exercises",
   "az2-pe-fair-play",
   "az2-pe-relay-races",
+  "az3-eng-present-simple-routines",
   "az3-lang-adjectives-and-comparison",
   "az3-lang-comma-in-lists",
   "az3-lang-compound-words",
