@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 133,
+ "lessons": 134,
  "lessons_by_lang": {
-  "en": 133,
-  "ru": 133,
-  "az": 133
+  "en": 134,
+  "ru": 134,
+  "az": 134
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -139,6 +139,7 @@
   "az3-lang-subject-and-predicate",
   "az3-lang-verbs-and-tense",
   "az3-lang-word-forming-and-form-changing-suffixes",
+  "az3-lang-writing-a-letter",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
