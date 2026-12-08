@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 107,
+ "lessons": 108,
  "lessons_by_lang": {
-  "en": 107,
-  "ru": 107,
-  "az": 107
+  "en": 108,
+  "ru": 108,
+  "az": 108
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -97,6 +97,7 @@
   "az2-life-my-community",
   "az2-life-our-homeland-azerbaijan",
   "az2-life-professions",
+  "az2-life-weather",
   "az2-life-what-plants-need",
   "az2-math-checking-answers-with-the-inverse-operation",
   "az2-math-column-addition",
