@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 215,
+ "lessons": 216,
  "lessons_by_lang": {
-  "en": 215,
-  "ru": 215,
-  "az": 215
+  "en": 216,
+  "ru": 216,
+  "az": 216
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -207,6 +207,7 @@
   "az4-lang-vowel-harmony",
   "az4-lang-writing-a-short-essay",
   "az4-life-rocks-and-minerals",
+  "az4-life-soil",
   "az4-math-area-of-a-rectangle",
   "az4-math-classes-and-places-up-to-millions",
   "az4-math-comparing-fractions-with-equal-denominators",
