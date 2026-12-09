@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 213,
+ "lessons": 214,
  "lessons_by_lang": {
-  "en": 213,
-  "ru": 213,
-  "az": 213
+  "en": 214,
+  "ru": 214,
+  "az": 214
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -191,6 +191,7 @@
   "az4-eng-writing-an-email-to-a-friend",
   "az4-inf-files-and-folders",
   "az4-inf-internet-safety",
+  "az4-inf-loops-in-block-programming",
   "az4-inf-typing-a-text",
   "az4-lang-adverbs",
   "az4-lang-cases-of-nouns",
