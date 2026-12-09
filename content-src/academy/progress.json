@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 171,
+ "lessons": 172,
  "lessons_by_lang": {
-  "en": 171,
-  "ru": 171,
-  "az": 171
+  "en": 172,
+  "ru": 172,
+  "az": 172
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -177,6 +177,7 @@
   "az3-math-order-of-operations",
   "az3-math-right-angles",
   "az3-math-roman-numerals-i-xx",
+  "az3-music-melody",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
