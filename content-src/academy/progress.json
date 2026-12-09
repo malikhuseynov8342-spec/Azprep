@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 152,
+ "lessons": 153,
  "lessons_by_lang": {
-  "en": 152,
-  "ru": 152,
-  "az": 152
+  "en": 153,
+  "ru": 153,
+  "az": 153
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -127,6 +127,7 @@
   "az2-pe-balance-exercises",
   "az2-pe-fair-play",
   "az2-pe-relay-races",
+  "az3-eng-describing-people",
   "az3-eng-hobbies",
   "az3-eng-prepositions-of-place",
   "az3-eng-present-simple-routines",
