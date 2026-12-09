@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 190,
+ "lessons": 191,
  "lessons_by_lang": {
-  "en": 190,
-  "ru": 190,
-  "az": 190
+  "en": 191,
+  "ru": 191,
+  "az": 191
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -196,6 +196,7 @@
   "az4-lang-verb-tenses-past-present-future",
   "az4-lang-vowel-harmony",
   "az4-lang-writing-a-short-essay",
+  "az4-math-classes-and-places-up-to-millions",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
