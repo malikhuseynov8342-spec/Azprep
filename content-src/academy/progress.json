@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 208,
+ "lessons": 209,
  "lessons_by_lang": {
-  "en": 208,
-  "ru": 208,
-  "az": 208
+  "en": 209,
+  "ru": 209,
+  "az": 209
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -187,6 +187,7 @@
   "az4-eng-irregular-verbs",
   "az4-eng-past-simple-of-regular-verbs",
   "az4-eng-reading-a-short-story",
+  "az4-eng-weather-and-seasons",
   "az4-lang-adverbs",
   "az4-lang-cases-of-nouns",
   "az4-lang-compound-sentences",
