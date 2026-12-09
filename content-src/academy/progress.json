@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 203,
+ "lessons": 204,
  "lessons_by_lang": {
-  "en": 203,
-  "ru": 203,
-  "az": 203
+  "en": 204,
+  "ru": 204,
+  "az": 204
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -203,6 +203,7 @@
   "az4-math-estimating-results",
   "az4-math-long-division",
   "az4-math-proper-fractions",
+  "az4-math-reading-simple-graphs-and-tables",
   "az4-math-rounding-large-numbers",
   "az4-math-speed-time-and-distance-problems",
   "az4-math-tenths-and-hundredths",
