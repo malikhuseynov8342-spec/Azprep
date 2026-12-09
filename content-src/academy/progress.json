@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 176,
+ "lessons": 177,
  "lessons_by_lang": {
-  "en": 176,
-  "ru": 176,
-  "az": 176
+  "en": 177,
+  "ru": 177,
+  "az": 177
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -181,6 +181,7 @@
   "az3-music-mugham-an-introduction",
   "az3-music-uzeyir-hajibeyli-for-children",
   "az3-pe-long-jump",
+  "az3-pe-mini-football-rules",
   "az3-pe-sprint-start",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
