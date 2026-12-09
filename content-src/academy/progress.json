@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 158,
+ "lessons": 159,
  "lessons_by_lang": {
-  "en": 158,
-  "ru": 158,
-  "az": 158
+  "en": 159,
+  "ru": 159,
+  "az": 159
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -151,6 +151,7 @@
   "az3-lang-writing-a-letter",
   "az3-life-land-and-water-on-earth",
   "az3-life-the-sun-earth-and-moon",
+  "az3-life-using-a-map-and-compass",
   "az3-math-area-in-squares",
   "az3-math-comparing-and-ordering-three-digit-numbers",
   "az3-math-division-as-the-inverse-of-multiplication",
