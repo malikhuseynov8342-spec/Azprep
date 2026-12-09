@@ -1947,7 +1947,7 @@ let mt;function saveMeta(){local();clearTimeout(mt);mt=setTimeout(()=>put('meta'
 const saveMat=m=>put('m-'+m.id,m);
 
 /* ---------- routing ---------- */
-const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='c927a5b1';
+const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='f9b6a6a9';
 function route(){const h=location.hash.slice(1).split('/')[0];cur.view=VIEWS.includes(h)?h:h==='materials'?'library':'home';for(const v of VIEWS)$('#v-'+v).hidden=v!==cur.view;$$('#tabs a').forEach(a=>{const on=a.dataset.v===cur.view;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});enterView();renderView()}
 function go(v){if(location.hash!=='#'+v)location.hash=v;else route();scrollTo(0,0)}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
