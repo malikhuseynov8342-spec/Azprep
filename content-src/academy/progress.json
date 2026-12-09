@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 161,
+ "lessons": 162,
  "lessons_by_lang": {
-  "en": 161,
-  "ru": 161,
-  "az": 161
+  "en": 162,
+  "ru": 162,
+  "az": 162
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -151,6 +151,7 @@
   "az3-lang-writing-a-letter",
   "az3-life-land-and-water-on-earth",
   "az3-life-light-and-shadow",
+  "az3-life-saving-energy",
   "az3-life-solids-liquids-and-gases",
   "az3-life-the-sun-earth-and-moon",
   "az3-life-using-a-map-and-compass",
