@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 210,
+ "lessons": 211,
  "lessons_by_lang": {
-  "en": 210,
-  "ru": 210,
-  "az": 210
+  "en": 211,
+  "ru": 211,
+  "az": 211
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -189,6 +189,7 @@
   "az4-eng-reading-a-short-story",
   "az4-eng-weather-and-seasons",
   "az4-eng-writing-an-email-to-a-friend",
+  "az4-inf-files-and-folders",
   "az4-lang-adverbs",
   "az4-lang-cases-of-nouns",
   "az4-lang-compound-sentences",
