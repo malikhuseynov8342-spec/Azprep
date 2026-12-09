@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 185,
+ "lessons": 186,
  "lessons_by_lang": {
-  "en": 185,
-  "ru": 185,
-  "az": 185
+  "en": 186,
+  "ru": 186,
+  "az": 186
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -185,6 +185,7 @@
   "az3-pe-sprint-start",
   "az4-lang-adverbs",
   "az4-lang-cases-of-nouns",
+  "az4-lang-direct-speech",
   "az4-lang-personal-pronouns",
   "az4-lang-secondary-parts-of-the-sentence",
   "az4-lang-spelling-of-borrowed-words",
