@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 197,
+ "lessons": 198,
  "lessons_by_lang": {
-  "en": 197,
-  "ru": 197,
-  "az": 197
+  "en": 198,
+  "ru": 198,
+  "az": 198
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -200,6 +200,7 @@
   "az4-math-comparing-multi-digit-numbers",
   "az4-math-estimating-results",
   "az4-math-long-division",
+  "az4-math-proper-fractions",
   "az4-math-rounding-large-numbers",
   "az4-math-speed-time-and-distance-problems",
   "az4-math-written-multiplication-by-a-two-digit-number",
