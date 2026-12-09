@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 217,
+ "lessons": 218,
  "lessons_by_lang": {
-  "en": 217,
-  "ru": 217,
-  "az": 217
+  "en": 218,
+  "ru": 218,
+  "az": 218
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -208,6 +208,7 @@
   "az4-lang-writing-a-short-essay",
   "az4-life-natural-resources-of-azerbaijan",
   "az4-life-rocks-and-minerals",
+  "az4-life-skeleton-and-muscles",
   "az4-life-soil",
   "az4-math-area-of-a-rectangle",
   "az4-math-classes-and-places-up-to-millions",
