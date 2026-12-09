@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 188,
+ "lessons": 189,
  "lessons_by_lang": {
-  "en": 188,
-  "ru": 188,
-  "az": 188
+  "en": 189,
+  "ru": 189,
+  "az": 189
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -191,6 +191,7 @@
   "az4-lang-secondary-parts-of-the-sentence",
   "az4-lang-spelling-of-borrowed-words",
   "az4-lang-stress-in-words",
+  "az4-lang-summarising-a-text",
   "az4-lang-verb-tenses-past-present-future",
   "az4-lang-vowel-harmony",
   "az4-lang-writing-a-short-essay",
