@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 165,
+ "lessons": 166,
  "lessons_by_lang": {
-  "en": 165,
-  "ru": 165,
-  "az": 165
+  "en": 166,
+  "ru": 166,
+  "az": 166
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -154,6 +154,7 @@
   "az3-life-land-and-water-on-earth",
   "az3-life-life-cycle-of-a-plant",
   "az3-life-light-and-shadow",
+  "az3-life-rights-and-duties-of-children",
   "az3-life-saving-energy",
   "az3-life-solids-liquids-and-gases",
   "az3-life-the-sun-earth-and-moon",
