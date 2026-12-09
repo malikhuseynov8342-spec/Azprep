@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 228,
+ "lessons": 229,
  "lessons_by_lang": {
-  "en": 228,
-  "ru": 228,
-  "az": 228
+  "en": 229,
+  "ru": 229,
+  "az": 229
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -183,6 +183,7 @@
   "az3-pe-long-jump",
   "az3-pe-mini-football-rules",
   "az3-pe-sprint-start",
+  "az4-art-miniature-painting-of-azerbaijan",
   "az4-art-perspective-near-and-far",
   "az4-art-portrait-basics",
   "az4-eng-comparatives",
