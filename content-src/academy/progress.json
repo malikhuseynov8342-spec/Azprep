@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 155,
+ "lessons": 156,
  "lessons_by_lang": {
-  "en": 155,
-  "ru": 155,
-  "az": 155
+  "en": 156,
+  "ru": 156,
+  "az": 156
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -133,6 +133,7 @@
   "az3-eng-present-simple-routines",
   "az3-eng-telling-the-time-in-english",
   "az3-eng-there-is-there-are",
+  "az3-inf-drawing-in-a-graphics-editor",
   "az3-inf-step-by-step-instructions",
   "az3-inf-what-is-information",
   "az3-lang-adjectives-and-comparison",
