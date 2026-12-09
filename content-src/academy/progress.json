@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 230,
+ "lessons": 231,
  "lessons_by_lang": {
-  "en": 230,
-  "ru": 230,
-  "az": 230
+  "en": 231,
+  "ru": 231,
+  "az": 231
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -235,6 +235,7 @@
   "az4-math-types-of-angles",
   "az4-math-volume-of-a-cuboid-with-cubes",
   "az4-math-written-multiplication-by-a-two-digit-number",
+  "az4-music-opera-the-story-of-leyli-and-majnun",
   "az4-music-song-and-dance",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
