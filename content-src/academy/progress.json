@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 163,
+ "lessons": 164,
  "lessons_by_lang": {
-  "en": 163,
-  "ru": 163,
-  "az": 163
+  "en": 164,
+  "ru": 164,
+  "az": 164
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -149,6 +149,7 @@
   "az3-lang-verbs-and-tense",
   "az3-lang-word-forming-and-form-changing-suffixes",
   "az3-lang-writing-a-letter",
+  "az3-life-food-chains",
   "az3-life-land-and-water-on-earth",
   "az3-life-life-cycle-of-a-plant",
   "az3-life-light-and-shadow",
