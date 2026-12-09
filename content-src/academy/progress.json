@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 170,
+ "lessons": 171,
  "lessons_by_lang": {
-  "en": 170,
-  "ru": 170,
-  "az": 170
+  "en": 171,
+  "ru": 171,
+  "az": 171
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -127,6 +127,7 @@
   "az2-pe-balance-exercises",
   "az2-pe-fair-play",
   "az2-pe-relay-races",
+  "az3-art-carpet-patterns-of-azerbaijan",
   "az3-art-landscape",
   "az3-art-still-life",
   "az3-eng-describing-people",
