@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 224,
+ "lessons": 225,
  "lessons_by_lang": {
-  "en": 224,
-  "ru": 224,
-  "az": 224
+  "en": 225,
+  "ru": 225,
+  "az": 225
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -207,6 +207,7 @@
   "az4-lang-vowel-harmony",
   "az4-lang-writing-a-short-essay",
   "az4-life-ancient-people-of-our-land",
+  "az4-life-famous-people-of-azerbaijan",
   "az4-life-heart-and-blood",
   "az4-life-magnets",
   "az4-life-natural-resources-of-azerbaijan",
