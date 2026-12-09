@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 226,
+ "lessons": 227,
  "lessons_by_lang": {
-  "en": 226,
-  "ru": 226,
-  "az": 226
+  "en": 227,
+  "ru": 227,
+  "az": 227
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -183,6 +183,7 @@
   "az3-pe-long-jump",
   "az3-pe-mini-football-rules",
   "az3-pe-sprint-start",
+  "az4-art-portrait-basics",
   "az4-eng-comparatives",
   "az4-eng-irregular-verbs",
   "az4-eng-past-simple-of-regular-verbs",
