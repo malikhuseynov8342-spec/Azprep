@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 182,
+ "lessons": 183,
  "lessons_by_lang": {
-  "en": 182,
-  "ru": 182,
-  "az": 182
+  "en": 183,
+  "ru": 183,
+  "az": 183
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -187,6 +187,7 @@
   "az4-lang-personal-pronouns",
   "az4-lang-spelling-of-borrowed-words",
   "az4-lang-stress-in-words",
+  "az4-lang-verb-tenses-past-present-future",
   "az4-lang-vowel-harmony",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
