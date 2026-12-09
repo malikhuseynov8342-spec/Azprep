@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 221,
+ "lessons": 222,
  "lessons_by_lang": {
-  "en": 221,
-  "ru": 221,
-  "az": 221
+  "en": 222,
+  "ru": 222,
+  "az": 222
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -211,6 +211,7 @@
   "az4-life-push-and-pull",
   "az4-life-rocks-and-minerals",
   "az4-life-senses",
+  "az4-life-simple-machines",
   "az4-life-skeleton-and-muscles",
   "az4-life-soil",
   "az4-math-area-of-a-rectangle",
