@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 179,
+ "lessons": 180,
  "lessons_by_lang": {
-  "en": 179,
-  "ru": 179,
-  "az": 179
+  "en": 180,
+  "ru": 180,
+  "az": 180
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -183,6 +183,7 @@
   "az3-pe-long-jump",
   "az3-pe-mini-football-rules",
   "az3-pe-sprint-start",
+  "az4-lang-spelling-of-borrowed-words",
   "az4-lang-stress-in-words",
   "az4-lang-vowel-harmony",
   "az8-math-the-quadratic-formula-and-discriminant",
