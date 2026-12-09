@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 192,
+ "lessons": 193,
  "lessons_by_lang": {
-  "en": 192,
-  "ru": 192,
-  "az": 192
+  "en": 193,
+  "ru": 193,
+  "az": 193
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -197,6 +197,7 @@
   "az4-lang-vowel-harmony",
   "az4-lang-writing-a-short-essay",
   "az4-math-classes-and-places-up-to-millions",
+  "az4-math-comparing-multi-digit-numbers",
   "az4-math-rounding-large-numbers",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
