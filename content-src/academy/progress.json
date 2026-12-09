@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 199,
+ "lessons": 200,
  "lessons_by_lang": {
-  "en": 199,
-  "ru": 199,
-  "az": 199
+  "en": 200,
+  "ru": 200,
+  "az": 200
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -204,6 +204,7 @@
   "az4-math-proper-fractions",
   "az4-math-rounding-large-numbers",
   "az4-math-speed-time-and-distance-problems",
+  "az4-math-tenths-and-hundredths",
   "az4-math-written-multiplication-by-a-two-digit-number",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
