@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 225,
+ "lessons": 226,
  "lessons_by_lang": {
-  "en": 225,
-  "ru": 225,
-  "az": 225
+  "en": 226,
+  "ru": 226,
+  "az": 226
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -210,6 +210,7 @@
   "az4-life-famous-people-of-azerbaijan",
   "az4-life-heart-and-blood",
   "az4-life-magnets",
+  "az4-life-money-and-saving",
   "az4-life-natural-resources-of-azerbaijan",
   "az4-life-push-and-pull",
   "az4-life-rocks-and-minerals",
