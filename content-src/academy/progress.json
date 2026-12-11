@@ -5,9 +5,9 @@
  "majors": 99,
  "lessons": 252,
  "lessons_by_lang": {
-  "en": 252,
-  "ru": 252,
-  "az": 252
+  "en": 253,
+  "ru": 253,
+  "az": 253
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -254,6 +254,7 @@
   "az5-lang-styles-of-speech",
   "az5-lang-synonyms-antonyms-homonyms",
   "az5-lang-using-dictionaries",
+  "az5-lit-children-s-poetry-of-abbas-sahhat",
   "az5-lit-folk-tales",
   "az5-lit-legends",
   "az5-lit-proverbs-and-sayings",
