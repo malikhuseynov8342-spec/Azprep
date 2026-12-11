@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 243,
+ "lessons": 244,
  "lessons_by_lang": {
-  "en": 243,
-  "ru": 243,
-  "az": 243
+  "en": 244,
+  "ru": 244,
+  "az": 244
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -246,6 +246,7 @@
   "az5-lang-dialogue-and-monologue",
   "az5-lang-native-and-borrowed-words",
   "az5-lang-oral-and-written-speech",
+  "az5-lang-phraseological-units",
   "az5-lang-sound-changes-in-words",
   "az5-lang-styles-of-speech",
   "az5-lang-synonyms-antonyms-homonyms",
