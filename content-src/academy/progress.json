@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 234,
+ "lessons": 235,
  "lessons_by_lang": {
-  "en": 234,
-  "ru": 234,
-  "az": 234
+  "en": 235,
+  "ru": 235,
+  "az": 235
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -238,6 +238,7 @@
   "az4-music-opera-the-story-of-leyli-and-majnun",
   "az4-music-orchestra-instruments",
   "az4-music-song-and-dance",
+  "az4-pe-basketball-basics",
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
   "az8-math-the-quadratic-formula-and-discriminant",
