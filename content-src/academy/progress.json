@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 253,
+ "lessons": 254,
  "lessons_by_lang": {
-  "en": 253,
-  "ru": 253,
-  "az": 253
+  "en": 254,
+  "ru": 254,
+  "az": 254
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -259,6 +259,7 @@
   "az5-lit-legends",
   "az5-lit-proverbs-and-sayings",
   "az5-lit-riddles-and-bayatis",
+  "az5-lit-stories-about-nature",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
