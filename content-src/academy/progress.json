@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 264,
+ "lessons": 265,
  "lessons_by_lang": {
-  "en": 264,
-  "ru": 264,
-  "az": 264
+  "en": 265,
+  "ru": 265,
+  "az": 265
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -266,6 +266,7 @@
   "az5-lit-theme-and-main-idea",
   "az5-math-decimal-number-system",
   "az5-math-divisibility-rules-for-2-3-5-9-10",
+  "az5-math-greatest-common-divisor",
   "az5-math-order-of-operations-with-powers",
   "az5-math-powers-with-natural-exponent",
   "az5-math-prime-and-composite-numbers",
