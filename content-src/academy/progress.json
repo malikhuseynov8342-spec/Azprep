@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 238,
+ "lessons": 239,
  "lessons_by_lang": {
-  "en": 238,
-  "ru": 238,
-  "az": 238
+  "en": 239,
+  "ru": 239,
+  "az": 239
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -241,6 +241,7 @@
   "az4-pe-basketball-basics",
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
+  "az5-lang-classification-of-vowels",
   "az5-lang-dialogue-and-monologue",
   "az5-lang-oral-and-written-speech",
   "az5-lang-styles-of-speech",
