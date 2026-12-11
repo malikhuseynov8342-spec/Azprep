@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 240,
+ "lessons": 241,
  "lessons_by_lang": {
-  "en": 240,
-  "ru": 240,
-  "az": 240
+  "en": 241,
+  "ru": 241,
+  "az": 241
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -245,6 +245,7 @@
   "az5-lang-classification-of-vowels",
   "az5-lang-dialogue-and-monologue",
   "az5-lang-oral-and-written-speech",
+  "az5-lang-sound-changes-in-words",
   "az5-lang-styles-of-speech",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
