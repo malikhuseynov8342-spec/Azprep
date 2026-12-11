@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 257,
+ "lessons": 258,
  "lessons_by_lang": {
-  "en": 257,
-  "ru": 257,
-  "az": 257
+  "en": 258,
+  "ru": 258,
+  "az": 258
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -256,6 +256,7 @@
   "az5-lang-using-dictionaries",
   "az5-lit-characters-and-their-actions",
   "az5-lit-childrens-poetry-of-abbas-sahhat",
+  "az5-lit-expressive-reading",
   "az5-lit-fables",
   "az5-lit-folk-tales",
   "az5-lit-legends",
