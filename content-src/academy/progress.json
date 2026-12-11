@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 247,
+ "lessons": 248,
  "lessons_by_lang": {
-  "en": 247,
-  "ru": 247,
-  "az": 247
+  "en": 248,
+  "ru": 248,
+  "az": 248
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -243,6 +243,7 @@
   "az4-pe-warming-up",
   "az5-lang-classification-of-consonants",
   "az5-lang-classification-of-vowels",
+  "az5-lang-compound-words-and-their-spelling",
   "az5-lang-derived-words",
   "az5-lang-dialogue-and-monologue",
   "az5-lang-native-and-borrowed-words",
