@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 267,
+ "lessons": 268,
  "lessons_by_lang": {
-  "en": 267,
-  "ru": 267,
-  "az": 267
+  "en": 268,
+  "ru": 268,
+  "az": 268
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -264,6 +264,7 @@
   "az5-lit-riddles-and-bayatis",
   "az5-lit-stories-about-nature",
   "az5-lit-theme-and-main-idea",
+  "az5-math-adding-and-subtracting-fractions",
   "az5-math-decimal-number-system",
   "az5-math-divisibility-rules-for-2-3-5-9-10",
   "az5-math-equivalent-fractions-and-simplifying",
