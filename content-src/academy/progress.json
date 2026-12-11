@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 236,
+ "lessons": 237,
  "lessons_by_lang": {
-  "en": 236,
-  "ru": 236,
-  "az": 236
+  "en": 237,
+  "ru": 237,
+  "az": 237
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -242,6 +242,7 @@
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
   "az5-lang-oral-and-written-speech",
+  "az5-lang-styles-of-speech",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
