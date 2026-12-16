@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 284,
+ "lessons": 285,
  "lessons_by_lang": {
-  "en": 284,
-  "ru": 284,
-  "az": 284
+  "en": 285,
+  "ru": 285,
+  "az": 285
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -255,6 +255,7 @@
   "az5-lang-synonyms-antonyms-homonyms",
   "az5-lang-using-dictionaries",
   "az5-life-balanced-nutrition",
+  "az5-life-earthquakes-and-fire-safety",
   "az5-life-first-aid-basics",
   "az5-life-harmful-habits-and-how-to-avoid-them",
   "az5-life-managing-time",
