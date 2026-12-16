@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 292,
+ "lessons": 293,
  "lessons_by_lang": {
-  "en": 292,
-  "ru": 292,
-  "az": 292
+  "en": 293,
+  "ru": 293,
+  "az": 293
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -242,6 +242,7 @@
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
   "az5-azhist-azykh-and-taghlar-caves",
+  "az5-azhist-babek-and-the-khurramite-movement",
   "az5-azhist-counting-time-in-history",
   "az5-azhist-first-states-on-our-land",
   "az5-azhist-gobustan-rock-art",
