@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 270,
+ "lessons": 271,
  "lessons_by_lang": {
-  "en": 270,
-  "ru": 270,
-  "az": 270
+  "en": 271,
+  "ru": 271,
+  "az": 271
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -276,6 +276,7 @@
   "az5-math-powers-with-natural-exponent",
   "az5-math-prime-and-composite-numbers",
   "az5-math-properties-of-addition-and-multiplication",
+  "az5-math-reading-and-writing-decimals",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
