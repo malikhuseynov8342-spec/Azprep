@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 285,
+ "lessons": 286,
  "lessons_by_lang": {
-  "en": 285,
-  "ru": 285,
-  "az": 285
+  "en": 286,
+  "ru": 286,
+  "az": 286
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -260,6 +260,7 @@
   "az5-life-harmful-habits-and-how-to-avoid-them",
   "az5-life-managing-time",
   "az5-life-physical-activity",
+  "az5-life-safe-internet-behaviour",
   "az5-life-setting-goals",
   "az5-life-solving-conflicts-peacefully",
   "az5-lit-characters-and-their-actions",
