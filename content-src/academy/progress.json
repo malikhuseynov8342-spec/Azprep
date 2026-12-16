@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 273,
+ "lessons": 274,
  "lessons_by_lang": {
-  "en": 273,
-  "ru": 273,
-  "az": 273
+  "en": 274,
+  "ru": 274,
+  "az": 274
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -270,6 +270,7 @@
   "az5-math-equivalent-fractions-and-simplifying",
   "az5-math-greatest-common-divisor",
   "az5-math-least-common-multiple",
+  "az5-math-measuring-angles-with-a-protractor",
   "az5-math-mixed-numbers",
   "az5-math-multiplying-fractions",
   "az5-math-operations-with-decimals",
