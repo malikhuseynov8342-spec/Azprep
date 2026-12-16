@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 295,
+ "lessons": 296,
  "lessons_by_lang": {
-  "en": 295,
-  "ru": 295,
-  "az": 295
+  "en": 296,
+  "ru": 296,
+  "az": 296
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -250,6 +250,7 @@
   "az5-azhist-historical-sources",
   "az5-azhist-shah-ismail-khatai",
   "az5-azhist-what-history-studies",
+  "az5-eng-present-simple-and-present-continuous",
   "az5-lang-classification-of-consonants",
   "az5-lang-classification-of-vowels",
   "az5-lang-compound-words-and-their-spelling",
