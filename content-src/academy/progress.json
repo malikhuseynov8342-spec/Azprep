@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 288,
+ "lessons": 289,
  "lessons_by_lang": {
-  "en": 288,
-  "ru": 288,
-  "az": 288
+  "en": 289,
+  "ru": 289,
+  "az": 289
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -241,6 +241,7 @@
   "az4-pe-basketball-basics",
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
+  "az5-azhist-counting-time-in-history",
   "az5-azhist-historical-sources",
   "az5-azhist-what-history-studies",
   "az5-lang-classification-of-consonants",
