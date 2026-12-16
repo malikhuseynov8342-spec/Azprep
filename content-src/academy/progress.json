@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 272,
+ "lessons": 273,
  "lessons_by_lang": {
-  "en": 272,
-  "ru": 272,
-  "az": 272
+  "en": 273,
+  "ru": 273,
+  "az": 273
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -274,6 +274,7 @@
   "az5-math-multiplying-fractions",
   "az5-math-operations-with-decimals",
   "az5-math-order-of-operations-with-powers",
+  "az5-math-percent-as-hundredths",
   "az5-math-powers-with-natural-exponent",
   "az5-math-prime-and-composite-numbers",
   "az5-math-properties-of-addition-and-multiplication",
