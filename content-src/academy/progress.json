@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 299,
+ "lessons": 300,
  "lessons_by_lang": {
-  "en": 299,
-  "ru": 299,
-  "az": 299
+  "en": 300,
+  "ru": 300,
+  "az": 300
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -252,6 +252,7 @@
   "az5-azhist-what-history-studies",
   "az5-eng-countable-and-uncountable-nouns",
   "az5-eng-describing-my-town",
+  "az5-eng-going-to-for-plans",
   "az5-eng-past-simple-in-stories",
   "az5-eng-present-simple-and-present-continuous",
   "az5-lang-classification-of-consonants",
