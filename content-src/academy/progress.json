@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 294,
+ "lessons": 295,
  "lessons_by_lang": {
-  "en": 294,
-  "ru": 294,
-  "az": 294
+  "en": 295,
+  "ru": 295,
+  "az": 295
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -246,6 +246,7 @@
   "az5-azhist-counting-time-in-history",
   "az5-azhist-first-states-on-our-land",
   "az5-azhist-gobustan-rock-art",
+  "az5-azhist-heydar-aliyev-and-modern-statehood",
   "az5-azhist-historical-sources",
   "az5-azhist-shah-ismail-khatai",
   "az5-azhist-what-history-studies",
