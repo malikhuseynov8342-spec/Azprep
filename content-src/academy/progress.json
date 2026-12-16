@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 269,
+ "lessons": 270,
  "lessons_by_lang": {
-  "en": 269,
-  "ru": 269,
-  "az": 269
+  "en": 270,
+  "ru": 270,
+  "az": 270
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -271,6 +271,7 @@
   "az5-math-greatest-common-divisor",
   "az5-math-least-common-multiple",
   "az5-math-mixed-numbers",
+  "az5-math-multiplying-fractions",
   "az5-math-order-of-operations-with-powers",
   "az5-math-powers-with-natural-exponent",
   "az5-math-prime-and-composite-numbers",
