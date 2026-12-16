@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 278,
+ "lessons": 279,
  "lessons_by_lang": {
-  "en": 278,
-  "ru": 278,
-  "az": 278
+  "en": 279,
+  "ru": 279,
+  "az": 279
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -255,6 +255,7 @@
   "az5-lang-synonyms-antonyms-homonyms",
   "az5-lang-using-dictionaries",
   "az5-life-balanced-nutrition",
+  "az5-life-physical-activity",
   "az5-lit-characters-and-their-actions",
   "az5-lit-childrens-poetry-of-abbas-sahhat",
   "az5-lit-expressive-reading",
