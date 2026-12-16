@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 301,
+ "lessons": 302,
  "lessons_by_lang": {
-  "en": 301,
-  "ru": 301,
-  "az": 301
+  "en": 302,
+  "ru": 302,
+  "az": 302
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -256,6 +256,7 @@
   "az5-eng-past-simple-in-stories",
   "az5-eng-present-simple-and-present-continuous",
   "az5-eng-writing-a-short-biography",
+  "az5-inf-units-of-information-bit-and-byte",
   "az5-lang-classification-of-consonants",
   "az5-lang-classification-of-vowels",
   "az5-lang-compound-words-and-their-spelling",
