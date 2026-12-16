@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 293,
+ "lessons": 294,
  "lessons_by_lang": {
-  "en": 293,
-  "ru": 293,
-  "az": 293
+  "en": 294,
+  "ru": 294,
+  "az": 294
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -247,6 +247,7 @@
   "az5-azhist-first-states-on-our-land",
   "az5-azhist-gobustan-rock-art",
   "az5-azhist-historical-sources",
+  "az5-azhist-shah-ismail-khatai",
   "az5-azhist-what-history-studies",
   "az5-lang-classification-of-consonants",
   "az5-lang-classification-of-vowels",
