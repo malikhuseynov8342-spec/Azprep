@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 313,
+ "lessons": 314,
  "lessons_by_lang": {
-  "en": 313,
-  "ru": 313,
-  "az": 313
+  "en": 314,
+  "ru": 314,
+  "az": 314
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -316,6 +316,7 @@
   "az5-math-volume-of-a-cuboid",
   "az5-music-ashiq-art",
   "az5-music-folk-song-genres",
+  "az5-music-mugham-modes",
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
   "az5-tech-simple-project-from-idea-to-product",
