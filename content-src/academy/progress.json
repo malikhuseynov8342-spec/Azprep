@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 330,
+ "lessons": 331,
  "lessons_by_lang": {
-  "en": 330,
-  "ru": 330,
-  "az": 330
+  "en": 331,
+  "ru": 331,
+  "az": 331
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -335,6 +335,7 @@
   "az6-lang-writing-a-description-of-a-place",
   "az6-lit-heroes-of-dede-korkut",
   "az6-lit-koroglu-epic",
+  "az6-lit-nizami-ganjavi-life-and-legacy",
   "az6-lit-the-book-of-dede-korkut-introduction",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
