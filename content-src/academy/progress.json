@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 320,
+ "lessons": 322,
  "lessons_by_lang": {
-  "en": 320,
-  "ru": 320,
-  "az": 320
+  "en": 322,
+  "ru": 322,
+  "az": 322
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -323,9 +323,11 @@
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
   "az5-tech-simple-project-from-idea-to-product",
+  "az6-lang-cardinal-and-ordinal-numerals",
   "az6-lang-degrees-of-adjectives",
   "az6-lang-grammatical-features-of-nouns",
   "az6-lang-possessive-forms",
+  "az6-lang-spelling-of-adjective-suffixes",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
