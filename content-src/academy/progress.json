@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 307,
+ "lessons": 308,
  "lessons_by_lang": {
-  "en": 307,
-  "ru": 307,
-  "az": 307
+  "en": 308,
+  "ru": 308,
+  "az": 308
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -313,6 +313,7 @@
   "az5-math-volume-of-a-cuboid",
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
+  "az5-tech-simple-project-from-idea-to-product",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
