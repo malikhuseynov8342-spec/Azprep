@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 343,
+ "lessons": 344,
  "lessons_by_lang": {
-  "en": 343,
-  "ru": 343,
-  "az": 343
+  "en": 344,
+  "ru": 344,
+  "az": 344
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -349,6 +349,7 @@
   "az6-math-positive-and-negative-numbers",
   "az6-math-proportion-and-its-main-property",
   "az6-math-ratio",
+  "az6-math-scale-on-maps",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
