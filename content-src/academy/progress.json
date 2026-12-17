@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 303,
+ "lessons": 304,
  "lessons_by_lang": {
-  "en": 303,
-  "ru": 303,
-  "az": 303
+  "en": 304,
+  "ru": 304,
+  "az": 304
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -258,6 +258,7 @@
   "az5-eng-writing-a-short-biography",
   "az5-inf-hardware-and-software",
   "az5-inf-units-of-information-bit-and-byte",
+  "az5-inf-word-processing-basics",
   "az5-lang-classification-of-consonants",
   "az5-lang-classification-of-vowels",
   "az5-lang-compound-words-and-their-spelling",
