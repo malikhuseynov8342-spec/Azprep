@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 333,
+ "lessons": 334,
  "lessons_by_lang": {
-  "en": 333,
-  "ru": 333,
-  "az": 333
+  "en": 334,
+  "ru": 334,
+  "az": 334
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -338,6 +338,7 @@
   "az6-lit-nizami-ganjavi-life-and-legacy",
   "az6-lit-parables-from-makhzan-al-asrar",
   "az6-lit-rhyme-and-metre",
+  "az6-lit-short-story-and-its-features",
   "az6-lit-the-book-of-dede-korkut-introduction",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
