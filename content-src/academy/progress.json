@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 326,
+ "lessons": 327,
  "lessons_by_lang": {
-  "en": 326,
-  "ru": 326,
-  "az": 326
+  "en": 327,
+  "ru": 327,
+  "az": 327
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -332,6 +332,7 @@
   "az6-lang-spelling-of-adjective-suffixes",
   "az6-lang-text-structure-introduction-body-conclusion",
   "az6-lang-types-of-pronouns",
+  "az6-lang-writing-a-description-of-a-place",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
