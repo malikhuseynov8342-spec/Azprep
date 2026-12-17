@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 309,
+ "lessons": 310,
  "lessons_by_lang": {
-  "en": 309,
-  "ru": 309,
-  "az": 309
+  "en": 310,
+  "ru": 310,
+  "az": 310
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -242,6 +242,7 @@
   "az4-pe-endurance-running",
   "az4-pe-warming-up",
   "az5-art-colour-theory",
+  "az5-art-decorative-arts-of-azerbaijan",
   "az5-azhist-azykh-and-taghlar-caves",
   "az5-azhist-babek-and-the-khurramite-movement",
   "az5-azhist-counting-time-in-history",
