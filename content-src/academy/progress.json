@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 311,
+ "lessons": 312,
  "lessons_by_lang": {
-  "en": 311,
-  "ru": 311,
-  "az": 311
+  "en": 312,
+  "ru": 312,
+  "az": 312
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -314,6 +314,7 @@
   "az5-math-reading-and-writing-decimals",
   "az5-math-triangles-and-their-types",
   "az5-math-volume-of-a-cuboid",
+  "az5-music-folk-song-genres",
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
   "az5-tech-simple-project-from-idea-to-product",
