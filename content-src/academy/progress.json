@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 316,
+ "lessons": 317,
  "lessons_by_lang": {
-  "en": 316,
-  "ru": 316,
-  "az": 316
+  "en": 317,
+  "ru": 317,
+  "az": 317
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -318,6 +318,7 @@
   "az5-music-folk-song-genres",
   "az5-music-mugham-modes",
   "az5-pe-gymnastics-rolls-and-balance",
+  "az5-pe-measuring-your-heart-rate",
   "az5-pe-volleyball-basics",
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
