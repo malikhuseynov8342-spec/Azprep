@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 335,
+ "lessons": 336,
  "lessons_by_lang": {
-  "en": 335,
-  "ru": 335,
-  "az": 335
+  "en": 336,
+  "ru": 336,
+  "az": 336
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -341,6 +341,7 @@
   "az6-lit-short-story-and-its-features",
   "az6-lit-the-book-of-dede-korkut-introduction",
   "az6-lit-theme-of-childhood",
+  "az6-lit-writing-a-review-of-a-book",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
