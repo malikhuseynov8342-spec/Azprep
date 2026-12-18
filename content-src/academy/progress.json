@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 377,
+ "lessons": 378,
  "lessons_by_lang": {
-  "en": 377,
-  "ru": 377,
-  "az": 377
+  "en": 378,
+  "ru": 378,
+  "az": 378
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -335,6 +335,7 @@
   "az6-bio-the-microscope",
   "az6-geog-latitude-and-longitude",
   "az6-geog-rotation-and-orbit",
+  "az6-geog-scale-and-legend",
   "az6-geog-shape-and-size-of-the-earth",
   "az6-lang-cardinal-and-ordinal-numerals",
   "az6-lang-degrees-of-adjectives",
