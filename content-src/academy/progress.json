@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 360,
+ "lessons": 361,
  "lessons_by_lang": {
-  "en": 360,
-  "ru": 360,
-  "az": 360
+  "en": 361,
+  "ru": 361,
+  "az": 361
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -362,6 +362,7 @@
   "az6-math-word-problems-with-equations",
   "az6-phys-density",
   "az6-phys-measurement-and-error",
+  "az6-phys-mechanical-motion",
   "az6-phys-molecules-and-diffusion",
   "az6-phys-physical-quantities-and-units",
   "az6-phys-states-of-matter",
