@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 372,
+ "lessons": 373,
  "lessons_by_lang": {
-  "en": 372,
-  "ru": 372,
-  "az": 372
+  "en": 373,
+  "ru": 373,
+  "az": 373
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -327,6 +327,7 @@
   "az6-bio-bacteria",
   "az6-bio-characteristics-of-living-things",
   "az6-bio-fungi",
+  "az6-bio-photosynthesis-introduction",
   "az6-bio-plants",
   "az6-bio-root-stem-and-leaf",
   "az6-bio-the-cell-first-look",
