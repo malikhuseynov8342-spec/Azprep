@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 345,
+ "lessons": 346,
  "lessons_by_lang": {
-  "en": 345,
-  "ru": 345,
-  "az": 345
+  "en": 346,
+  "ru": 346,
+  "az": 346
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -345,6 +345,7 @@
   "az6-math-absolute-value",
   "az6-math-coordinate-line",
   "az6-math-direct-and-inverse-proportionality",
+  "az6-math-finding-a-number-from-its-percentage",
   "az6-math-finding-a-percentage-of-a-number",
   "az6-math-operations-with-integers",
   "az6-math-positive-and-negative-numbers",
