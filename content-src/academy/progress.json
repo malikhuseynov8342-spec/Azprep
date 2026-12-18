@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 371,
+ "lessons": 372,
  "lessons_by_lang": {
-  "en": 371,
-  "ru": 371,
-  "az": 371
+  "en": 372,
+  "ru": 372,
+  "az": 372
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -328,6 +328,7 @@
   "az6-bio-characteristics-of-living-things",
   "az6-bio-fungi",
   "az6-bio-plants",
+  "az6-bio-root-stem-and-leaf",
   "az6-bio-the-cell-first-look",
   "az6-bio-the-microscope",
   "az6-lang-cardinal-and-ordinal-numerals",
