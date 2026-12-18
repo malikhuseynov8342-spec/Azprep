@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 353,
+ "lessons": 354,
  "lessons_by_lang": {
-  "en": 353,
-  "ru": 353,
-  "az": 353
+  "en": 354,
+  "ru": 354,
+  "az": 354
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -346,6 +346,7 @@
   "az6-math-area-of-a-circle",
   "az6-math-circle-and-circumference",
   "az6-math-coordinate-line",
+  "az6-math-coordinate-plane",
   "az6-math-direct-and-inverse-proportionality",
   "az6-math-expressions-with-letters",
   "az6-math-finding-a-number-from-its-percentage",
