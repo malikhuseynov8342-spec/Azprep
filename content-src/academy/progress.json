@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 352,
+ "lessons": 353,
  "lessons_by_lang": {
-  "en": 352,
-  "ru": 352,
-  "az": 352
+  "en": 353,
+  "ru": 353,
+  "az": 353
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -357,6 +357,7 @@
   "az6-math-ratio",
   "az6-math-scale-on-maps",
   "az6-math-solving-linear-equations",
+  "az6-math-symmetry",
   "az6-math-word-problems-with-equations",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
