@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 356,
+ "lessons": 357,
  "lessons_by_lang": {
-  "en": 356,
-  "ru": 356,
-  "az": 356
+  "en": 357,
+  "ru": 357,
+  "az": 357
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -360,6 +360,7 @@
   "az6-math-solving-linear-equations",
   "az6-math-symmetry",
   "az6-math-word-problems-with-equations",
+  "az6-phys-measurement-and-error",
   "az6-phys-physical-quantities-and-units",
   "az6-phys-what-physics-studies",
   "az8-math-the-quadratic-formula-and-discriminant",
