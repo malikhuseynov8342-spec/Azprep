@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 402,
+ "lessons": 403,
  "lessons_by_lang": {
-  "en": 402,
-  "ru": 402,
-  "az": 402
+  "en": 403,
+  "ru": 403,
+  "az": 403
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -339,6 +339,7 @@
   "az6-bio-root-stem-and-leaf",
   "az6-bio-the-cell-first-look",
   "az6-bio-the-microscope",
+  "az6-eng-giving-opinions-politely",
   "az6-eng-narrating-an-event",
   "az6-eng-past-continuous",
   "az6-eng-present-perfect",
