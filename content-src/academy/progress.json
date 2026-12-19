@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 388,
+ "lessons": 389,
  "lessons_by_lang": {
-  "en": 388,
-  "ru": 388,
-  "az": 388
+  "en": 389,
+  "ru": 389,
+  "az": 389
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -327,6 +327,7 @@
   "az6-azhist-atropatena",
   "az6-azhist-caucasian-albania",
   "az6-azhist-manna",
+  "az6-azhist-spread-of-islam",
   "az6-bio-animals",
   "az6-bio-bacteria",
   "az6-bio-characteristics-of-living-things",
