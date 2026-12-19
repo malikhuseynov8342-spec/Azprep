@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 407,
+ "lessons": 408,
  "lessons_by_lang": {
-  "en": 407,
-  "ru": 407,
-  "az": 407
+  "en": 408,
+  "ru": 408,
+  "az": 408
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -413,6 +413,7 @@
   "az6-phys-speed",
   "az6-phys-states-of-matter",
   "az6-phys-what-physics-studies",
+  "az6-tech-wood-processing-basics",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
