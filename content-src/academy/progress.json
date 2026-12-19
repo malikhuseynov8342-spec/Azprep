@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 383,
+ "lessons": 384,
  "lessons_by_lang": {
-  "en": 383,
-  "ru": 383,
-  "az": 383
+  "en": 384,
+  "ru": 384,
+  "az": 384
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -334,6 +334,7 @@
   "az6-bio-the-cell-first-look",
   "az6-bio-the-microscope",
   "az6-geog-atmosphere",
+  "az6-geog-biosphere",
   "az6-geog-hydrosphere",
   "az6-geog-latitude-and-longitude",
   "az6-geog-lithosphere",
