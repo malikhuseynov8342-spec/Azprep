@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 414,
+ "lessons": 415,
  "lessons_by_lang": {
-  "en": 414,
-  "ru": 414,
-  "az": 414
+  "en": 415,
+  "ru": 415,
+  "az": 415
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -407,6 +407,7 @@
   "az6-math-symmetry",
   "az6-math-word-problems-with-equations",
   "az6-music-kara-karayev",
+  "az6-music-symphony-and-concerto",
   "az6-phys-density",
   "az6-phys-force-and-its-measurement",
   "az6-phys-gravity-and-weight",
