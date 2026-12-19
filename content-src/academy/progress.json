@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 412,
+ "lessons": 413,
  "lessons_by_lang": {
-  "en": 412,
-  "ru": 412,
-  "az": 412
+  "en": 413,
+  "ru": 413,
+  "az": 413
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -325,6 +325,7 @@
   "az5-tech-simple-project-from-idea-to-product",
   "az6-art-architecture-of-icherisheher",
   "az6-art-graphic-design-basics",
+  "az6-art-painting-techniques",
   "az6-azhist-arab-caliphate-in-azerbaijan",
   "az6-azhist-atropatena",
   "az6-azhist-caucasian-albania",
