@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 406,
+ "lessons": 407,
  "lessons_by_lang": {
-  "en": 406,
-  "ru": 406,
-  "az": 406
+  "en": 407,
+  "ru": 407,
+  "az": 407
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -365,6 +365,7 @@
   "az6-hist-primitive-society",
   "az6-inf-presentations",
   "az6-inf-spreadsheets-cells-and-formulas",
+  "az6-inf-variables-and-conditions-in-scratch",
   "az6-lang-cardinal-and-ordinal-numerals",
   "az6-lang-degrees-of-adjectives",
   "az6-lang-fractional-numerals",
