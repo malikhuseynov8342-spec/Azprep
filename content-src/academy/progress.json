@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 392,
+ "lessons": 393,
  "lessons_by_lang": {
-  "en": 392,
-  "ru": 392,
-  "az": 392
+  "en": 393,
+  "ru": 393,
+  "az": 393
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -350,6 +350,7 @@
   "az6-geog-shape-and-size-of-the-earth",
   "az6-geog-using-gps-and-online-maps",
   "az6-hist-ancient-egypt",
+  "az6-hist-mesopotamia",
   "az6-hist-primitive-society",
   "az6-lang-cardinal-and-ordinal-numerals",
   "az6-lang-degrees-of-adjectives",
