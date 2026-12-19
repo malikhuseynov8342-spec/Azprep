@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 403,
+ "lessons": 404,
  "lessons_by_lang": {
-  "en": 403,
-  "ru": 403,
-  "az": 403
+  "en": 404,
+  "ru": 404,
+  "az": 404
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -344,6 +344,7 @@
   "az6-eng-past-continuous",
   "az6-eng-present-perfect",
   "az6-eng-will-and-going-to",
+  "az6-eng-writing-an-opinion-paragraph",
   "az6-geog-atmosphere",
   "az6-geog-biosphere",
   "az6-geog-hydrosphere",
