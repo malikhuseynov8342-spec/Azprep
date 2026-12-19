@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 396,
+ "lessons": 397,
  "lessons_by_lang": {
-  "en": 396,
-  "ru": 396,
-  "az": 396
+  "en": 397,
+  "ru": 397,
+  "az": 397
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -353,6 +353,7 @@
   "az6-hist-ancient-egypt",
   "az6-hist-ancient-greece",
   "az6-hist-ancient-india-and-china",
+  "az6-hist-ancient-rome",
   "az6-hist-mesopotamia",
   "az6-hist-primitive-society",
   "az6-lang-cardinal-and-ordinal-numerals",
