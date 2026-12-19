@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 416,
+ "lessons": 417,
  "lessons_by_lang": {
-  "en": 416,
-  "ru": 416,
-  "az": 416
+  "en": 417,
+  "ru": 417,
+  "az": 417
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -409,6 +409,7 @@
   "az6-music-jazz-mugham",
   "az6-music-kara-karayev",
   "az6-music-symphony-and-concerto",
+  "az6-pe-strength-and-flexibility",
   "az6-phys-density",
   "az6-phys-force-and-its-measurement",
   "az6-phys-gravity-and-weight",
