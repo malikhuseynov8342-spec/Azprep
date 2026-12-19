@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 404,
+ "lessons": 405,
  "lessons_by_lang": {
-  "en": 404,
-  "ru": 404,
-  "az": 404
+  "en": 405,
+  "ru": 405,
+  "az": 405
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -363,6 +363,7 @@
   "az6-hist-fall-of-the-western-roman-empire",
   "az6-hist-mesopotamia",
   "az6-hist-primitive-society",
+  "az6-inf-spreadsheets-cells-and-formulas",
   "az6-lang-cardinal-and-ordinal-numerals",
   "az6-lang-degrees-of-adjectives",
   "az6-lang-fractional-numerals",
