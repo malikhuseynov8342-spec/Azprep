@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 384,
+ "lessons": 385,
  "lessons_by_lang": {
-  "en": 384,
-  "ru": 384,
-  "az": 384
+  "en": 385,
+  "ru": 385,
+  "az": 385
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -323,6 +323,7 @@
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
   "az5-tech-simple-project-from-idea-to-product",
+  "az6-azhist-manna",
   "az6-bio-animals",
   "az6-bio-bacteria",
   "az6-bio-characteristics-of-living-things",
