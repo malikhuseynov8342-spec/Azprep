@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 387,
+ "lessons": 388,
  "lessons_by_lang": {
-  "en": 387,
-  "ru": 387,
-  "az": 387
+  "en": 388,
+  "ru": 388,
+  "az": 388
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -323,6 +323,7 @@
   "az5-tech-measuring-and-marking",
   "az5-tech-properties-of-materials",
   "az5-tech-simple-project-from-idea-to-product",
+  "az6-azhist-arab-caliphate-in-azerbaijan",
   "az6-azhist-atropatena",
   "az6-azhist-caucasian-albania",
   "az6-azhist-manna",
