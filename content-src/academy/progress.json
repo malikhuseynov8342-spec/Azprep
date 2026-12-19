@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 395,
+ "lessons": 396,
  "lessons_by_lang": {
-  "en": 395,
-  "ru": 395,
-  "az": 395
+  "en": 396,
+  "ru": 396,
+  "az": 396
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -349,6 +349,7 @@
   "az6-geog-scale-and-legend",
   "az6-geog-shape-and-size-of-the-earth",
   "az6-geog-using-gps-and-online-maps",
+  "az6-hist-alexander-the-great",
   "az6-hist-ancient-egypt",
   "az6-hist-ancient-greece",
   "az6-hist-ancient-india-and-china",
