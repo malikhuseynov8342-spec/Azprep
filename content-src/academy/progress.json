@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 440,
+ "lessons": 441,
  "lessons_by_lang": {
-  "en": 440,
-  "ru": 440,
-  "az": 440
+  "en": 441,
+  "ru": 441,
+  "az": 441
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -438,6 +438,7 @@
   "az7-lang-punctuation-with-adverbial-phrases",
   "az7-lang-voice-of-the-verb",
   "az7-lang-writing-a-summary",
+  "az7-lit-character-analysis",
   "az7-lit-enlightenment-ideas-in-literature",
   "az7-lit-fuzuli-lyric-poetry",
   "az7-lit-literary-genres-epic-lyric-drama",
