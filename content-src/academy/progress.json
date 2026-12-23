@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 442,
+ "lessons": 443,
  "lessons_by_lang": {
-  "en": 442,
-  "ru": 442,
-  "az": 442
+  "en": 443,
+  "ru": 443,
+  "az": 443
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -448,6 +448,7 @@
   "az7-lit-seyid-azim-shirvani",
   "az7-lit-the-ghazal-form",
   "az7-math-monomials",
+  "az7-math-polynomials-and-operations",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
