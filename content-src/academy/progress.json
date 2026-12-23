@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 511,
+ "lessons": 512,
  "lessons_by_lang": {
-  "en": 511,
-  "ru": 511,
-  "az": 511
+  "en": 512,
+  "ru": 512,
+  "az": 512
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -467,6 +467,7 @@
   "az7-hist-crusades",
   "az7-hist-feudal-europe",
   "az7-hist-mongol-empire",
+  "az7-hist-ottoman-state-origins",
   "az7-hist-rise-of-islam-and-the-caliphate",
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-argumentative-text",
