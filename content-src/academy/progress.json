@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 532,
+ "lessons": 533,
  "lessons_by_lang": {
-  "en": 532,
-  "ru": 532,
-  "az": 532
+  "en": 533,
+  "ru": 533,
+  "az": 533
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -523,6 +523,7 @@
   "az7-music-fikret-amirov-and-symphonic-mugham",
   "az7-music-film-music",
   "az7-music-music-technology",
+  "az7-pe-football-tactics",
   "az7-phys-archimedes-principle",
   "az7-phys-atmospheric-pressure",
   "az7-phys-friction",
