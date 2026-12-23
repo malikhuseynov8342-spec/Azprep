@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 478,
+ "lessons": 479,
  "lessons_by_lang": {
-  "en": 478,
-  "ru": 478,
-  "az": 478
+  "en": 479,
+  "ru": 479,
+  "az": 479
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -433,6 +433,7 @@
   "az7-chem-pure-substances-and-mixtures",
   "az7-chem-relative-atomic-and-molecular-mass",
   "az7-chem-separating-mixtures",
+  "az7-chem-types-of-reactions",
   "az7-chem-valency-and-chemical-formulas",
   "az7-chem-what-chemistry-studies",
   "az7-lang-adverbial-participles-and-their-suffixes",
