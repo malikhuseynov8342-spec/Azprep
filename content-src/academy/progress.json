@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 505,
+ "lessons": 506,
  "lessons_by_lang": {
-  "en": 505,
-  "ru": 505,
-  "az": 505
+  "en": 506,
+  "ru": 506,
+  "az": 506
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -429,6 +429,7 @@
   "az7-azhist-ildegizids",
   "az7-azhist-nizamis-era",
   "az7-azhist-sajids-and-shirvanshahs",
+  "az7-azhist-science-and-education",
   "az7-azhist-seljuk-period",
   "az7-azhist-shaddadids-and-ravvadids",
   "az7-bio-adaptations",
