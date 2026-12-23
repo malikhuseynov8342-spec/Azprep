@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 455,
+ "lessons": 456,
  "lessons_by_lang": {
-  "en": 455,
-  "ru": 455,
-  "az": 455
+  "en": 456,
+  "ru": 456,
+  "az": 456
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -449,6 +449,7 @@
   "az7-lit-the-ghazal-form",
   "az7-math-adjacent-and-vertical-angles",
   "az7-math-concept-of-a-function",
+  "az7-math-congruent-triangles",
   "az7-math-direct-proportionality-y-kx",
   "az7-math-elimination-method",
   "az7-math-factorisation",
