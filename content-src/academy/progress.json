@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 445,
+ "lessons": 446,
  "lessons_by_lang": {
-  "en": 445,
-  "ru": 445,
-  "az": 445
+  "en": 446,
+  "ru": 446,
+  "az": 446
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -447,6 +447,7 @@
   "az7-lit-plot-and-composition",
   "az7-lit-seyid-azim-shirvani",
   "az7-lit-the-ghazal-form",
+  "az7-math-concept-of-a-function",
   "az7-math-factorisation",
   "az7-math-monomials",
   "az7-math-polynomials-and-operations",
