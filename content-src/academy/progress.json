@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 422,
+ "lessons": 423,
  "lessons_by_lang": {
-  "en": 422,
-  "ru": 422,
-  "az": 422
+  "en": 423,
+  "ru": 423,
+  "az": 423
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -427,6 +427,7 @@
   "az6-tech-wood-processing-basics",
   "az7-lang-infinitive",
   "az7-lang-moods-of-the-verb",
+  "az7-lang-participles",
   "az7-lang-voice-of-the-verb",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
