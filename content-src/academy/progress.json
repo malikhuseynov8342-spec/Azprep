@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 497,
+ "lessons": 498,
  "lessons_by_lang": {
-  "en": 497,
-  "ru": 497,
-  "az": 497
+  "en": 498,
+  "ru": 498,
+  "az": 498
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -449,6 +449,7 @@
   "az7-geog-africa",
   "az7-geog-climate-change",
   "az7-geog-climate-zones",
+  "az7-geog-deserts",
   "az7-geog-eurasia",
   "az7-geog-north-america",
   "az7-geog-rainforests",
