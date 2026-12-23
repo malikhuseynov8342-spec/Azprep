@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 435,
+ "lessons": 436,
  "lessons_by_lang": {
-  "en": 435,
-  "ru": 435,
-  "az": 435
+  "en": 436,
+  "ru": 436,
+  "az": 436
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -439,6 +439,7 @@
   "az7-lang-voice-of-the-verb",
   "az7-lang-writing-a-summary",
   "az7-lit-fuzuli-lyric-poetry",
+  "az7-lit-mirza-fatali-akhundzade-and-the-first-comedies",
   "az7-lit-molla-panah-vagif",
   "az7-lit-the-ghazal-form",
   "az8-math-the-quadratic-formula-and-discriminant",
