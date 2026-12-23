@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 438,
+ "lessons": 439,
  "lessons_by_lang": {
-  "en": 438,
-  "ru": 438,
-  "az": 438
+  "en": 439,
+  "ru": 439,
+  "az": 439
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -440,6 +440,7 @@
   "az7-lang-writing-a-summary",
   "az7-lit-enlightenment-ideas-in-literature",
   "az7-lit-fuzuli-lyric-poetry",
+  "az7-lit-literary-genres-epic-lyric-drama",
   "az7-lit-mirza-fatali-akhundzade-and-the-first-comedies",
   "az7-lit-molla-panah-vagif",
   "az7-lit-seyid-azim-shirvani",
