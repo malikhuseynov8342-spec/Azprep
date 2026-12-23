@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 498,
+ "lessons": 499,
  "lessons_by_lang": {
-  "en": 498,
-  "ru": 498,
-  "az": 498
+  "en": 499,
+  "ru": 499,
+  "az": 499
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -454,6 +454,7 @@
   "az7-geog-north-america",
   "az7-geog-rainforests",
   "az7-geog-south-america-and-australia",
+  "az7-geog-tundra-and-taiga",
   "az7-geog-weather-vs-climate",
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-argumentative-text",
