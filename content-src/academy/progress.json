@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 450,
+ "lessons": 451,
  "lessons_by_lang": {
-  "en": 450,
-  "ru": 450,
-  "az": 450
+  "en": 451,
+  "ru": 451,
+  "az": 451
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -449,6 +449,7 @@
   "az7-lit-the-ghazal-form",
   "az7-math-concept-of-a-function",
   "az7-math-direct-proportionality-y-kx",
+  "az7-math-elimination-method",
   "az7-math-factorisation",
   "az7-math-graph-of-y-kx-b",
   "az7-math-linear-equations-in-two-variables",
