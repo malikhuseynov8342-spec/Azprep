@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 514,
+ "lessons": 515,
  "lessons_by_lang": {
-  "en": 514,
-  "ru": 514,
-  "az": 514
+  "en": 515,
+  "ru": 515,
+  "az": 515
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -453,6 +453,7 @@
   "az7-chem-types-of-reactions",
   "az7-chem-valency-and-chemical-formulas",
   "az7-chem-what-chemistry-studies",
+  "az7-eng-asking-for-and-giving-advice",
   "az7-eng-modal-verbs-can-must-should",
   "az7-geog-africa",
   "az7-geog-climate-change",
