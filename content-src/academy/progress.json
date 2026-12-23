@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 480,
+ "lessons": 481,
  "lessons_by_lang": {
-  "en": 480,
-  "ru": 480,
-  "az": 480
+  "en": 481,
+  "ru": 481,
+  "az": 481
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -426,6 +426,7 @@
   "az6-tech-textiles-and-sewing",
   "az6-tech-wood-processing-basics",
   "az7-bio-single-celled-organisms",
+  "az7-bio-worms-and-molluscs",
   "az7-chem-balancing-equations",
   "az7-chem-chemical-elements-and-symbols",
   "az7-chem-laboratory-safety",
