@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 489,
+ "lessons": 490,
  "lessons_by_lang": {
-  "en": 489,
-  "ru": 489,
-  "az": 489
+  "en": 490,
+  "ru": 490,
+  "az": 490
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -446,6 +446,7 @@
   "az7-chem-types-of-reactions",
   "az7-chem-valency-and-chemical-formulas",
   "az7-chem-what-chemistry-studies",
+  "az7-geog-africa",
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-argumentative-text",
   "az7-lang-conjunctions",
