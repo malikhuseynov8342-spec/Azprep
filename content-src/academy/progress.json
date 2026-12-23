@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 428,
+ "lessons": 429,
  "lessons_by_lang": {
-  "en": 428,
-  "ru": 428,
-  "az": 428
+  "en": 429,
+  "ru": 429,
+  "az": 429
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -428,6 +428,7 @@
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-conjunctions",
   "az7-lang-infinitive",
+  "az7-lang-modal-words-and-interjections",
   "az7-lang-moods-of-the-verb",
   "az7-lang-participles",
   "az7-lang-particles",
