@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 425,
+ "lessons": 426,
  "lessons_by_lang": {
-  "en": 425,
-  "ru": 425,
-  "az": 425
+  "en": 426,
+  "ru": 426,
+  "az": 426
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -429,6 +429,7 @@
   "az7-lang-infinitive",
   "az7-lang-moods-of-the-verb",
   "az7-lang-participles",
+  "az7-lang-postpositions",
   "az7-lang-punctuation-with-adverbial-phrases",
   "az7-lang-voice-of-the-verb",
   "az8-math-the-quadratic-formula-and-discriminant",
