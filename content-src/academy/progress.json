@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 454,
+ "lessons": 455,
  "lessons_by_lang": {
-  "en": 454,
-  "ru": 454,
-  "az": 454
+  "en": 455,
+  "ru": 455,
+  "az": 455
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -455,6 +455,7 @@
   "az7-math-graph-of-y-kx-b",
   "az7-math-linear-equations-in-two-variables",
   "az7-math-monomials",
+  "az7-math-parallel-lines-and-transversals",
   "az7-math-points-lines-rays-segments",
   "az7-math-polynomials-and-operations",
   "az7-math-special-products",
