@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 523,
+ "lessons": 524,
  "lessons_by_lang": {
-  "en": 523,
-  "ru": 523,
-  "az": 523
+  "en": 524,
+  "ru": 524,
+  "az": 524
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -529,6 +529,7 @@
   "az7-phys-resultant-force",
   "az7-phys-simple-machines-and-efficiency",
   "az7-phys-uniform-and-non-uniform-motion",
+  "az7-tech-technical-drawing",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
