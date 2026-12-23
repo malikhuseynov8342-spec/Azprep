@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 458,
+ "lessons": 459,
  "lessons_by_lang": {
-  "en": 458,
-  "ru": 458,
-  "az": 458
+  "en": 459,
+  "ru": 459,
+  "az": 459
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -462,6 +462,7 @@
   "az7-math-special-products",
   "az7-math-substitution-method",
   "az7-math-word-problems-with-systems",
+  "az7-phys-friction",
   "az7-phys-inertia",
   "az7-phys-uniform-and-non-uniform-motion",
   "az8-math-the-quadratic-formula-and-discriminant",
