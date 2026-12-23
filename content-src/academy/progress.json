@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 487,
+ "lessons": 488,
  "lessons_by_lang": {
-  "en": 487,
-  "ru": 487,
-  "az": 487
+  "en": 488,
+  "ru": 488,
+  "az": 488
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -429,6 +429,7 @@
   "az7-bio-amphibians-and-reptiles",
   "az7-bio-arthropods",
   "az7-bio-birds",
+  "az7-bio-endangered-animals-of-azerbaijan",
   "az7-bio-fish",
   "az7-bio-mammals",
   "az7-bio-single-celled-organisms",
