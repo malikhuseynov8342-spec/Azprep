@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 465,
+ "lessons": 466,
  "lessons_by_lang": {
-  "en": 465,
-  "ru": 465,
-  "az": 465
+  "en": 466,
+  "ru": 466,
+  "az": 466
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -467,6 +467,7 @@
   "az7-phys-friction",
   "az7-phys-inertia",
   "az7-phys-mechanical-work",
+  "az7-phys-power",
   "az7-phys-pressure-in-liquids",
   "az7-phys-pressure-of-solids",
   "az7-phys-resultant-force",
