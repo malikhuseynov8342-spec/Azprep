@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 467,
+ "lessons": 468,
  "lessons_by_lang": {
-  "en": 467,
-  "ru": 467,
-  "az": 467
+  "en": 468,
+  "ru": 468,
+  "az": 468
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -466,6 +466,7 @@
   "az7-phys-atmospheric-pressure",
   "az7-phys-friction",
   "az7-phys-inertia",
+  "az7-phys-kinetic-and-potential-energy",
   "az7-phys-mechanical-work",
   "az7-phys-power",
   "az7-phys-pressure-in-liquids",
