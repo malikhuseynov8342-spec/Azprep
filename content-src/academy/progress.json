@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 516,
+ "lessons": 517,
  "lessons_by_lang": {
-  "en": 516,
-  "ru": 516,
-  "az": 516
+  "en": 517,
+  "ru": 517,
+  "az": 517
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -456,6 +456,7 @@
   "az7-eng-asking-for-and-giving-advice",
   "az7-eng-modal-verbs-can-must-should",
   "az7-eng-phone-and-online-conversations",
+  "az7-eng-reading-for-gist-and-detail",
   "az7-geog-africa",
   "az7-geog-climate-change",
   "az7-geog-climate-zones",
