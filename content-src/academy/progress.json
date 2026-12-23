@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 517,
+ "lessons": 518,
  "lessons_by_lang": {
-  "en": 517,
-  "ru": 517,
-  "az": 517
+  "en": 518,
+  "ru": 518,
+  "az": 518
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -454,6 +454,7 @@
   "az7-chem-valency-and-chemical-formulas",
   "az7-chem-what-chemistry-studies",
   "az7-eng-asking-for-and-giving-advice",
+  "az7-eng-linking-words",
   "az7-eng-modal-verbs-can-must-should",
   "az7-eng-phone-and-online-conversations",
   "az7-eng-reading-for-gist-and-detail",
