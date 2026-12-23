@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 533,
+ "lessons": 534,
  "lessons_by_lang": {
-  "en": 533,
-  "ru": 533,
-  "az": 533
+  "en": 534,
+  "ru": 534,
+  "az": 534
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -524,6 +524,7 @@
   "az7-music-film-music",
   "az7-music-music-technology",
   "az7-pe-football-tactics",
+  "az7-pe-middle-distance-running",
   "az7-phys-archimedes-principle",
   "az7-phys-atmospheric-pressure",
   "az7-phys-friction",
