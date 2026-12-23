@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 468,
+ "lessons": 469,
  "lessons_by_lang": {
-  "en": 468,
-  "ru": 468,
-  "az": 468
+  "en": 469,
+  "ru": 469,
+  "az": 469
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -425,6 +425,7 @@
   "az6-tech-household-electricity-safety",
   "az6-tech-textiles-and-sewing",
   "az6-tech-wood-processing-basics",
+  "az7-chem-what-chemistry-studies",
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-argumentative-text",
   "az7-lang-conjunctions",
