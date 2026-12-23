@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 453,
+ "lessons": 454,
  "lessons_by_lang": {
-  "en": 453,
-  "ru": 453,
-  "az": 453
+  "en": 454,
+  "ru": 454,
+  "az": 454
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -447,6 +447,7 @@
   "az7-lit-plot-and-composition",
   "az7-lit-seyid-azim-shirvani",
   "az7-lit-the-ghazal-form",
+  "az7-math-adjacent-and-vertical-angles",
   "az7-math-concept-of-a-function",
   "az7-math-direct-proportionality-y-kx",
   "az7-math-elimination-method",
