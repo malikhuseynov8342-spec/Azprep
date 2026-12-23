@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 439,
+ "lessons": 440,
  "lessons_by_lang": {
-  "en": 439,
-  "ru": 439,
-  "az": 439
+  "en": 440,
+  "ru": 440,
+  "az": 440
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -443,6 +443,7 @@
   "az7-lit-literary-genres-epic-lyric-drama",
   "az7-lit-mirza-fatali-akhundzade-and-the-first-comedies",
   "az7-lit-molla-panah-vagif",
+  "az7-lit-plot-and-composition",
   "az7-lit-seyid-azim-shirvani",
   "az7-lit-the-ghazal-form",
   "az8-math-the-quadratic-formula-and-discriminant",
