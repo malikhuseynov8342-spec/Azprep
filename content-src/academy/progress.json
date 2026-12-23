@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 475,
+ "lessons": 476,
  "lessons_by_lang": {
-  "en": 475,
-  "ru": 475,
-  "az": 475
+  "en": 476,
+  "ru": 476,
+  "az": 476
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -427,6 +427,7 @@
   "az6-tech-wood-processing-basics",
   "az7-chem-chemical-elements-and-symbols",
   "az7-chem-laboratory-safety",
+  "az7-chem-physical-and-chemical-changes",
   "az7-chem-pure-substances-and-mixtures",
   "az7-chem-relative-atomic-and-molecular-mass",
   "az7-chem-separating-mixtures",
