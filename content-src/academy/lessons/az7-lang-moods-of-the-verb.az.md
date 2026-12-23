@@ -105,7 +105,7 @@ Tam zaman sistemi yalnız … şəklində var. | əmr | *xəbər | şərt | arzu
 *Deyiləsi söz* birləşməsində … şəkilçisi var. | arzu şəklinin | *lazım şəklinin | şərt şəklinin | əmr şəklinin || Lazım.
 İncə saitli köklər … qəbul edir. | -malı | *-məli | -ası | -sa || Ahəng.
 Şərt şəklinin şəkilçisi… | -malı/-məli | *-sa/-sə | -a/-ə | -ası/-əsi || Şərt.
-*Getməliyik* … deməkdir. | gedək | *getmək zorundayıq | getsək | getdik || Vacib.
+*Getməliyik* … deməkdir. | gedək | *getməyimiz vacibdir | getsək | getdik || Vacib.
 ## sources
 - Azərbaycan Respublikası Elm və Təhsil Nazirliyi — Azərbaycan dili dərsliyi, 7-ci sinif.
 - AMEA Dilçilik İnstitutu — «Müasir Azərbaycan dili: Morfologiya».
