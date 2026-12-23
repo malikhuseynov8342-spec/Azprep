@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 430,
+ "lessons": 431,
  "lessons_by_lang": {
-  "en": 430,
-  "ru": 430,
-  "az": 430
+  "en": 431,
+  "ru": 431,
+  "az": 431
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -436,6 +436,7 @@
   "az7-lang-postpositions",
   "az7-lang-punctuation-with-adverbial-phrases",
   "az7-lang-voice-of-the-verb",
+  "az7-lang-writing-a-summary",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
