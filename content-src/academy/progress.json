@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 495,
+ "lessons": 496,
  "lessons_by_lang": {
-  "en": 495,
-  "ru": 495,
-  "az": 495
+  "en": 496,
+  "ru": 496,
+  "az": 496
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -447,6 +447,7 @@
   "az7-chem-valency-and-chemical-formulas",
   "az7-chem-what-chemistry-studies",
   "az7-geog-africa",
+  "az7-geog-climate-change",
   "az7-geog-climate-zones",
   "az7-geog-eurasia",
   "az7-geog-north-america",
