@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 477,
+ "lessons": 478,
  "lessons_by_lang": {
-  "en": 477,
-  "ru": 477,
-  "az": 477
+  "en": 478,
+  "ru": 478,
+  "az": 478
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -425,6 +425,7 @@
   "az6-tech-household-electricity-safety",
   "az6-tech-textiles-and-sewing",
   "az6-tech-wood-processing-basics",
+  "az7-chem-balancing-equations",
   "az7-chem-chemical-elements-and-symbols",
   "az7-chem-laboratory-safety",
   "az7-chem-law-of-conservation-of-mass",
