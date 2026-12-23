@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 528,
+ "lessons": 529,
  "lessons_by_lang": {
-  "en": 528,
-  "ru": 528,
-  "az": 528
+  "en": 529,
+  "ru": 529,
+  "az": 529
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -426,6 +426,7 @@
   "az6-tech-textiles-and-sewing",
   "az6-tech-wood-processing-basics",
   "az7-art-ancient-art",
+  "az7-art-digital-art",
   "az7-art-sattar-bahlulzade-and-landscape-painting",
   "az7-azhist-architecture-momine-khatun-mausoleum",
   "az7-azhist-ildegizids",
