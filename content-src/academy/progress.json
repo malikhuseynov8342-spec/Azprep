@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 521,
+ "lessons": 522,
  "lessons_by_lang": {
-  "en": 521,
-  "ru": 521,
-  "az": 521
+  "en": 522,
+  "ru": 522,
+  "az": 522
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -477,6 +477,7 @@
   "az7-hist-renaissance",
   "az7-hist-rise-of-islam-and-the-caliphate",
   "az7-inf-conditions-if-else",
+  "az7-inf-loops",
   "az7-inf-variables-and-data-types",
   "az7-lang-adverbial-participles-and-their-suffixes",
   "az7-lang-argumentative-text",
