@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 466,
+ "lessons": 467,
  "lessons_by_lang": {
-  "en": 466,
-  "ru": 466,
-  "az": 466
+  "en": 467,
+  "ru": 467,
+  "az": 467
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -471,6 +471,7 @@
   "az7-phys-pressure-in-liquids",
   "az7-phys-pressure-of-solids",
   "az7-phys-resultant-force",
+  "az7-phys-simple-machines-and-efficiency",
   "az7-phys-uniform-and-non-uniform-motion",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
