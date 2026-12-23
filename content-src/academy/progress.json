@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 446,
+ "lessons": 447,
  "lessons_by_lang": {
-  "en": 446,
-  "ru": 446,
-  "az": 446
+  "en": 447,
+  "ru": 447,
+  "az": 447
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -449,6 +449,7 @@
   "az7-lit-the-ghazal-form",
   "az7-math-concept-of-a-function",
   "az7-math-factorisation",
+  "az7-math-graph-of-y-kx-b",
   "az7-math-monomials",
   "az7-math-polynomials-and-operations",
   "az7-math-special-products",
