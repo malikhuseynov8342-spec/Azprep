@@ -96,20 +96,20 @@ Correct: *Məndə səninlə gedəcəm.* :: **Mən də səninlə gedəcəyəm.**
 Which group is *ya...ya*? :: **Coordinating, choice (bölüşdürmə).**
 Put commas: *Nə yağış yağdı nə qar.* :: **Nə yağış yağdı, nə qar.**
 ## mcq
-*Çünki* is a … conjunction. | joining | *subordinating | choice | negation || Tabelilik.
-A comma is placed before… | a single və | *amma | ilə | da || Vergül.
-*Gah...gah* expresses… | contrast | *alternation/choice | cause | condition || Bölüşdürmə.
+*Çünki* is a … conjunction. | joining | *subordinating | choice | negation || Subordination.
+A comma is placed before… | a single və | *amma | ilə | da || Comma.
+*Gah...gah* expresses… | contrast | *alternation/choice | cause | condition || Alternation.
 Correct spelling: | dediki | *dedi ki | dedi-ki | dedik i || Ki.
 ## written
 Explain the difference between *Mən də gəldim* and *Mən evdə qaldım*. :: **In *Mən də gəldim* *də* is a conjunction (also) and is written separately; in *evdə* *-də* is a locative case suffix written together with the noun.**
 Write two sentences: one with a coordinating and one with a subordinating conjunction. :: **For example: Kitabı oxudum, amma bitirmədim (coordinating). Evdə qaldım, çünki xəstə idim (subordinating).**
 ## assessment
-Which is a subordinating conjunction? | və | *əgər | amma | ya || Şərt.
-Conjunctions in a sentence… | are subjects | *are not sentence members | are predicates | are adverbials || Rol.
-*Həm oxuyur, həm yazır* — the comma stands… | after yazır | *before the second həm | after the first həm | nowhere || Təkrar.
-*Əli ilə Vəli gəldi* — *ilə* is… | a postposition | *a conjunction | a particle | a suffix || Bərabər üzvlər.
-*Halbuki* is written… | separately | *together | with a hyphen | in two words || Bitişik.
-*Lakin* belongs to… | joining | *contrast | choice | negation || Qarşılaşdırma.
+Which is a subordinating conjunction? | və | *əgər | amma | ya || Condition.
+Conjunctions in a sentence… | are subjects | *are not sentence members | are predicates | are adverbials || Role.
+*Həm oxuyur, həm yazır* — the comma stands… | after yazır | *before the second həm | after the first həm | nowhere || Repetition.
+*Əli ilə Vəli gəldi* — *ilə* is… | a postposition | *a conjunction | a particle | a suffix || Equal parts.
+*Halbuki* is written… | separately | *together | with a hyphen | in two words || Joined.
+*Lakin* belongs to… | joining | *contrast | choice | negation || Contrast.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

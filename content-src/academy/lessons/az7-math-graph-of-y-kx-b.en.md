@@ -96,7 +96,7 @@ Where does y = 2x − 6 cross the x-axis? :: **(3; 0)**
 Is y = −0.5x + 1 increasing or decreasing? :: **Decreasing (k < 0).**
 Which line is parallel to y = 3x + 1: y = 3x − 5 or y = −3x + 1? :: **y = 3x − 5**
 ## mcq
-The graph of y = kx + b is… | a parabola | *a straight line | a circle | a point || Qrafik.
+The graph of y = kx + b is… | a parabola | *a straight line | a circle | a point || Graph.
 y = 5x − 2 crosses the y-axis at… | (0; 5) | *(0; −2) | (−2; 0) | (5; 0) || b.
 If k < 0, the function is… | increasing | *decreasing | constant | undefined || k.
 y = 4 is a… | vertical line | *horizontal line | slanted line | point || k = 0.
@@ -104,10 +104,10 @@ y = 4 is a… | vertical line | *horizontal line | slanted line | point || k = 0
 Explain why two points are enough to draw the graph of a linear function. :: **The graph of a linear function is a straight line, and through two different points exactly one straight line passes.**
 A tariff: 5 manat per month + 0.1 manat per minute. Write the function, find the cost of 120 minutes and state k and b. :: **y = 0.1x + 5; for x = 120: y = 12 + 5 = 17 manat; k = 0.1 (price per minute), b = 5 (monthly fee).**
 ## assessment
-Which function is linear? | y = x² | *y = −2x + 7 | y = 1/x | y = x³ − 1 || Xətti.
-y = 3x + 2 and y = 3x − 1 are… | intersecting | *parallel | the same line | perpendicular || Paralel.
+Which function is linear? | y = x² | *y = −2x + 7 | y = 1/x | y = x³ − 1 || Linear.
+y = 3x + 2 and y = 3x − 1 are… | intersecting | *parallel | the same line | perpendicular || Parallel.
 The x-intercept of y = 4x + 8 is… | (0; 8) | *(−2; 0) | (2; 0) | (8; 0) || y = 0.
-Which point lies on y = 2x − 1? | (1; 3) | *(2; 3) | (0; 1) | (3; 4) || Yoxla.
+Which point lies on y = 2x − 1? | (1; 3) | *(2; 3) | (0; 1) | (3; 4) || Check.
 The steepest line is… | y = x | *y = 4x + 1 | y = 0.5x | y = 2x − 3 || |k|.
 The slope through (0; 1) and (2; 5) is… | 4 | *2 | 3 | 0.5 || (5 − 1)/2.
 ## sources

@@ -93,19 +93,19 @@ Is y = 5x − 1 direct proportionality? :: **No (b = −1 ≠ 0).**
 In which quarters is the graph of y = −0.5x? :: **II and IV.**
 Bread costs 0.8 manat. Write the cost of x loaves and find it for 5. :: **y = 0.8x; y = 4 manat.**
 ## mcq
-The graph of y = kx always passes through… | (1; 1) | *(0; 0) | (0; k) | (k; 0) || Başlanğıc.
-For direct proportionality y/x is… | variable | *constant | zero | negative only || Nisbət.
+The graph of y = kx always passes through… | (1; 1) | *(0; 0) | (0; k) | (k; 0) || Origin.
+For direct proportionality y/x is… | variable | *constant | zero | negative only || Ratio.
 Which is direct proportionality? | y = x + 2 | *y = −4x | y = 4/x | y = x² || b = 0.
-If k > 0, the graph lies in quarters… | II and IV | *I and III | I and II | III and IV || Rüblər.
+If k > 0, the graph lies in quarters… | II and IV | *I and III | I and II | III and IV || Quadrants.
 ## written
 Explain why the graph of y = kx passes through the origin. :: **For x = 0 we get y = k · 0 = 0, so the point (0; 0) belongs to the graph for any k.**
 A car travels at 80 km/h. Write the formula, find the distance in 2.5 h and the time for 200 km. :: **s = 80t; s(2.5) = 200 km; 80t = 200 → t = 2.5 h.**
 ## assessment
 k for the table x = 3, y = 12 is… | 36 | *4 | 0.25 | 9 || k = y/x.
-y = 0.5x: if x = 10, y = … | 20 | *5 | 0.5 | 10.5 || Hesabla.
+y = 0.5x: if x = 10, y = … | 20 | *5 | 0.5 | 10.5 || Calculate.
 Which table shows direct proportionality? | x: 1,2; y: 3,5 | *x: 2,4; y: 6,12 | x: 1,2; y: 2,1 | x: 0,1; y: 1,2 || y/x.
-If x triples, y in y = kx… | stays the same | *triples | decreases 3 times | doubles || Xassə.
-y = kx is y = kx + b with… | k = 0 | *b = 0 | b = 1 | k = 1 || Xüsusi hal.
+If x triples, y in y = kx… | stays the same | *triples | decreases 3 times | doubles || Property.
+y = kx is y = kx + b with… | k = 0 | *b = 0 | b = 1 | k = 1 || Special case.
 The steeper line is… | y = 0.2x | *y = 5x | y = x | y = 0.5x || |k|.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

@@ -94,20 +94,20 @@ Name two dramatic genres. :: **Comedy and tragedy (also drama).**
 Is there a narrator in drama? :: **No — everything is shown through dialogue and action.**
 To which kind does a bayatı belong? :: **Lyric.**
 ## mcq
-A work that expresses feelings belongs to… | epic | *lyric | drama | none || Lirik.
-A novel is a genre of… | lyric | *epic | drama | folk song || Epik.
+A work that expresses feelings belongs to… | epic | *lyric | drama | none || Lyric.
+A novel is a genre of… | lyric | *epic | drama | folk song || Epic.
 A play is divided into… | stanzas | *acts and scenes | beyts | chapters only || Drama.
-«Leyli və Məcnun» (poema) is… | pure drama | *lyric-epic | a comedy | a fable || Lirik-epik.
+«Leyli və Məcnun» (poema) is… | pure drama | *lyric-epic | a comedy | a fable || Lyric-epic.
 ## written
 Explain the main difference between epic and drama. :: **In epic a narrator tells the events and describes the characters; in drama there is no narrator — the characters act and speak on stage, and the events are shown directly.**
 Classify: «Koroğlu», a ghazal, «Hacı Qara», «Leyli və Məcnun». :: **«Koroğlu» — epic (dastan); ghazal — lyric; «Hacı Qara» — drama (comedy); «Leyli və Məcnun» — lyric-epic (poema).**
 ## assessment
-Which genre is lyric? | novella | *qoşma | comedy | novel || Lirik.
-Which genre is epic? | rubai | *short story | tragedy | ghazal || Epik.
-A tragedy usually ends with… | a wedding | *the hero's death or defeat | a joke | nothing || Faciə.
-Remarks are found in… | ghazals | *plays | bayatıs | fables only || Remarka.
-The "I" of a lyric poem is the… | narrator | *lyric hero | antagonist | chorus || Lirik qəhrəman.
-The division into three kinds goes back to… | Fuzuli | *Aristotle | Akhundzade | Vagif || Aristotel.
+Which genre is lyric? | novella | *qoşma | comedy | novel || Lyric.
+Which genre is epic? | rubai | *short story | tragedy | ghazal || Epic.
+A tragedy usually ends with… | a wedding | *the hero's death or defeat | a joke | nothing || Tragedy.
+Remarks are found in… | ghazals | *plays | bayatıs | fables only || Stage direction.
+The "I" of a lyric poem is the… | narrator | *lyric hero | antagonist | chorus || Lyrical hero.
+The division into three kinds goes back to… | Fuzuli | *Aristotle | Akhundzade | Vagif || Aristotle.
 ## sources
 - Azerbaijan Ministry of Science and Education — Literature textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Literature named after Nizami — «Ədəbiyyatşünaslıq terminləri lüğəti».

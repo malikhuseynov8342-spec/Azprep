@@ -91,19 +91,19 @@ Multiply 3a(2a − 5). :: **6a² − 15a**
 Multiply (x − 4)(x + 6). :: **x² + 2x − 24**
 Find the degree of 5x³y − 2xy + 7. :: **4**
 ## mcq
-A trinomial has… | two terms | *three terms | one term | four terms || Üçhədli.
-−(a − 3) = … | −a − 3 | *−a + 3 | a + 3 | a − 3 || İşarə.
-(x + 1)(x + 2) = … | x² + 2 | *x² + 3x + 2 | x² + 2x + 2 | 2x + 3 || Vurma.
-The degree of 2x⁴ − x² + 1 is… | 2 | *4 | 7 | 1 || Ən böyük.
+A trinomial has… | two terms | *three terms | one term | four terms || Trinomial.
+−(a − 3) = … | −a − 3 | *−a + 3 | a + 3 | a − 3 || Sign.
+(x + 1)(x + 2) = … | x² + 2 | *x² + 3x + 2 | x² + 2x + 2 | 2x + 3 || Multiplication.
+The degree of 2x⁴ − x² + 1 is… | 2 | *4 | 7 | 1 || Largest.
 ## written
 Explain why (x + 3)(x + 2) ≠ x² + 6. :: **Each term must be multiplied by each term: x·x + x·2 + 3·x + 3·2 = x² + 5x + 6; the middle terms 2x and 3x were forgotten.**
 Find the area of a garden with length (x + 5) m and width (x + 2) m and calculate it for x = 3. :: **S = (x + 5)(x + 2) = x² + 7x + 10; for x = 3: 9 + 21 + 10 = 40 m² (check: 8 · 5 = 40).**
 ## assessment
-Which is a binomial? | 3x | *2a − b | x² + x + 1 | 7 || İkihədli.
-3x(x − 2) = … | 3x² − 2 | *3x² − 6x | 3x − 6x | x² − 6x || Paylama.
-(2a + b) + (a − 3b) = … | 3a + 4b | *3a − 2b | a − 2b | 3a − 3b || Toplama.
-(a − 1)(a + 1) = … | a² + 1 | *a² − 1 | a² − 2a − 1 | 2a || Vurma.
-The standard form of x + 2x² − 3x is… | 2x² + 4x | *2x² − 2x | −2x³ | x² − x || Oxşar hədlər.
+Which is a binomial? | 3x | *2a − b | x² + x + 1 | 7 || Binomial.
+3x(x − 2) = … | 3x² − 2 | *3x² − 6x | 3x − 6x | x² − 6x || Distribution.
+(2a + b) + (a − 3b) = … | 3a + 4b | *3a − 2b | a − 2b | 3a − 3b || Addition.
+(a − 1)(a + 1) = … | a² + 1 | *a² − 1 | a² − 2a − 1 | 2a || Multiplication.
+The standard form of x + 2x² − 3x is… | 2x² + 4x | *2x² − 2x | −2x³ | x² − x || Like terms.
 How many products appear in (a + b)(c + d + e) before combining? | 3 | *6 | 5 | 2 || 2 × 3.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

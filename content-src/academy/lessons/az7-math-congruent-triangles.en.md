@@ -92,20 +92,20 @@ Which test: AB = MN, BC = NK, AC = MK? :: **SSS (third test).**
 AB = A₁B₁, ∠A = ∠A₁, ∠B = ∠B₁ — which test? :: **ASA (second test).**
 Are triangles with all angles 60° always congruent? :: **No — they can have different sizes.**
 ## mcq
-In △ABC = △DEF, side BC corresponds to… | DE | *EF | DF | FD || Sıra.
+In △ABC = △DEF, side BC corresponds to… | DE | *EF | DF | FD || Order.
 SAS needs two sides and… | any angle | *the angle between them | three angles | a median || SAS.
 The third test compares… | three angles | *three sides | two angles | one side || SSS.
-Vertical angles in a proof give… | unequal angles | *a pair of equal angles | a side | nothing || İsbat.
+Vertical angles in a proof give… | unequal angles | *a pair of equal angles | a side | nothing || Proof.
 ## written
 Explain why the order of letters in △ABC = △MNK matters. :: **It shows which vertices correspond: A ↔ M, B ↔ N, C ↔ K, so we know AB = MN, ∠B = ∠N and so on; a wrong order gives wrong equalities.**
 O is the midpoint of AB and CD. Prove that AC = BD. :: **In △AOC and △BOD: AO = OB, CO = OD, ∠AOC = ∠BOD (vertical). By SAS the triangles are congruent, hence AC = BD.**
 ## assessment
 A triangle has … main elements. | 3 | *6 | 4 | 9 || 3 + 3.
 AB = DE, ∠A = ∠D, AC = DF ⇒ … | △ABC = △EDF | *△ABC = △DEF | not congruent | △ACB = △DEF || SAS.
-Which is NOT a congruence test? | SAS | *AAA (three angles) | ASA | SSS || Bucaqlar.
-△ABC = △PQR, PR = 9 cm ⇒ … | AB = 9 | *AC = 9 | BC = 9 | QR = 9 || Uyğunluq.
-A common side in two triangles is… | ignored | *an equal pair of sides | an angle | a test || Ortaq tərəf.
-Triangular frames are rigid because of… | ASA | *SSS | AAA | parallel lines || Sərtlik.
+Which is NOT a congruence test? | SAS | *AAA (three angles) | ASA | SSS || Angles.
+△ABC = △PQR, PR = 9 cm ⇒ … | AB = 9 | *AC = 9 | BC = 9 | QR = 9 || Correspondence.
+A common side in two triangles is… | ignored | *an equal pair of sides | an angle | a test || Common side.
+Triangular frames are rigid because of… | ASA | *SSS | AAA | parallel lines || Stiffness.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

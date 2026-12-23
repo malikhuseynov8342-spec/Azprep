@@ -96,7 +96,7 @@ When did the first issue of «Əkinçi» appear? :: **22 July 1875.**
 Name Bakikhanov's historical work. :: **«Gülüstani-İrəm» (1841).**
 Name two enlightenment ideas. :: **Education for all and fighting superstition (also justice, women's rights).**
 ## mcq
-Enlightenment considers the main way of progress to be… | wars | *education and science | trade only | magic || Maarifçilik.
+Enlightenment considers the main way of progress to be… | wars | *education and science | trade only | magic || Enlightenment.
 The first Azerbaijani newspaper is… | «Molla Nəsrəddin» | *«Əkinçi» | «Füyuzat» | «Kaspi» || Press.
 National Press Day is celebrated on… | 10 March | *22 July | 28 May | 1 January || Date.
 Which genre did enlighteners prefer? | epic dastan | *comedy and satire | ode to kings | mystic poem only || Means.

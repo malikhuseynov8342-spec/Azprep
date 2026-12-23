@@ -93,19 +93,19 @@ Which group is *kaş*? :: **Wish (arzu).**
 Is *ancaq* a particle in *Ancaq o gəldi* (only he came)? :: **Yes — limiting particle.**
 Insert an intensifying particle: *... mən sənə demişdim!* :: **Axı mən sənə demişdim!**
 ## mcq
-*Yalnız* is a … particle. | question | *limiting | wish | negation || Məhdudlaşdırıcı.
-Correct spelling: | bilirsən mi | *bilirsənmi | bilirsən-mi | bilirsənmı || Ahəng.
-A particle in a sentence is… | the subject | *not a sentence member | the predicate | an attribute || Rol.
-*Məhz o gəldi* — *məhz* is… | a conjunction | *a specifying particle | a pronoun | a postposition || Məhz.
+*Yalnız* is a … particle. | question | *limiting | wish | negation || Restrictive.
+Correct spelling: | bilirsən mi | *bilirsənmi | bilirsən-mi | bilirsənmı || Vowel harmony.
+A particle in a sentence is… | the subject | *not a sentence member | the predicate | an attribute || Role.
+*Məhz o gəldi* — *məhz* is… | a conjunction | *a specifying particle | a pronoun | a postposition || Exactly.
 ## written
 Explain the role of *də* in *Kitab da, dəftər də masadadır* and in *Sən də bilirsən ha!* :: **In the first sentence repeated *da...də* links homogeneous members — a conjunction; in the second *də* only adds emphasis to *sən* — a particle.**
 Write three sentences with particles of different groups. :: **For example: Hətta o da gəldi (intensifying). Yalnız bir sual qaldı (limiting). Kaş tez gələydin (wish).**
 ## assessment
-Which particle expresses a wish? | hətta | *kaş | yalnız | məgər || Arzu.
-*Məgər* is a … particle. | negation | *question | limiting | affirmation || Sual.
-*Heç* in *Heç kim gəlmədi* expresses… | a wish | *negation | a question | limitation || İnkar.
-The question particle is written… | separately | *together with the word | with a hyphen | before the word || Bitişik.
-*Bəli* is… | a conjunction | *an affirmation particle | an interjection | a modal word || Təsdiq.
+Which particle expresses a wish? | hətta | *kaş | yalnız | məgər || Wish.
+*Məgər* is a … particle. | negation | *question | limiting | affirmation || Question.
+*Heç* in *Heç kim gəlmədi* expresses… | a wish | *negation | a question | limitation || Negation.
+The question particle is written… | separately | *together with the word | with a hyphen | before the word || Joined.
+*Bəli* is… | a conjunction | *an affirmation particle | an interjection | a modal word || Affirmation.
 *Mən ki sənə demişdim!* — *ki* is… | a conjunction | *a particle | a postposition | a suffix || Ki.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.

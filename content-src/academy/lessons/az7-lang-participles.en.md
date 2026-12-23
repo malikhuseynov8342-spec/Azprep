@@ -94,20 +94,20 @@ Which suffix is in *solmuş gül*? :: **-muş (past, completed).**
 Correct: *getdikim yol*. :: **getdiyim yol**
 Find the participle phrase: *Bağda böyüyən ağaclar ucadır.* :: **Bağda böyüyən (ağaclar).**
 ## mcq
-A participle answers the question… | nə? | *hansı? | necə? | harada? || Sifət.
+A participle answers the question… | nə? | *hansı? | necə? | harada? || Adjective.
 *Oxuduğum* contains the suffix… | -an | *-dıq + possessive | -acaq | -ası || -duğ-um.
 *Görüləcək iş* shows… | the past | *the future | a lasting feature | the present || -əcək.
-A participle phrase in a sentence is… | the subject | *an attribute | the predicate | an address || Təyin.
+A participle phrase in a sentence is… | the subject | *an attribute | the predicate | an address || Attribute.
 ## written
 Combine into one sentence with a participle: *Biz dünən park saldıq. Park çox gözəldir.* :: **Dünən saldığımız park çox gözəldir.**
 Explain the difference between *Qonaq gəlmişdir* and *gəlmiş qonaq*. :: **In *Qonaq gəlmişdir* the -miş form is the predicate (a tense); in *gəlmiş qonaq* it describes the noun and answers *hansı?* — a participle.**
 ## assessment
 Which is a participle? | gəlmək | *gələn | gəlib | gələrək || -ən.
-Negative of *oxuyan*: | oxumaq | *oxumayan | oxumaz | oxumadan || Neqativ.
+Negative of *oxuyan*: | oxumaq | *oxumayan | oxumaz | oxumadan || Negative.
 *Axar su* — the suffix shows… | the future | *a lasting feature | necessity | the past only || -ar.
-*Getdiyimiz şəhər*: k → y occurs because… | of a consonant | *a vowel follows | of stress | of voice || Yazılış.
-Participle phrases are… | separated by commas | *not separated by commas | in quotation marks | separated by dashes || Durğu.
-*Oxuyanlar qalib gəldi* — *oxuyanlar* is… | an attribute | *a substantivised participle (subject) | a predicate | an adverb || İsimləşmə.
+*Getdiyimiz şəhər*: k → y occurs because… | of a consonant | *a vowel follows | of stress | of voice || Spelling.
+Participle phrases are… | separated by commas | *not separated by commas | in quotation marks | separated by dashes || Punctuation.
+*Oxuyanlar qalib gəldi* — *oxuyanlar* is… | an attribute | *a substantivised participle (subject) | a predicate | an adverb || Nominalisation.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

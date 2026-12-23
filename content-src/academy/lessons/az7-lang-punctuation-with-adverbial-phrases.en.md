@@ -95,17 +95,17 @@ Why is there no comma after *Birdən* in *Birdən qapı açıldı*? :: **It is a
 ## mcq
 A detached phrase between subject and predicate gets… | no commas | *commas on both sides | one comma before | a dash || Middle.
 *Uşaq gülə-gülə danışdı* has… | two commas | *no commas | one comma | a colon || Doubled.
-Homogeneous adverbial participles are separated by… | dashes | *commas | colons | nothing || Həmcins.
-Detachment means… | joining words | *setting off with pauses and commas | deleting words | using quotes || Xüsusiləşmə.
+Homogeneous adverbial participles are separated by… | dashes | *commas | colons | nothing || Homogeneous.
+Detachment means… | joining words | *setting off with pauses and commas | deleting words | using quotes || Isolation.
 ## written
 Explain why *Ana, qızını görüb, sevindi* has two commas. :: **The phrase *qızını görüb* stands between the subject and predicate and gives additional explanation; it is detached, so it is set off on both sides.**
 Write two sentences with the same adverbial participle — one with commas and one without. :: **For example: Uşaq qaçaraq gəldi (no commas). Uşaq, bütün yolu nəfəs almadan qaçaraq, evə çatdı (detached).**
 ## assessment
 Which sentence is punctuated correctly? | Uşaq, qaça-qaça, gəldi. | *Günəş, buludların arxasından çıxaraq, hər yeri işıqlandırdı. | Günəş buludların, arxasından çıxaraq hər yeri işıqlandırdı. | Günəş buludların arxasından, çıxaraq hər yeri işıqlandırdı. || Middle.
-*Birdən* is… | a detached phrase | *an adverbialised word | a participle | a conjunction || Zərf.
+*Birdən* is… | a detached phrase | *an adverbialised word | a participle | a conjunction || Adverb.
 A long phrase at the start is followed by… | a dash | *a comma | a colon | nothing || Start.
 Which needs no comma? | a long explanatory phrase | *a single form next to the predicate | homogeneous forms | a phrase between subject and predicate || Single.
-Participle phrases (*hansı?*)… | are always detached | *are not separated by commas | take a dash | take quotes || Feili sifət.
+Participle phrases (*hansı?*)… | are always detached | *are not separated by commas | take a dash | take quotes || Participle.
 The comma in *O, evə gəldi* is due to… | the adverbial participle | *the pronoun subject o | homogeneous members | a quotation || O.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.

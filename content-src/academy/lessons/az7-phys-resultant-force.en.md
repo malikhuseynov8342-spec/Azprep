@@ -90,20 +90,20 @@ Forces 8 N and 5 N act in opposite directions. Find R. :: **3 N towards the 8 N 
 A parachutist falls at constant speed. What is the resultant force? :: **Zero (balanced forces).**
 Engine force 3000 N, resistance 3000 N. How does the car move? :: **Uniformly (constant speed).**
 ## mcq
-Forces of 4 N and 6 N in the same direction give… | 2 N | *10 N | 24 N | 1.5 N || Toplama.
-Forces of 10 N → and 7 N ← give… | 17 N → | *3 N → | 3 N ← | 0 || Çıxma.
-If the resultant is zero, the body… | must stop | *keeps rest or uniform motion | speeds up | turns || Taraz.
-The unit of force is… | kg | *N | m/s | J || Vahid.
+Forces of 4 N and 6 N in the same direction give… | 2 N | *10 N | 24 N | 1.5 N || Addition.
+Forces of 10 N → and 7 N ← give… | 17 N → | *3 N → | 3 N ← | 0 || Subtraction.
+If the resultant is zero, the body… | must stop | *keeps rest or uniform motion | speeds up | turns || Balanced.
+The unit of force is… | kg | *N | m/s | J || Unit.
 ## written
 Explain why a car moving at constant speed still needs its engine working. :: **Friction and air resistance act against the motion; the engine force balances them so the resultant is zero and the speed stays constant. Without the engine the resultant would point backwards and the car would slow down.**
 Three forces act on a box: 12 N to the right, 5 N to the right and 20 N to the left. Find R and describe the motion if the box was at rest. :: **R = 20 − 17 = 3 N to the left; the box starts moving to the left (if friction does not prevent it).**
 ## assessment
-A resultant force replaces… | one force | *several forces | the mass | the speed || Tərif.
-In a tug-of-war 500 N vs 520 N, R = … | 1020 N | *20 N towards 520 N | 0 | 20 N towards 500 N || Çıxma.
-A book at rest on a table: gravity and support are… | different | *balanced | added | zero each || Taraz.
-If R ≠ 0, the speed… | stays the same | *changes | is always zero | doubles || Dəyişir.
+A resultant force replaces… | one force | *several forces | the mass | the speed || Definition.
+In a tug-of-war 500 N vs 520 N, R = … | 1020 N | *20 N towards 520 N | 0 | 20 N towards 500 N || Subtraction.
+A book at rest on a table: gravity and support are… | different | *balanced | added | zero each || Balanced.
+If R ≠ 0, the speed… | stays the same | *changes | is always zero | doubles || Changes.
 Forces 6 N, 6 N in the same direction and 12 N opposite give… | 24 N | *0 | 12 N | 6 N || 12 − 12.
-A dynamometer pulled with 10 N from each end shows… | 20 N | *10 N | 0 | 5 N || Təcrübə.
+A dynamometer pulled with 10 N from each end shows… | 20 N | *10 N | 0 | 5 N || Experiment.
 ## sources
 - Azerbaijan Ministry of Science and Education — Physics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Physics curriculum, grades 6–11.

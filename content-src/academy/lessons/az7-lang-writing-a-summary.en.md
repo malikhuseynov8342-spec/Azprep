@@ -94,20 +94,20 @@ Should an annotation reveal the ending? :: **No.**
 Complete: *Kitab ... üçün nəzərdə tutulub.* :: **For example: Kitab gənc oxucular üçün nəzərdə tutulub.**
 How many sentences does an annotation usually have? :: **About 3–6.**
 ## mcq
-An annotation is… | a full retelling | *a brief description of a work | a poem | a dialogue || Annotasiya.
+An annotation is… | a full retelling | *a brief description of a work | a poem | a dialogue || Summary.
 An annotation does NOT… | name the author | *reveal the ending | state the topic | name the audience || Spoiler.
-A text evaluating a work with arguments is a… | retelling | *review | annotation | plan || Rəy.
-The style of an annotation is… | very emotional | *neutral and informative | poetic | conversational || Üslub.
+A text evaluating a work with arguments is a… | retelling | *review | annotation | plan || Opinion.
+The style of an annotation is… | very emotional | *neutral and informative | poetic | conversational || Style.
 ## written
 Explain the difference between an annotation and a retelling. :: **A retelling tells the content in order with events and details; an annotation only briefly characterises the work (author, topic, main idea, audience) and does not reveal the plot or ending.**
 Write an annotation (4–5 sentences) for a book you have read recently. :: **Answers vary. A good annotation names the author and title, genre and topic, the main idea, one interesting feature and the intended audience, without revealing the ending.**
 ## assessment
-Which sentence fits an annotation? | Sonda qəhrəman ölür. | *Kitab dostluq və sədaqət haqqındadır. | Bu, həyatımda oxuduğum ən super kitabdır!!! | Birinci fəsildə o, səhər yeməyi yedi. || Neytral.
-Where are annotations often found? | in dictionaries only | *on book covers and in catalogues | on road signs | in recipes || Yer.
-*Məqalədə ... haqqında məlumat verilir* states the… | ending | *topic | audience | author || Mövzu.
-An annotation is usually… | 3–6 pages | *3–6 sentences | one word | 20 paragraphs || Həcm.
-A recommendatory annotation also… | reveals the ending | *advises why to read the work | lists all characters | gives the price || Tövsiyə.
-Which element answers "for whom?" | genre | *audience | title | topic || Oxucu.
+Which sentence fits an annotation? | Sonda qəhrəman ölür. | *Kitab dostluq və sədaqət haqqındadır. | Bu, həyatımda oxuduğum ən super kitabdır!!! | Birinci fəsildə o, səhər yeməyi yedi. || Neutral.
+Where are annotations often found? | in dictionaries only | *on book covers and in catalogues | on road signs | in recipes || Place.
+*Məqalədə ... haqqında məlumat verilir* states the… | ending | *topic | audience | author || Topic.
+An annotation is usually… | 3–6 pages | *3–6 sentences | one word | 20 paragraphs || Length.
+A recommendatory annotation also… | reveals the ending | *advises why to read the work | lists all characters | gives the price || Recommendation.
+Which element answers "for whom?" | genre | *audience | title | topic || Reader.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Subject curriculum (standards) for Azerbaijani language, grades 5–9.

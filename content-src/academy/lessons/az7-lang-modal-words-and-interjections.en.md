@@ -96,20 +96,20 @@ Which group is *deyəsən*? :: **Assumption (ehtimal).**
 Punctuate: *Ura biz qalib gəldik* :: **Ura, biz qalib gəldik! / Ura! Biz qalib gəldik!**
 Is *afərin* a modal word or an interjection? :: **An interjection (approval).**
 ## mcq
-*Şübhəsiz* expresses… | doubt | *certainty | pain | a call || Qətiyyət.
-A modal word in a sentence is… | the subject | *not a sentence member | an adverbial | the predicate || Rol.
-*Hey* is a(n)… | emotional interjection | *imperative interjection | modal word | particle || Əmr-xitab.
-Correct spelling: | ha ha ha | *ha-ha-ha | hahaha | ha, ha, ha || Defis.
+*Şübhəsiz* expresses… | doubt | *certainty | pain | a call || Certainty.
+A modal word in a sentence is… | the subject | *not a sentence member | an adverbial | the predicate || Role.
+*Hey* is a(n)… | emotional interjection | *imperative interjection | modal word | particle || Imperative-address.
+Correct spelling: | ha ha ha | *ha-ha-ha | hahaha | ha, ha, ha || Hyphen.
 ## written
 Explain the difference between *bəlkə* and *ah*. :: ***Bəlkə* is a modal word: it shows the speaker's assumption about what is said; *ah* is an interjection: it directly expresses a feeling (pain, regret, admiration).**
 Write a short dialogue (3–4 lines) with two modal words and two interjections. :: **For example: — Ah, nə gözəl gündür! — Bəli, amma, deyəsən, axşam yağış yağacaq. — Eh, təəssüf ki, gəzinti alınmayacaq. — Əlbəttə, alınacaq — çətir götürərik!**
 ## assessment
-Which is a modal word? | ura | *bəlkə | hey | of || Ehtimal.
-*Təəssüf ki* expresses… | certainty | *feeling (regret) | order | a call || Hiss.
-A modal word in the middle of a sentence is… | not separated | *set off by commas on both sides | followed by a dash | in quotes || Vergül.
-*Ura səsləri ucaldı* — *ura* is… | an interjection | *a substantivised interjection (attribute) | a modal word | a particle || İsimləşmə.
-*Beləliklə* shows… | doubt | *order of thoughts (conclusion) | pain | joy || Sıra.
-*Məncə* shows… | certainty | *the source (opinion) | a call | surprise || Mənbə.
+Which is a modal word? | ura | *bəlkə | hey | of || Probability.
+*Təəssüf ki* expresses… | certainty | *feeling (regret) | order | a call || Feeling.
+A modal word in the middle of a sentence is… | not separated | *set off by commas on both sides | followed by a dash | in quotes || Comma.
+*Ura səsləri ucaldı* — *ura* is… | an interjection | *a substantivised interjection (attribute) | a modal word | a particle || Nominalisation.
+*Beləliklə* shows… | doubt | *order of thoughts (conclusion) | pain | joy || Order.
+*Məncə* shows… | certainty | *the source (opinion) | a call | surprise || Source.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

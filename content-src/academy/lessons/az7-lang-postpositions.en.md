@@ -91,20 +91,20 @@ Correct: *sən kimi*. :: **sənin kimi**
 Join: *qardaşı ilə*. :: **qardaşıyla**
 Is *sonra* a postposition in *Sonra yağış başladı*? :: **No — it is an adverb (no case word before it).**
 ## mcq
-Postpositions in Azerbaijani come… | before the noun | *after the word | inside the word | only at the start || Qoşma.
-*Görə* requires the… | ablative | *dative | nominative | genitive || Yönlük.
+Postpositions in Azerbaijani come… | before the noun | *after the word | inside the word | only at the start || Postposition.
+*Görə* requires the… | ablative | *dative | nominative | genitive || Dative.
 Correct form: | mən ilə | *mənim ilə | məndən ilə | mənə ilə || Pronoun.
-*Səhərdən bəri* expresses… | purpose | *time | comparison | direction || Bəri.
+*Səhərdən bəri* expresses… | purpose | *time | comparison | direction || Since.
 ## written
 Explain why *kimi* is a pronoun in *Kimi gördün?* but a postposition in *aslan kimi*. :: **In *Kimi gördün?* it asks about a person (accusative of *kim*); in *aslan kimi* it follows a noun and expresses comparison without its own meaning — a postposition.**
 Write three sentences with postpositions from different case groups. :: **For example: Dostum üçün hədiyyə aldım (nominative). Dənizə doğru getdik (dative). Dərsdən sonra futbol oynadıq (ablative).**
 ## assessment
-Which postposition takes the ablative? | üçün | *başqa | görə | kimi || Çıxışlıq.
-A postposition in a sentence… | is a separate member | *forms one member with its word | is always the subject | is the predicate || Rol.
-*Atasıyla* contains… | -dan | *joined ilə | üçün | kimi || İlə.
-*Tarixə dair* expresses… | time | *topic | cause | company || Dair.
-Postpositions are… | independent words | *auxiliary words | verbs | adjectives || Köməkçi.
-Correct spelling: | vətənüçün | *vətən üçün | vətən-üçün | vətənüçin || Ayrı.
+Which postposition takes the ablative? | üçün | *başqa | görə | kimi || Ablative.
+A postposition in a sentence… | is a separate member | *forms one member with its word | is always the subject | is the predicate || Role.
+*Atasıyla* contains… | -dan | *joined ilə | üçün | kimi || With.
+*Tarixə dair* expresses… | time | *topic | cause | company || About.
+Postpositions are… | independent words | *auxiliary words | verbs | adjectives || Auxiliary.
+Correct spelling: | vətənüçün | *vətən üçün | vətən-üçün | vətənüçin || Separate.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

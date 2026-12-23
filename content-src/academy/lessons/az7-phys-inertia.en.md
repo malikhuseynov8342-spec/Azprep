@@ -94,20 +94,20 @@ Which is harder to stop at equal speed: a truck or a car? :: **A truck (greater 
 Why are seat belts needed? :: **To stop the body from moving forward by inertia during sudden braking.**
 Who first showed that motion continues without a push? :: **Galileo Galilei.**
 ## mcq
-Inertia is… | a force | *keeping speed when nothing acts | friction | weight || Ətalət.
-The measure of inertness is… | speed | *mass | volume | time || Kütlə.
+Inertia is… | a force | *keeping speed when nothing acts | friction | weight || Inertia.
+The measure of inertness is… | speed | *mass | volume | time || Mass.
 When a bus starts, passengers lean… | forward | *backward | up | sideways || Geri.
-Newton's first law is the law of… | gravity | *inertia | pressure | energy || I qanun.
+Newton's first law is the law of… | gravity | *inertia | pressure | energy || First law.
 ## written
 Explain why a car cannot stop instantly. :: **By inertia the car keeps moving; the brakes and friction need time and distance to reduce its speed, and the greater the speed and mass, the longer the braking distance.**
 Give two examples of useful inertia and two of harmful inertia. :: **Useful: beating dust from a carpet, shaking down a thermometer. Harmful: passengers hit during sudden braking, skidding cars on ice.**
 ## assessment
-A coin stays on a glass when the card is flicked because of… | gravity | *inertia | friction | pressure || Ətalət.
-Which body has the greatest inertness? | a bicycle | *a loaded train | a ball | a feather || Kütlə.
-Aristotle thought that… | motion continues by itself | *a body moves only while pushed | there is no friction | mass is inertia || Tarix.
-In a sharp left turn passengers are pressed… | left | *right | forward | down || Dönmə.
-If all forces on a moving body are balanced, it… | stops | *moves uniformly in a straight line | speeds up | turns || Qanun.
-What stops a rolling ball on grass? | inertia | *friction and resistance | mass | speed || Sürtünmə.
+A coin stays on a glass when the card is flicked because of… | gravity | *inertia | friction | pressure || Inertia.
+Which body has the greatest inertness? | a bicycle | *a loaded train | a ball | a feather || Mass.
+Aristotle thought that… | motion continues by itself | *a body moves only while pushed | there is no friction | mass is inertia || Date.
+In a sharp left turn passengers are pressed… | left | *right | forward | down || Turning.
+If all forces on a moving body are balanced, it… | stops | *moves uniformly in a straight line | speeds up | turns || Law.
+What stops a rolling ball on grass? | inertia | *friction and resistance | mass | speed || Friction.
 ## sources
 - Azerbaijan Ministry of Science and Education — Physics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Physics curriculum, grades 6–11.

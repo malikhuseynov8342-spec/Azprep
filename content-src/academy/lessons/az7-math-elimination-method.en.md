@@ -98,20 +98,20 @@ Solve { 3x + 2y = 8; x + 2y = 4 }. :: **(2; 1)**
 Solve { 2x + 5y = 1; 3x − 5y = 14 }. :: **(3; −1)**
 What do you get for { x − y = 1; 2x − 2y = 5 }? :: **0 = 3 — no solutions.**
 ## mcq
-In { 4x + y = 9; 2x − y = 3 } we should… | subtract | *add | multiply by 0 | divide || Əks əmsallar.
-After adding { x + 3y = 7; −x + y = 1 } we get… | 2x = 8 | *4y = 8 | 4y = 6 | 0 = 8 || Toplama.
-To eliminate x in { 2x + y = 5; 3x − 2y = 4 } multiply… | only the first by 2 | *the first by 3 and the second by −2 | both by 0 | the second by 2 || Vuruqlar.
-0 = 0 after adding means… | no solutions | *infinitely many solutions | one solution | error || Xüsusi hal.
+In { 4x + y = 9; 2x − y = 3 } we should… | subtract | *add | multiply by 0 | divide || Opposite coefficients.
+After adding { x + 3y = 7; −x + y = 1 } we get… | 2x = 8 | *4y = 8 | 4y = 6 | 0 = 8 || Addition.
+To eliminate x in { 2x + y = 5; 3x − 2y = 4 } multiply… | only the first by 2 | *the first by 3 and the second by −2 | both by 0 | the second by 2 || Factors.
+0 = 0 after adding means… | no solutions | *infinitely many solutions | one solution | error || Special case.
 ## written
 Explain when elimination is more convenient than substitution. :: **When no variable has coefficient ±1 (expressing would give fractions) or when the coefficients of one variable are already opposite or equal, elimination avoids fractions and is faster.**
 Solve { 3x + 4y = 18; 5x − 2y = 4 } by elimination and check. :: **Second × 2: 10x − 4y = 8; add: 13x = 26 → x = 2; 6 + 4y = 18 → y = 3. Check: 6 + 12 = 18 ✓, 10 − 6 = 4 ✓. Answer (2; 3).**
 ## assessment
 { 2x + y = 10; 2x − y = 2 } → x = … | 2 | *3 | 4 | 6 || 4x = 12.
-In { x + 2y = 7; x − y = 1 } subtracting gives… | 3x = 6 | *3y = 6 | y = 8 | 2x = 8 || Çıxma.
-Multiplying x − y = 2 by 3 gives… | 3x − y = 6 | *3x − 3y = 6 | 3x − 3y = 2 | x − 3y = 6 || Bütün tənlik.
+In { x + 2y = 7; x − y = 1 } subtracting gives… | 3x = 6 | *3y = 6 | y = 8 | 2x = 8 || Subtraction.
+Multiplying x − y = 2 by 3 gives… | 3x − y = 6 | *3x − 3y = 6 | 3x − 3y = 2 | x − 3y = 6 || Whole equation.
 { x + y = 3; x + y = 4 } has… | one solution | *no solutions | infinitely many | two solutions || 0 = 1.
-The elimination method is the basis of… | Pythagoras' theorem | *Gaussian elimination in computers | the area formula | percentages || Tətbiq.
-The solution of { x + y = 5; x − y = 1 } is… | (2; 3) | *(3; 2) | (4; 1) | (5; 0) || Hesabla.
+The elimination method is the basis of… | Pythagoras' theorem | *Gaussian elimination in computers | the area formula | percentages || Application.
+The solution of { x + y = 5; x − y = 1 } is… | (2; 3) | *(3; 2) | (4; 1) | (5; 0) || Calculate.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

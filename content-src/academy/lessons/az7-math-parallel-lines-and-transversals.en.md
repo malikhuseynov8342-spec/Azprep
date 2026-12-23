@@ -99,19 +99,19 @@ a ∥ b; one co-interior angle is 72°. Find the other. :: **108°**
 Alternate interior angles are 40° and 40°. Are the lines parallel? :: **Yes (test).**
 a ∥ b; co-interior angles are 3x and 2x. Find them. :: **108° and 72°**
 ## mcq
-Parallel lines… | intersect at one point | *do not intersect | are always vertical | form right angles || Paralel.
-If a ∥ b, alternate interior angles are… | supplementary | *equal | always 90° | different || Çarpaz.
-Co-interior angles at parallel lines sum to… | 90° | *180° | 360° | 0° || Birtərəfli.
-If corresponding angles are equal, the lines are… | perpendicular | *parallel | intersecting | the same || Əlamət.
+Parallel lines… | intersect at one point | *do not intersect | are always vertical | form right angles || Parallel.
+If a ∥ b, alternate interior angles are… | supplementary | *equal | always 90° | different || Alternate.
+Co-interior angles at parallel lines sum to… | 90° | *180° | 360° | 0° || Same-side.
+If corresponding angles are equal, the lines are… | perpendicular | *parallel | intersecting | the same || Test.
 ## written
 Explain the difference between a property and a test of parallel lines. :: **A property starts from a ∥ b and states facts about angles; a test starts from a fact about angles and concludes that a ∥ b — it is the converse statement.**
 a ∥ b, ∠1 = 58° (upper right at a). Find all eight angles. :: **∠1 = ∠3 = ∠5 = ∠7 = 58°; ∠2 = ∠4 = ∠6 = ∠8 = 122°.**
 ## assessment
 A transversal crossing two lines forms… | 4 angles | *8 angles | 6 angles | 2 angles || 8.
-∠3 and ∠5 (inside, opposite sides) are… | corresponding | *alternate interior | co-interior | vertical || Ad.
+∠3 and ∠5 (inside, opposite sides) are… | corresponding | *alternate interior | co-interior | vertical || Name.
 a ∥ b, co-interior angle 95°; the other is… | 95° | *85° | 105° | 180° || 180 − 95.
 Two lines perpendicular to the same line are… | intersecting | *parallel | perpendicular to each other | identical || ⊥.
-Through a point outside a line you can draw … parallels. | two | *exactly one | none | infinitely many || Aksiom.
+Through a point outside a line you can draw … parallels. | two | *exactly one | none | infinitely many || Axiom.
 Co-interior angles 110° and 80° mean the lines… | are parallel | *are not parallel | are perpendicular | coincide || 190 ≠ 180.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

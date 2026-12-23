@@ -94,20 +94,20 @@ Expand (a − 6)². :: **a² − 12a + 36**
 Multiply (3m − 2)(3m + 2). :: **9m² − 4**
 Calculate 101 · 99 mentally. :: **100² − 1 = 9999**
 ## mcq
-(x + 4)² = … | x² + 16 | *x² + 8x + 16 | x² + 4x + 16 | x² + 8x + 8 || Cəm.
-(a − 1)(a + 1) = … | a² + 1 | *a² − 1 | a² − 2a + 1 | a − 1 || Fərq.
-(y − 3)² = … | y² − 9 | *y² − 6y + 9 | y² − 6y − 9 | y² + 9 || Fərqin kvadratı.
+(x + 4)² = … | x² + 16 | *x² + 8x + 16 | x² + 4x + 16 | x² + 8x + 8 || Sum.
+(a − 1)(a + 1) = … | a² + 1 | *a² − 1 | a² − 2a + 1 | a − 1 || Difference.
+(y − 3)² = … | y² − 9 | *y² − 6y + 9 | y² − 6y − 9 | y² + 9 || Square of a difference.
 The middle term of (2a + 5)² is… | 10a | *20a | 25 | 4a² || 2·2a·5.
 ## written
 Prove the formula (a − b)² = a² − 2ab + b². :: **(a − b)² = (a − b)(a − b) = a² − ab − ab + b² = a² − 2ab + b².**
 Calculate 48² using a formula. :: **48² = (50 − 2)² = 2500 − 200 + 4 = 2304.**
 ## assessment
-Which is a perfect square trinomial? | x² + 4 | *x² + 10x + 25 | x² + 5x + 25 | x² − 25 || Tam kvadrat.
-(5 − x)(5 + x) = … | 25 + x² | *25 − x² | 25 − 10x + x² | 10 − x² || Kvadratlar fərqi.
+Which is a perfect square trinomial? | x² + 4 | *x² + 10x + 25 | x² + 5x + 25 | x² − 25 || Perfect square.
+(5 − x)(5 + x) = … | 25 + x² | *25 − x² | 25 − 10x + x² | 10 − x² || Difference of squares.
 (x² − 1)² = … | x⁴ − 1 | *x⁴ − 2x² + 1 | x⁴ + 1 | x² − 2x + 1 || a = x².
 99² = … | 9999 | *9801 | 9081 | 9901 || (100 − 1)².
-a² − 16 = … | (a − 4)² | *(a − 4)(a + 4) | (a + 4)² | (a − 8)(a + 2) || Tərsinə.
-(3a + b)² − (3a − b)² = … | 2b² | *12ab | 6ab | 0 || Sadələşdir.
+a² − 16 = … | (a − 4)² | *(a − 4)(a + 4) | (a + 4)² | (a − 8)(a + 2) || Reverse.
+(3a + b)² − (3a − b)² = … | 2b² | *12ab | 6ab | 0 || Simplify.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

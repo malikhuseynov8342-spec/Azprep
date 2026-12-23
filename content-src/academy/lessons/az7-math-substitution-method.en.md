@@ -97,20 +97,20 @@ Solve { x + y = 10; x − y = 4 }. :: **(7; 3)**
 Is (1; 2) a solution of { x + y = 3; 2x − y = 1 }? :: **No: 2 − 2 = 0 ≠ 1.**
 Solve { x = 3y; x + y = 8 }. :: **(6; 2)**
 ## mcq
-A solution of a system must satisfy… | one equation | *every equation | none | only the first || Sistem.
-In { x + y = 5; 3x − 2y = 0 } it is easiest to express… | x from the second | *x or y from the first | y from the second | nothing || Əmsal 1.
-After substitution we get an equation with… | two variables | *one variable | three variables | no variables || İdeya.
-0 = 4 after substitution means… | one solution | *no solutions | infinitely many | x = 4 || Xüsusi hal.
+A solution of a system must satisfy… | one equation | *every equation | none | only the first || System.
+In { x + y = 5; 3x − 2y = 0 } it is easiest to express… | x from the second | *x or y from the first | y from the second | nothing || Coefficient 1.
+After substitution we get an equation with… | two variables | *one variable | three variables | no variables || Idea.
+0 = 4 after substitution means… | one solution | *no solutions | infinitely many | x = 4 || Special case.
 ## written
 Explain why it is important to check the answer in both equations. :: **A mistake in one step may give a pair that satisfies only one equation; checking both guarantees that the pair is really a solution of the system.**
 Solve by substitution { 2x + y = 11; 3x − 2y = 6 } and check. :: **y = 11 − 2x; 3x − 2(11 − 2x) = 6 → 7x = 28 → x = 4, y = 3. Check: 8 + 3 = 11 ✓, 12 − 6 = 6 ✓. Answer (4; 3).**
 ## assessment
-Solve { y = 2x; 3x + y = 15 }. | (2; 4) | *(3; 6) | (5; 10) | (1; 2) || Hesabla.
-{ x − y = 2; x + y = 8 } has solution… | (3; 5) | *(5; 3) | (6; 2) | (4; 4) || Yoxla.
-From x + 3y = 7 we express… | x = 3y − 7 | *x = 7 − 3y | y = 7 − x | x = 7 + 3y || İfadə.
-The graphical meaning of the solution is… | the y-intercept | *the intersection point of two lines | the origin | the slope || Qrafik.
+Solve { y = 2x; 3x + y = 15 }. | (2; 4) | *(3; 6) | (5; 10) | (1; 2) || Calculate.
+{ x − y = 2; x + y = 8 } has solution… | (3; 5) | *(5; 3) | (6; 2) | (4; 4) || Check.
+From x + 3y = 7 we express… | x = 3y − 7 | *x = 7 − 3y | y = 7 − x | x = 7 + 3y || Expression.
+The graphical meaning of the solution is… | the y-intercept | *the intersection point of two lines | the origin | the slope || Graph.
 { x + y = 2; 2x + 2y = 4 } has… | no solutions | *infinitely many solutions | one solution | two solutions || 0 = 0.
-A common mistake is forgetting… | the variable | *brackets when substituting | the brace | the equals sign || Mötərizə.
+A common mistake is forgetting… | the variable | *brackets when substituting | the brace | the equals sign || Brackets.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

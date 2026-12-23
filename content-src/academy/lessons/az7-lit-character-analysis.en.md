@@ -104,20 +104,20 @@ Name three means of creating a character. :: **Portrait, speech, actions (also i
 Is Haji Gara a type? Of whom? :: **Yes — a type of miser.**
 What must support every claim in an analysis? :: **Evidence from the text (quotations, episodes).**
 ## mcq
-A description of appearance is a… | monologue | *portrait | plot | remark || Portret.
-A character opposing the hero is the… | narrator | *antagonist | prototype | author || Antaqonist.
-A character embodying features of a group is a… | prototype | *type | narrator | chorus || Tip.
-The most revealing actions usually happen in the… | exposition | *climax | title | epilogue only || Kulminasiya.
+A description of appearance is a… | monologue | *portrait | plot | remark || Portrait.
+A character opposing the hero is the… | narrator | *antagonist | prototype | author || Antagonist.
+A character embodying features of a group is a… | prototype | *type | narrator | chorus || Type.
+The most revealing actions usually happen in the… | exposition | *climax | title | epilogue only || Climax.
 ## written
 Explain why actions reveal a character better than the author's words. :: **Actions show what a person really chooses to do, especially in difficult moments; readers can judge for themselves, while the author's description only tells us what to think.**
 Write a short analysis (5–6 sentences) of a character from a book you read. :: **Answers vary. A good analysis names the character's role, gives portrait and speech details, describes key actions and relationships, states the author's attitude and supports claims with episodes.**
 ## assessment
 Which is NOT a means of characterisation? | portrait | *rhyme scheme | speech | actions || Means.
-A real person behind a character is a… | type | *prototype | narrator | antagonist || Prototip.
-A character who changes during the work is… | static | *dynamic | secondary only | negative only || Dinamik.
+A real person behind a character is a… | type | *prototype | narrator | antagonist || Prototype.
+A character who changes during the work is… | static | *dynamic | secondary only | negative only || Dynamic.
 Retelling the plot instead of analysing is a… | good method | *common mistake | type | climax || Mistake.
-Positive and negative characters are divided by… | length | *moral qualities and the author's attitude | names | age || Müsbət/mənfi.
-Majnun's devotion is revealed mainly through his… | clothes | *inner world and actions | house | money || Məcnun.
+Positive and negative characters are divided by… | length | *moral qualities and the author's attitude | names | age || Positive/negative.
+Majnun's devotion is revealed mainly through his… | clothes | *inner world and actions | house | money || Majnun.
 ## sources
 - Azerbaijan Ministry of Science and Education — Literature textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Literature named after Nizami — «Ədəbiyyatşünaslıq terminləri lüğəti».

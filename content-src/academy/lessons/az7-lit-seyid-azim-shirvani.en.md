@@ -91,12 +91,12 @@ Name two targets of his satire. :: **Ignorance and fanaticism (also hypocrisy, i
 Seyid Azim lived in… | 1494–1556 | *1835–1888 | 1717–1797 | 1862–1911 || Dates.
 His lyric poetry continues the tradition of… | Akhundzade | *Fuzuli | Vagif | Sabir || Ghazal.
 A new-method school taught… | only religion | *secular subjects as well | only music | nothing || School.
-He published poems in the newspaper… | «Molla Nəsrəddin» | *«Əkinçi» | «Kommunist» | «Füyuzat» || Əkinçi.
+He published poems in the newspaper… | «Molla Nəsrəddin» | *«Əkinçi» | «Kommunist» | «Füyuzat» || Akinchi.
 ## written
 Explain why Seyid Azim is called an enlightener. :: **He opened a modern school, taught secular subjects, wrote a reading book, criticised ignorance and fanaticism in satire and called people, including girls, to study science.**
 Compare Seyid Azim's ghazals and his satires (2–3 sentences). :: **His ghazals are lyrical, about love and beauty, in refined language and aruz. His satires are sharp and humorous, in simple language, ridiculing social vices. Both aim to touch the reader — one through feeling, the other through laughter.**
 ## assessment
-Seyid Azim's homeland is… | Ganja | *Shamakhi | Shusha | Nakhchivan || Şamaxı.
+Seyid Azim's homeland is… | Ganja | *Shamakhi | Shusha | Nakhchivan || Shamakhi.
 He studied in… | Paris | *Baghdad and Cairo | Moscow | Istanbul only || Education.
 «Tacül-kütüb» is… | a ghazal | *a reading book | a comedy | a newspaper || Book.
 Which is a target of his satire? | science | *hypocritical clerics | education | honesty || Satire.

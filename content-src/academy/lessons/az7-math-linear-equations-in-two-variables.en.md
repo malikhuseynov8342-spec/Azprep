@@ -92,20 +92,20 @@ Express y from 4x + y = 9. :: **y = 9 − 4x**
 Find two solutions of x − 2y = 4. :: **For example (4; 0) and (0; −2).**
 Find natural solutions of x + 2y = 6. :: **(4; 1), (2; 2) (and (6; 0), (0; 3) if zero is allowed).**
 ## mcq
-A solution of ax + by = c is… | one number | *a pair of numbers | a line | an expression || Cüt.
-Which pair solves x + y = 5? | (2; 2) | *(1; 4) | (5; 5) | (3; 3) || Yoxla.
-The graph of 2x + 3y = 6 is… | a parabola | *a straight line | a circle | a point || Qrafik.
-How many solutions does x − y = 1 have? | none | *infinitely many | one | two || Say.
+A solution of ax + by = c is… | one number | *a pair of numbers | a line | an expression || Pair.
+Which pair solves x + y = 5? | (2; 2) | *(1; 4) | (5; 5) | (3; 3) || Check.
+The graph of 2x + 3y = 6 is… | a parabola | *a straight line | a circle | a point || Graph.
+How many solutions does x − y = 1 have? | none | *infinitely many | one | two || Count.
 ## written
 Explain why a linear equation in two variables has infinitely many solutions. :: **For any chosen value of x we can calculate the corresponding y from y = (c − ax)/b; there are infinitely many values of x, so there are infinitely many pairs.**
 Pens cost 1 manat, notebooks 3 manat; Elvin spent 10 manat. Write the equation and find all natural solutions. :: **x + 3y = 10 (x pens, y notebooks): (7; 1), (4; 2), (1; 3).**
 ## assessment
-Which equation is linear in two variables? | x² + y = 3 | *3x − 2y = 7 | xy = 4 | x + 1/y = 2 || Xətti.
-(−1; 3) is a solution of… | x + y = 4 | *2x + y = 1 | x − y = 2 | 3x + y = 3 || Yoxla.
-From 5x + y = 8, y = … | 5x − 8 | *8 − 5x | 8 + 5x | (8 − y)/5 || İfadə.
-3x = 9 (b = 0) gives a… | horizontal line | *vertical line x = 3 | point | parabola || Xüsusi hal.
+Which equation is linear in two variables? | x² + y = 3 | *3x − 2y = 7 | xy = 4 | x + 1/y = 2 || Linear.
+(−1; 3) is a solution of… | x + y = 4 | *2x + y = 1 | x − y = 2 | 3x + y = 3 || Check.
+From 5x + y = 8, y = … | 5x − 8 | *8 − 5x | 8 + 5x | (8 − y)/5 || Expression.
+3x = 9 (b = 0) gives a… | horizontal line | *vertical line x = 3 | point | parabola || Special case.
 The line x + 2y = 4 meets the y-axis at… | (4; 0) | *(0; 2) | (0; 4) | (2; 0) || x = 0.
-To get one answer, we usually need… | one more variable | *a second equation | a graph only | a calculator || Sistem.
+To get one answer, we usually need… | one more variable | *a second equation | a graph only | a calculator || System.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

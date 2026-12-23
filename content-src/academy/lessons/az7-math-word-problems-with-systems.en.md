@@ -96,20 +96,20 @@ The sum of two numbers is 18, their difference 4. Find them. :: **11 and 7**
 10 heads and 32 legs of chickens and rabbits. How many of each? :: **4 chickens, 6 rabbits.**
 A boat: 30 km downstream in 2 h, back in 3 h. Find v and u. :: **v = 12.5 km/h, u = 2.5 km/h.**
 ## mcq
-The first step in a word problem is… | to solve | *to denote the unknowns | to check | to write the answer || Addım 1.
-Downstream speed equals… | v − u | *v + u | v · u | u − v || Axın.
-"One number is 4 times the other" is written as… | x + 4 = y | *x = 4y | x − y = 4 | 4x + y = 0 || Tərcümə.
-An answer "−3 people" means… | it is correct | *there is a mistake or no solution | the problem is easy | add 3 || Məna.
+The first step in a word problem is… | to solve | *to denote the unknowns | to check | to write the answer || Step 1.
+Downstream speed equals… | v − u | *v + u | v · u | u − v || Current.
+"One number is 4 times the other" is written as… | x + 4 = y | *x = 4y | x − y = 4 | 4x + y = 0 || Translation.
+An answer "−3 people" means… | it is correct | *there is a mistake or no solution | the problem is easy | add 3 || Meaning.
 ## written
 Explain why each equation must come from a different condition. :: **Two equations from the same condition are equivalent and give infinitely many solutions; only two independent conditions determine a single pair.**
 Solve: a rectangle's perimeter is 36 cm and its length is twice its width. Find the sides. :: **2(a + b) = 36, a = 2b → 2(3b) = 36 → b = 6, a = 12. Answer: 12 cm and 6 cm.**
 ## assessment
 x + y = 20, x − y = 6 → x = … | 7 | *13 | 14 | 10 || 2x = 26.
-In "8 tickets for 25 manat (adult 5, child 2)" the second equation is… | x + y = 25 | *5x + 2y = 25 | 5x + 2y = 8 | x − y = 3 || Pul.
-A father is 4 times older than his son: y = … | x + 4 | *4x | x/4 | 4 − x || Yaş.
-Which answer is meaningful for "number of rabbits"? | −2 | *5 | 2.5 | 0.3 || Məna.
+In "8 tickets for 25 manat (adult 5, child 2)" the second equation is… | x + y = 25 | *5x + 2y = 25 | 5x + 2y = 8 | x − y = 3 || Money.
+A father is 4 times older than his son: y = … | x + 4 | *4x | x/4 | 4 − x || Age.
+Which answer is meaningful for "number of rabbits"? | −2 | *5 | 2.5 | 0.3 || Meaning.
 Upstream speed of a boat (v = 15, u = 3) is… | 18 | *12 | 45 | 5 || v − u.
-The final step is… | denoting variables | *writing the answer in words | multiplying equations | drawing axes || Cavab.
+The final step is… | denoting variables | *writing the answer in words | multiplying equations | drawing axes || Answer.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

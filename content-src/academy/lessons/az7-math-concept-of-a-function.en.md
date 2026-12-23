@@ -94,20 +94,20 @@ For y = 3x + 1 find x if y = 16. :: **x = 5**
 Does (−2; 4) lie on y = x²? :: **Yes: (−2)² = 4.**
 State the domain of y = 1/(x − 2). :: **All x except 2.**
 ## mcq
-In a function each x corresponds to… | two y | *exactly one y | no y | any number of y || Tərif.
-If f(x) = x² − 4, f(2) = … | 4 | *0 | −4 | 8 || Qiymət.
-The graph of a function is a set of… | numbers | *points (x; f(x)) | lines only | formulas || Qrafik.
-The domain of y = 1/x excludes… | 1 | *0 | −1 | all negatives || Təyin oblastı.
+In a function each x corresponds to… | two y | *exactly one y | no y | any number of y || Definition.
+If f(x) = x² − 4, f(2) = … | 4 | *0 | −4 | 8 || Value.
+The graph of a function is a set of… | numbers | *points (x; f(x)) | lines only | formulas || Graph.
+The domain of y = 1/x excludes… | 1 | *0 | −1 | all negatives || Domain.
 ## written
 Explain why "y is a student's height, x is the student's class" is not a function. :: **In one class there are students of different heights, so one x corresponds to many y; a function needs exactly one y for each x.**
 A taxi costs 1.5 manat to start plus 0.8 manat per km. Write the function and find the cost of 10 km. :: **y = 0.8x + 1.5; for x = 10: y = 8 + 1.5 = 9.5 manat.**
 ## assessment
-x in y = f(x) is called the… | value | *argument | domain | graph || Arqument.
-f(x) = 2x + 3; f(−2) = … | 1 | *−1 | 7 | −7 || Əvəzləmə.
-Which point lies on y = 3x? | (1; 4) | *(2; 6) | (3; 1) | (0; 3) || Yoxla.
-A function can be given by… | only a formula | *a formula, table, graph or words | only a graph | only a table || Üsullar.
-y = 2x − 4 equals 0 when x = … | 0 | *2 | −2 | 4 || Tənlik.
-The range of y = x² is… | all numbers | *y ≥ 0 | y ≤ 0 | y > 1 || Qiymətlər.
+x in y = f(x) is called the… | value | *argument | domain | graph || Argument.
+f(x) = 2x + 3; f(−2) = … | 1 | *−1 | 7 | −7 || Substitution.
+Which point lies on y = 3x? | (1; 4) | *(2; 6) | (3; 1) | (0; 3) || Check.
+A function can be given by… | only a formula | *a formula, table, graph or words | only a graph | only a table || Methods.
+y = 2x − 4 equals 0 when x = … | 0 | *2 | −2 | 4 || Equation.
+The range of y = x² is… | all numbers | *y ≥ 0 | y ≤ 0 | y > 1 || Values.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

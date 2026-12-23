@@ -93,20 +93,20 @@ Find the degree of 7a²b³c. :: **6**
 Compute (−3a²b)². :: **9a⁴b²**
 Simplify 4xy² − 9xy². :: **−5xy²**
 ## mcq
-Which is a monomial? | a + b | *−4x²y | 2/x | x − 1 || Hasil.
+Which is a monomial? | a + b | *−4x²y | 2/x | x − 1 || Product.
 The degree of 5a³b is… | 3 | *4 | 5 | 8 || 3 + 1.
-2x³ · 3x⁴ = … | 6x¹² | *6x⁷ | 5x⁷ | 6x || Üstlər.
-(2a³)² = … | 2a⁶ | *4a⁶ | 4a⁵ | 2a⁹ || Qüvvət.
+2x³ · 3x⁴ = … | 6x¹² | *6x⁷ | 5x⁷ | 6x || Exponents.
+(2a³)² = … | 2a⁶ | *4a⁶ | 4a⁵ | 2a⁹ || Power.
 ## written
 Explain why 3x² and 3x³ are not similar monomials. :: **Their letter parts differ (x² and x³), so they are not similar and cannot be combined into one monomial.**
 Simplify (−2ab²)³ · 3a²b and find its degree. :: **(−2ab²)³ = −8a³b⁶; −8a³b⁶ · 3a²b = −24a⁵b⁷; degree 5 + 7 = 12.**
 ## assessment
-The coefficient of −x²y³ is… | 0 | *−1 | 1 | 5 || Əmsal.
-Which pair is similar? | 2a²b and 2ab² | *−3xy and 5xy | x and x² | 4m and 4n || Oxşar.
-(−x)³ = … | x³ | *−x³ | −3x | 3x || İşarə.
+The coefficient of −x²y³ is… | 0 | *−1 | 1 | 5 || Coefficient.
+Which pair is similar? | 2a²b and 2ab² | *−3xy and 5xy | x and x² | 4m and 4n || Like terms.
+(−x)³ = … | x³ | *−x³ | −3x | 3x || Sign.
 a⁵ · a = … | a⁵ | *a⁶ | a⁴ | 2a⁵ || a¹.
-The degree of the number 8 is… | 8 | *0 | 1 | undefined || Sabit.
-(3x²y)² · x = … | 9x⁴y² | *9x⁵y² | 6x⁵y² | 9x⁴y || Hesabla.
+The degree of the number 8 is… | 8 | *0 | 1 | undefined || Constant.
+(3x²y)² · x = … | 9x⁴y² | *9x⁵y² | 6x⁵y² | 9x⁴y || Calculate.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Mathematics curriculum, grades 5–9.

@@ -96,20 +96,20 @@ Name two elements of body language. :: **Eye contact, posture (also gestures, fa
 What should slides look like? :: **Few words, large font, pictures.**
 Write a closing sentence. :: **Diqqətinizə görə təşəkkür edirəm.**
 ## mcq
-A debate speech is… | ceremonial | *persuasive | informative only | a retelling || İnandırıcı.
-A hook is used in the… | conclusion | *introduction | middle only | questions || Giriş.
-Before an important idea it is good to… | speed up | *make a pause | turn away | whisper || Fasilə.
-Slides should have… | full paragraphs | *few words and large font | no pictures | tiny text || Slayd.
+A debate speech is… | ceremonial | *persuasive | informative only | a retelling || Convincing.
+A hook is used in the… | conclusion | *introduction | middle only | questions || Introduction.
+Before an important idea it is good to… | speed up | *make a pause | turn away | whisper || Pause.
+Slides should have… | full paragraphs | *few words and large font | no pictures | tiny text || Slides.
 ## written
 Explain why you should not read the whole speech from paper. :: **Reading breaks eye contact, makes the voice monotonous and the audience loses interest; a plan with key points lets you speak naturally and connect with listeners.**
 Write a plan for a 2-minute speech on "My favourite place in Azerbaijan". :: **For example: 1) Greeting and hook question. 2) Where the place is and what it is like. 3) Why I love it (two reasons with examples). 4) Conclusion: invitation to visit, thanks.**
 ## assessment
-Which is the first step in preparing a speech? | making slides | *defining topic, purpose and audience | rehearsing | answering questions || Hazırlıq.
-Eye contact means… | looking at notes | *looking at the listeners | closing your eyes | looking at the ceiling || Göz təması.
-A ceremonial speech is given… | in a debate | *at a holiday or celebration | in a laboratory | in a dictionary || Təntənəli.
-A monotone voice is avoided by changing… | the topic | *intonation | the audience | the slides || İntonasiya.
-To reduce stage fright you should… | not prepare | *rehearse aloud and breathe slowly | speak very fast | avoid the audience || Həyəcan.
-If you do not know the answer to a question… | invent one | *say so honestly and offer to find out | ignore it | leave the stage || Sual.
+Which is the first step in preparing a speech? | making slides | *defining topic, purpose and audience | rehearsing | answering questions || Preparation.
+Eye contact means… | looking at notes | *looking at the listeners | closing your eyes | looking at the ceiling || Eye contact.
+A ceremonial speech is given… | in a debate | *at a holiday or celebration | in a laboratory | in a dictionary || Solemn.
+A monotone voice is avoided by changing… | the topic | *intonation | the audience | the slides || Intonation.
+To reduce stage fright you should… | not prepare | *rehearse aloud and breathe slowly | speak very fast | avoid the audience || Emotion.
+If you do not know the answer to a question… | invent one | *say so honestly and offer to find out | ignore it | leave the stage || Question.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Subject curriculum (standards) for Azerbaijani language, grades 5–9.

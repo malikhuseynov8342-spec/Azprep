@@ -88,7 +88,7 @@ Write *yazmaq* in the dative case. :: **yazmağa**
 Make the negative infinitive of *gəl-*. :: **gəlməmək**
 What is the function of *üzmək* in *Üzmək sağlamlığa xeyirlidir*? :: **Subject.**
 ## mcq
-The infinitive suffix is… | -mış | *-maq/-mək | -an/-ən | -araq || Məsdər.
+The infinitive suffix is… | -mış | *-maq/-mək | -an/-ən | -araq || Infinitive.
 *Gəlmək* + -ə becomes… | gəlməkə | *gəlməyə | gəlməğə | gəlmək ə || Spelling.
 The infinitive can take… | only tense suffixes | *case and possessive suffixes | no suffixes | only person endings || Noun.
 *Yazılmaq* contains a … suffix. | causative | *passive | reciprocal | negative || Voice.

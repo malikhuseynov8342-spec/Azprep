@@ -93,19 +93,19 @@ How many lines pass through two points? :: **Exactly one.**
 M is the midpoint of PQ, PM = 4.5 cm. Find PQ. :: **9 cm**
 Are rays OA and AO the same? :: **No — they start at different points.**
 ## mcq
-Which figure has a length? | line | *segment | ray | plane || Uzunluq.
-A ray has… | no ends | *one endpoint | two ends | three ends || Şüa.
-Through two points pass… | many lines | *exactly one line | no lines | two lines || Aksiom.
-If B ∈ AC, AB = 2, BC = 5, then AC = … | 3 | *7 | 10 | 2.5 || Toplama.
+Which figure has a length? | line | *segment | ray | plane || Length.
+A ray has… | no ends | *one endpoint | two ends | three ends || Ray.
+Through two points pass… | many lines | *exactly one line | no lines | two lines || Axiom.
+If B ∈ AC, AB = 2, BC = 5, then AC = … | 3 | *7 | 10 | 2.5 || Addition.
 ## written
 Explain the difference between a ray and a segment. :: **A ray has one endpoint and is infinite in one direction, so it has no length; a segment has two endpoints and a definite length.**
 Points A, B, C lie on a line, AB = 8 cm, BC = 3 cm. Find AC (two cases). :: **If B is between A and C: AC = 11 cm. If C is between A and B: AC = 5 cm.**
 ## assessment
-Points are named with… | small letters | *capital letters | numbers only | Greek letters || Ad.
-Two different lines can have… | two common points | *at most one common point | three common points | infinitely many always || Kəsişmə.
-AB = 12 cm, M is the midpoint; AM = … | 12 cm | *6 cm | 24 cm | 3 cm || Orta.
-Ray OK begins at… | K | *O | the middle | nowhere || Başlanğıc.
-Planimetry studies figures… | in space | *on a plane | only circles | only numbers || Planimetriya.
+Points are named with… | small letters | *capital letters | numbers only | Greek letters || Name.
+Two different lines can have… | two common points | *at most one common point | three common points | infinitely many always || Intersection.
+AB = 12 cm, M is the midpoint; AM = … | 12 cm | *6 cm | 24 cm | 3 cm || Middle.
+Ray OK begins at… | K | *O | the middle | nowhere || Origin.
+Planimetry studies figures… | in space | *on a plane | only circles | only numbers || Plane geometry.
 How many lines through 3 points not on one line? | 1 | *3 | 6 | 2 || 3·2/2.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

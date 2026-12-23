@@ -104,7 +104,7 @@ Fuzuli's poems are written mostly in… | syllabic metre | *aruz | free verse | 
 Explain why Fuzuli is called a master of lyric poetry. :: **His poems express deep personal feelings — love, sorrow, patience — sincerely and musically, with rich images and perfect aruz metre; his ghazals became the model for later poets and are still sung in mugham.**
 Describe the irony in «Şikayətnamə» in 2–3 sentences. :: **Fuzuli tells how officials greeted him politely but refused to pay his salary, saying "it is not registered". He laughs at bureaucracy and bribery, showing an unjust system through humour.**
 ## assessment
-Fuzuli's pen name is a… | real surname | *təxəllüs | city name | title of a book || Təxəllüs.
+Fuzuli's pen name is a… | real surname | *təxəllüs | city name | title of a book || Pen name.
 The first opera of the East was created in… | 1873 | *1908 | 1936 | 1556 || Opera.
 Which is NOT a work of Fuzuli? | «Leyli və Məcnun» | *«Lənkəran xanının vəziri» | «Şikayətnamə» | «Bəngü Badə» || Works.
 A divan is… | a sofa only | *a collection of a poet's poems | a play | a novel || Divan.

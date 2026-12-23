@@ -93,7 +93,7 @@ Which suffix means "without"? :: **-madan/-mədən.**
 Form -anda from *oxu-*. :: **oxuyanda**
 Find the adverbial participle: *Uşaqlar qaça-qaça məktəbə gəldilər.* :: **qaça-qaça**
 ## mcq
-An adverbial participle answers… | hansı? | *necə? nə vaxt? | nə? | kim? || Zərflik.
+An adverbial participle answers… | hansı? | *necə? nə vaxt? | nə? | kim? || Adverbial.
 *Gülərək* contains… | -an | *-ərək | -mış | -acaq || Suffix.
 *Görər-görməz* means… | without seeing | *as soon as he saw | the more he saw | since he saw || -ar...-maz.
 In a sentence an adverbial participle is… | a subject | *an adverbial | an attribute | a predicate || Role.
@@ -104,8 +104,8 @@ Write three sentences using -ıb, -araq and -madan. :: **For example: Dərsi bit
 Which is an adverbial participle? | gələn | *gəlib | gəlmək | gəlmiş || -ib.
 *Oxuduqca* means… | until reading | *the more one reads | without reading | since reading || -dıqca.
 *Gələli* shows… | manner | *time since | cause | future || -əli.
-After a vowel, -anda becomes… | -nda | *-yanda | -anda | -danda || Bufer.
-*Gülə-gülə* is written… | as one word | *with a hyphen | separately | with a comma || Defis.
+After a vowel, -anda becomes… | -nda | *-yanda | -anda | -danda || Buffer.
+*Gülə-gülə* is written… | as one word | *with a hyphen | separately | with a comma || Hyphen.
 *Sən gələndə mən yatmışdım* — the doers are… | the same | *different | not named | plural || Subject.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.

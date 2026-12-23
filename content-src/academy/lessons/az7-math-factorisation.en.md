@@ -97,19 +97,19 @@ Factorise 9a² − 16. :: **(3a − 4)(3a + 4)**
 Factorise x² − 14x + 49. :: **(x − 7)²**
 Factorise 3x − 3y + ax − ay. :: **(x − y)(3 + a)**
 ## mcq
-Factorisation means writing as a… | sum | *product | difference | fraction || Hasil.
-5a² + 10a = … | 5(a² + 10a) | *5a(a + 2) | 5a(a + 10) | a(5a + 2) || Ortaq vuruq.
-x² − 1 = … | (x − 1)² | *(x − 1)(x + 1) | x(x − 1) | (x + 1)² || Kvadratlar fərqi.
-For four terms it is often best to use… | the square of a sum | *grouping | division | rounding || Qruplaşdırma.
+Factorisation means writing as a… | sum | *product | difference | fraction || Product.
+5a² + 10a = … | 5(a² + 10a) | *5a(a + 2) | 5a(a + 10) | a(5a + 2) || Common factor.
+x² − 1 = … | (x − 1)² | *(x − 1)(x + 1) | x(x − 1) | (x + 1)² || Difference of squares.
+For four terms it is often best to use… | the square of a sum | *grouping | division | rounding || Grouping.
 ## written
 Explain why a² + b² cannot be factorised with the difference of squares formula. :: **The formula works for a difference a² − b²; a² + b² is a sum, and (a − b)(a + b) = a² − b² ≠ a² + b².**
 Factorise 2x³ − 18x completely and check. :: **2x³ − 18x = 2x(x² − 9) = 2x(x − 3)(x + 3). Check: 2x(x² − 9) = 2x³ − 18x ✓.**
 ## assessment
-The common factor of 15x³y and 10x²y² is… | 5xy | *5x²y | 10x²y | 5x³y² || ƏBOB.
-4m² + 4m + 1 = … | (4m + 1)² | *(2m + 1)² | (2m − 1)² | 4(m + 1)² || Tam kvadrat.
-a(x − 2) + b(x − 2) = … | ab(x − 2) | *(x − 2)(a + b) | (a + b)x − 2 | (x − 2)² || Ortaq mötərizə.
+The common factor of 15x³y and 10x²y² is… | 5xy | *5x²y | 10x²y | 5x³y² || GCF.
+4m² + 4m + 1 = … | (4m + 1)² | *(2m + 1)² | (2m − 1)² | 4(m + 1)² || Perfect square.
+a(x − 2) + b(x − 2) = … | ab(x − 2) | *(x − 2)(a + b) | (a + b)x − 2 | (x − 2)² || Common bracket.
 47² − 43² = … | 16 | *360 | 400 | 90 || (47 − 43)(47 + 43).
-3a² − 12 = … | 3(a − 2)² | *3(a − 2)(a + 2) | (3a − 2)(a + 6) | 3(a² − 12) || Birləşmə.
+3a² − 12 = … | 3(a − 2)² | *3(a − 2)(a + 2) | (3a − 2)(a + 6) | 3(a² − 12) || Joining.
 x² − 7x = 0 has the roots… | only 7 | *0 and 7 | −7 and 7 | only 0 || x(x − 7) = 0.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

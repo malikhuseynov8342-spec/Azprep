@@ -90,20 +90,20 @@ What is the first beyt called? :: **Mətlə.**
 In Fuzuli's matla, what is the radif? :: **məni**
 Where is the pen name usually found? :: **In the last beyt (məqtə).**
 ## mcq
-A beyt consists of… | one line | *two misras | four lines | a stanza of six || Beyt.
-The matla is the… | last beyt | *first beyt | middle beyt | title || Mətlə.
-A word repeated after the rhyme is the… | takhallus | *radif | maqta | misra || Rədif.
-The usual length of a ghazal is… | 1–2 beyts | *5–15 beyts | 100 beyts | 3 lines || Həcm.
+A beyt consists of… | one line | *two misras | four lines | a stanza of six || Couplet.
+The matla is the… | last beyt | *first beyt | middle beyt | title || Matla.
+A word repeated after the rhyme is the… | takhallus | *radif | maqta | misra || Radif.
+The usual length of a ghazal is… | 1–2 beyts | *5–15 beyts | 100 beyts | 3 lines || Length.
 ## written
 Explain the difference between rhyme and radif using an example. :: **The rhyme is the similar-sounding part before the repeated word (*aşina — cüda*); the radif is the exact word repeated after the rhyme at the end of rhyming lines (*məni*).**
 Describe the structure of a 6-beyt ghazal. :: **It has 12 misras. The first beyt (matla) rhymes aa; then ba, ca, da, ea; the sixth (maqta) rhymes fa and usually contains the poet's pen name; a radif may follow each rhyme.**
 ## assessment
-In beyts after the matla, which misra rhymes? | the first | *the second | both | none || Qafiyə.
-Takhallus is… | a type of metre | *the poet's pen name | the first line | the radif || Təxəllüs.
-The ghazal is written mainly in… | syllabic metre | *aruz | free verse | prose || Vəzn.
-Who is called the master of the ghazal in the 20th century? | Vagif | *Aliagha Vahid | Akhundzade | Sabir || Vahid.
-The main theme of the ghazal is… | war | *love | farming | trade || Mövzu.
-A ghazal in two alternating languages is… | qoşma | *mülləmmə | rubai | masnavi || Mülləmmə.
+In beyts after the matla, which misra rhymes? | the first | *the second | both | none || Rhyme.
+Takhallus is… | a type of metre | *the poet's pen name | the first line | the radif || Pen name.
+The ghazal is written mainly in… | syllabic metre | *aruz | free verse | prose || Metre.
+Who is called the master of the ghazal in the 20th century? | Vagif | *Aliagha Vahid | Akhundzade | Sabir || Unit.
+The main theme of the ghazal is… | war | *love | farming | trade || Topic.
+A ghazal in two alternating languages is… | qoşma | *mülləmmə | rubai | masnavi || Mulamma.
 ## sources
 - Azerbaijan Ministry of Science and Education — Literature textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Literature named after Nizami — «Ədəbiyyatşünaslıq terminləri lüğəti».

@@ -90,19 +90,19 @@ One angle at an intersection is 115°. Find the other three. :: **65°, 115°, 6
 Adjacent angles are in ratio 1 : 2. Find them. :: **60° and 120°**
 Can two adjacent angles both be obtuse? :: **No — their sum would exceed 180°.**
 ## mcq
-The sum of adjacent angles is… | 90° | *180° | 360° | 270° || Qonşu.
-Vertical angles are… | supplementary | *equal | always right | always acute || Qarşılıqlı.
-If ∠1 = 30° at an intersection, the angle vertical to it is… | 150° | *30° | 60° | 90° || Bərabər.
-Perpendicular lines form angles of… | 45° | *90° | 180° | 60° || Perpendikulyar.
+The sum of adjacent angles is… | 90° | *180° | 360° | 270° || Adjacent.
+Vertical angles are… | supplementary | *equal | always right | always acute || Vertical.
+If ∠1 = 30° at an intersection, the angle vertical to it is… | 150° | *30° | 60° | 90° || Equal.
+Perpendicular lines form angles of… | 45° | *90° | 180° | 60° || Perpendicular.
 ## written
 Prove that vertical angles are equal. :: **Let ∠1 and ∠3 be vertical, ∠2 adjacent to both. Then ∠1 + ∠2 = 180° and ∠3 + ∠2 = 180°, so ∠1 = 180° − ∠2 = ∠3.**
 Two lines intersect; the sum of two of the angles is 220°. Find all four angles. :: **The two angles cannot be adjacent (sum would be 180°), so they are vertical: each 110°; the others 70° each.**
 ## assessment
-An obtuse angle is… | less than 90° | *between 90° and 180° | exactly 90° | 180° || Kor bucaq.
+An obtuse angle is… | less than 90° | *between 90° and 180° | exactly 90° | 180° || Blind corner.
 The angle adjacent to 90° is… | 0° | *90° | 180° | 45° || 180 − 90.
 Adjacent angles differ by 20°; the larger is… | 80° | *100° | 110° | 90° || x + x + 20 = 180.
-Four angles around a point sum to… | 180° | *360° | 90° | 720° || Tam bucaq.
-A ray dividing an angle in half is a… | median | *bisector | perpendicular | segment || Tənbölən.
+Four angles around a point sum to… | 180° | *360° | 90° | 720° || Full angle.
+A ray dividing an angle in half is a… | median | *bisector | perpendicular | segment || Bisector.
 At an intersection the angles are 3x and x + 40°, vertical. x = … | 10° | *20° | 35° | 45° || 3x = x + 40.
 ## sources
 - Azerbaijan Ministry of Science and Education — Mathematics textbook, Grade 7.

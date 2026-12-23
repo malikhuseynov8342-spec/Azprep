@@ -89,20 +89,20 @@ Convert 54 km/h to m/s. :: **15 m/s**
 A bus: 40 km in 1 h, then 20 km in 1 h. Find v(av). :: **30 km/h**
 How far does sound (340 m/s) travel in 5 s? :: **1700 m**
 ## mcq
-In uniform motion speed is… | increasing | *constant | zero | decreasing || Sabit.
+In uniform motion speed is… | increasing | *constant | zero | decreasing || Constant.
 The SI unit of speed is… | km/h | *m/s | m/min | cm/s || SI.
-Average speed equals… | mean of speeds | *total distance / total time | highest speed | v₁ · v₂ || Orta.
-A straight line from the origin on an s–t graph means… | rest | *uniform motion | braking | acceleration || Qrafik.
+Average speed equals… | mean of speeds | *total distance / total time | highest speed | v₁ · v₂ || Middle.
+A straight line from the origin on an s–t graph means… | rest | *uniform motion | braking | acceleration || Graph.
 ## written
 Explain why average speed is not the mean of two speeds. :: **The body spends different times at different speeds; average speed must account for time, so it is total distance divided by total time, not (v₁ + v₂)/2.**
 A car drives 120 km at 60 km/h and then 120 km at 40 km/h. Find its average speed. :: **t₁ = 2 h, t₂ = 3 h; v(av) = 240 km / 5 h = 48 km/h.**
 ## assessment
 36 km/h = … m/s | 36 | *10 | 3.6 | 100 || ÷ 3.6.
 A runner covers 100 m in 12.5 s. v = … | 12.5 m/s | *8 m/s | 1250 m/s | 0.125 m/s || 100 / 12.5.
-Which motion is uniform? | a car in traffic | *an escalator at constant speed | a ball thrown up | a falling apple || Bərabər.
-The speedometer shows… | average speed | *instantaneous speed | distance | time || Ani.
-t = s / v: s = 300 km, v = 75 km/h → t = … | 225 h | *4 h | 0.25 h | 375 h || Zaman.
-Steeper s–t line means… | slower | *faster | stopping | backwards || Diklik.
+Which motion is uniform? | a car in traffic | *an escalator at constant speed | a ball thrown up | a falling apple || Equal.
+The speedometer shows… | average speed | *instantaneous speed | distance | time || Instantaneous.
+t = s / v: s = 300 km, v = 75 km/h → t = … | 225 h | *4 h | 0.25 h | 375 h || Tense.
+Steeper s–t line means… | slower | *faster | stopping | backwards || Perpendicularity.
 ## sources
 - Azerbaijan Ministry of Science and Education — Physics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Physics curriculum, grades 6–11.

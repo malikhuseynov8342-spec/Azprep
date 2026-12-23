@@ -97,20 +97,20 @@ Which word introduces an example? :: **məsələn / misal üçün**
 Which part comes last? :: **The conclusion.**
 Give one argument for "Reading books is useful". :: **For example: Kitab oxumaq söz ehtiyatını artırır.**
 ## mcq
-An argumentative text answers… | what happened? | *why? | what is it like? | where? || Mühakimə.
-The main idea to be proved is the… | example | *thesis | conclusion | title || Tezis.
-*Beləliklə* is used in the… | thesis | *conclusion | first argument | example || Nəticə.
-A good argument must be… | very long | *relevant and supported | unrelated | repeated || Arqument.
+An argumentative text answers… | what happened? | *why? | what is it like? | where? || Reasoning.
+The main idea to be proved is the… | example | *thesis | conclusion | title || Thesis.
+*Beləliklə* is used in the… | thesis | *conclusion | first argument | example || Conclusion.
+A good argument must be… | very long | *relevant and supported | unrelated | repeated || Argument.
 ## written
 Explain why a counter-argument can make a text stronger. :: **It shows that the author has considered other opinions; answering them removes the reader's doubts and makes the thesis more convincing.**
 Write a short argumentative text (5–6 sentences) on "Why we should protect nature". :: **For example: Məncə, təbiəti qorumaq hər birimizin borcudur. Birincisi, təmiz hava və su olmadan sağlam yaşamaq mümkün deyil. İkincisi, meşələr bir çox heyvanın evidir. Məsələn, Hirkan meşələrində nadir növlər yaşayır. Bəziləri düşünür ki, bir nəfər heç nəyi dəyişmir, lakin hər kəs zibili düzgün atsa, fərq böyük olar. Beləliklə, təbiəti qorumaq gələcəyimizi qorumaqdır.**
 ## assessment
-Which is a thesis? | Məsələn, mən dünən qaçdım. | *Səhər idmanı faydalıdır. | Beləliklə, hər şey aydındır. | Birincisi, hava gözəl idi. || Tezis.
-*Çünki* introduces… | an example | *a reason | a conclusion | a contrast || Səbəb.
-How many strong arguments are usually enough at school? | one weak | *two or three | ten | none || Say.
-*Bəziləri düşünür ki...* introduces… | the thesis | *a counter-argument | an example | the title || Əks fikir.
-The conclusion should… | add a new idea | *restate the thesis and sum up | repeat the example | ask a question only || Nəticə.
-Argument differs from narration because it… | tells events | *proves an opinion | describes a place | lists objects || Növ.
+Which is a thesis? | Məsələn, mən dünən qaçdım. | *Səhər idmanı faydalıdır. | Beləliklə, hər şey aydındır. | Birincisi, hava gözəl idi. || Thesis.
+*Çünki* introduces… | an example | *a reason | a conclusion | a contrast || Cause.
+How many strong arguments are usually enough at school? | one weak | *two or three | ten | none || Count.
+*Bəziləri düşünür ki...* introduces… | the thesis | *a counter-argument | an example | the title || Counter-argument.
+The conclusion should… | add a new idea | *restate the thesis and sum up | repeat the example | ask a question only || Conclusion.
+Argument differs from narration because it… | tells events | *proves an opinion | describes a place | lists objects || Type.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Subject curriculum (standards) for Azerbaijani language, grades 5–9.

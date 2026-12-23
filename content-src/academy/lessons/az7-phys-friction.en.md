@@ -96,20 +96,20 @@ Why is sand spread on icy roads? :: **To increase friction between tyres (or sho
 What happens to friction if a block's load is doubled? :: **It roughly doubles.**
 Name two ways to reduce friction in machines. :: **Lubrication and ball bearings.**
 ## mcq
-Friction is directed… | along the motion | *opposite to the motion | upward | downward || İstiqamət.
-A wardrobe does not move when pushed lightly because of… | sliding friction | *static friction | rolling friction | gravity only || Sükunət.
-Wheels were invented because rolling friction is… | larger | *much smaller | equal | zero || Diyirlənmə.
-Oil between parts… | increases friction | *reduces friction | does not affect it | stops motion || Yağ.
+Friction is directed… | along the motion | *opposite to the motion | upward | downward || Direction.
+A wardrobe does not move when pushed lightly because of… | sliding friction | *static friction | rolling friction | gravity only || Rest.
+Wheels were invented because rolling friction is… | larger | *much smaller | equal | zero || Rolling.
+Oil between parts… | increases friction | *reduces friction | does not affect it | stops motion || Lubricant.
 ## written
 Explain why it is hard to walk on ice. :: **Friction between shoes and ice is very small, so the foot slides back instead of pushing the body forward; we cannot get enough force to start, turn or stop.**
 Give two examples of useful friction and two of harmful friction, with a way to change each. :: **Useful: brakes (keep pads rough), walking on ice (sand). Harmful: engine wear (oil), door hinge squeak (grease).**
 ## assessment
-Friction depends on… | the colour of surfaces | *the materials and pressing force | the time of day | only area || Asılılıq.
-A dynamometer pulling a block at constant speed shows… | the weight | *the sliding friction force | the mass | the speed || Ölçmə.
-Tyre treads are needed to… | reduce friction | *increase grip (friction) | make cars lighter | cool tyres || Protektor.
-Which is NOT a way to reduce friction? | lubrication | *sprinkling sand | bearings | air cushion || Azaltma.
-Rolling a heavy barrel is easier than dragging it because… | it is lighter | *rolling friction is smaller | there is no gravity | inertia disappears || Diyirlənmə.
-Gymnasts put chalk on their hands to… | reduce friction | *increase friction | look better | cool down || Təbaşir.
+Friction depends on… | the colour of surfaces | *the materials and pressing force | the time of day | only area || Dependence.
+A dynamometer pulling a block at constant speed shows… | the weight | *the sliding friction force | the mass | the speed || Measurement.
+Tyre treads are needed to… | reduce friction | *increase grip (friction) | make cars lighter | cool tyres || Tread.
+Which is NOT a way to reduce friction? | lubrication | *sprinkling sand | bearings | air cushion || Reducing.
+Rolling a heavy barrel is easier than dragging it because… | it is lighter | *rolling friction is smaller | there is no gravity | inertia disappears || Rolling.
+Gymnasts put chalk on their hands to… | reduce friction | *increase friction | look better | cool down || Chalk.
 ## sources
 - Azerbaijan Ministry of Science and Education — Physics textbook, Grade 7.
 - Azerbaijan Ministry of Science and Education — Physics curriculum, grades 6–11.

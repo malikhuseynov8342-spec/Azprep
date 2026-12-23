@@ -100,12 +100,12 @@ Vagif's friend and poetic rival was… | Fuzuli | *Vidadi | Nasimi | Sabir || Vi
 Explain why Vagif is called one of the founders of realism in Azerbaijani poetry. :: **He described real people, real beauty and everyday life in clear, folk-like language instead of the abstract, ideal images and complex vocabulary of classical poetry.**
 Compare a ghazal by Fuzuli with a qoşma by Vagif (form and mood). :: **Fuzuli's ghazal: aruz, beyts, monorhyme, complex vocabulary, mood of suffering. Vagif's qoşma: syllabic metre, 4-line stanzas of 11 syllables, simple language, joyful admiration of real beauty.**
 ## assessment
-Vagif's state position was… | khan | *chief vizier | general | judge || Vəzir.
-A qoşma stanza consists of… | 2 lines | *4 lines | 6 lines | 14 lines || Bənd.
-Vagif's mausoleum is in… | Baku | *Shusha | Ganja | Sheki || Məqbərə.
+Vagif's state position was… | khan | *chief vizier | general | judge || Vizier.
+A qoşma stanza consists of… | 2 lines | *4 lines | 6 lines | 14 lines || Stanza.
+Vagif's mausoleum is in… | Baku | *Shusha | Ganja | Sheki || Mausoleum.
 Who wrote the drama «Vaqif»? | Huseyn Javid | *Samad Vurgun | Jalil Mammadguluzadeh | Mirza Fatali Akhundzade || Vurgun.
-A təcnis is a poem with rhymes that… | do not exist | *sound alike but have different meanings | are in Arabic | are repeated exactly || Təcnis.
-Vagif's language is… | very complex | *simple and close to folk speech | only Persian | archaic Latin || Dil.
+A təcnis is a poem with rhymes that… | do not exist | *sound alike but have different meanings | are in Arabic | are repeated exactly || Tajnis.
+Vagif's language is… | very complex | *simple and close to folk speech | only Persian | archaic Latin || Language.
 ## sources
 - Azerbaijan Ministry of Science and Education — Literature textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Literature named after Nizami — «Azərbaycan ədəbiyyatı tarixi».

@@ -93,20 +93,20 @@ Which voice is *yuyundu*? :: **Reflexive (qayıdış).**
 Make the causative of *oxudu*. :: **oxutdu**
 Turn into passive: *Şagirdlər ağac əkdilər.* :: **Ağac əkildi.**
 ## mcq
-*Görüşdülər* is in the… | passive | *reciprocal voice | causative | active || Qarşılıq.
+*Görüşdülər* is in the… | passive | *reciprocal voice | causative | active || Reciprocal.
 After a vowel the passive suffix is… | -ıl | *-n | -dır | -ış || -n.
-*Yazdırdı* is… | passive | *causative | reflexive | reciprocal || İcbar.
-In the passive voice the doer is… | always named | *not named | the object | repeated || Məchul.
+*Yazdırdı* is… | passive | *causative | reflexive | reciprocal || Causative.
+In the passive voice the doer is… | always named | *not named | the object | repeated || Passive.
 ## written
 Explain the difference between *Qapı açıldı* and *Uşaq geyindi*. :: **In *Qapı açıldı* the doer is hidden (someone opened the door) — passive; in *Uşaq geyindi* the child dresses himself, the action returns to the doer — reflexive.**
 Write one sentence in each voice using the root *yaz-*. :: **Əli yazdı (məlum). Məktub yazıldı (məchul). Dostlar yazışdılar (qarşılıq-birgəlik). Müəllim yazdırdı (icbar). (Reflexive is rare with this root; e.g. *O, geyindi*.)**
 ## assessment
 Voice suffixes are placed… | after the person ending | *right after the root | before the root | at the end of the sentence || Position.
 After l the passive suffix is… | -ıl | *-ın | -n | -dır || l.
-*Darandı* (combed herself) is… | passive | *reflexive | causative | active || Qayıdış.
-Which verb is causative? | yazıldı | *içirtdi | görüşdü | geyindi || İcbar.
+*Darandı* (combed herself) is… | passive | *reflexive | causative | active || Reflexive.
+Which verb is causative? | yazıldı | *içirtdi | görüşdü | geyindi || Causative.
 *Əli kitabı oxudu* in the passive is… | Əli oxundu | *Kitab oxundu | Kitab oxutdu | Əli oxuşdu || Transform.
-The active voice has… | the suffix -ıl | *no special suffix | the suffix -dır | the suffix -ış || Məlum.
+The active voice has… | the suffix -ıl | *no special suffix | the suffix -dır | the suffix -ış || Active.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

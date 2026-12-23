@@ -92,20 +92,20 @@ Put *gəlmək* in the conditional, 1st person singular. :: **gəlsəm**
 Which mood has no suffix in the 2nd person singular? :: **The imperative: *gəl!***
 What does -a/-ə express in *görəm*? :: **A wish — the optative mood.**
 ## mcq
-The suffix -malı/-məli forms the… | conditional | *necessitative mood | optative | imperative || Vacib.
-*Yazsa* is in the… | optative | *conditional mood | imperative | indicative || Şərt.
-Only the … mood has a full tense system. | imperative | *indicative | conditional | optative || Xəbər.
-*Qoy o da gələ* uses the… | necessitative | *optative mood | conditional | indicative || Arzu.
+The suffix -malı/-məli forms the… | conditional | *necessitative mood | optative | imperative || Important.
+*Yazsa* is in the… | optative | *conditional mood | imperative | indicative || Condition.
+Only the … mood has a full tense system. | imperative | *indicative | conditional | optative || Predicate.
+*Qoy o da gələ* uses the… | necessitative | *optative mood | conditional | indicative || Wish.
 ## written
 Explain the difference between *gəlsə* and *gəlsin*. :: ***Gəlsə* is the conditional mood (if he comes); *gəlsin* is the 3rd person imperative (let him come).**
 Write one sentence for each mood with the verb *oxumaq*. :: **Oxudum (xəbər). Oxu! (əmr). Kaş oxuyam (arzu). Oxumalıyam (vacib). Oxuyasıyam (lazım). Oxusam, öyrənərəm (şərt).**
 ## assessment
 Mood shows… | the time only | *the speaker's attitude to the action | the number of objects | the case || Mood.
-*Oxuyaq* (let's read) is… | conditional | *imperative, 1st person plural | necessitative | indicative || Əmr.
-*Deyiləsi söz* contains the suffix of the… | optative | *lazım mood | conditional | imperative || Lazım.
+*Oxuyaq* (let's read) is… | conditional | *imperative, 1st person plural | necessitative | indicative || Imperative.
+*Deyiləsi söz* contains the suffix of the… | optative | *lazım mood | conditional | imperative || Necessity.
 Front-vowel stems take… | -malı | *-məli | -ası | -sa || Harmony.
-The conditional suffix is… | -malı/-məli | *-sa/-sə | -a/-ə | -ası/-əsi || Şərt.
-*Getməliyik* means… | let's go | *we must go | if we go | we went || Vacib.
+The conditional suffix is… | -malı/-məli | *-sa/-sə | -a/-ə | -ası/-əsi || Condition.
+*Getməliyik* means… | let's go | *we must go | if we go | we went || Important.
 ## sources
 - Azerbaijan Ministry of Science and Education — Azerbaijani language textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Linguistics — «Müasir Azərbaycan dili: Morfologiya».

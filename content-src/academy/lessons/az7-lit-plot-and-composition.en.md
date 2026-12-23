@@ -99,20 +99,20 @@ Which element starts the conflict? :: **The tie.**
 What is a frame story? :: **A story containing other stories inside it.**
 What does an epilogue tell? :: **What happened after the main events.**
 ## mcq
-The plot is built on a… | rhyme | *conflict | metre | title || Konflikt.
-The exposition introduces… | the climax | *characters, place and time | the ending | the moral only || Ekspozisiya.
-«Yeddi gözəl» has a … composition. | circular only | *frame | no | dramatic || Çərçivə.
-A return to past events is a… | prologue | *flashback | climax | tie || Retrospeksiya.
+The plot is built on a… | rhyme | *conflict | metre | title || Conflict.
+The exposition introduces… | the climax | *characters, place and time | the ending | the moral only || Exposition.
+«Yeddi gözəl» has a … composition. | circular only | *frame | no | dramatic || Frame.
+A return to past events is a… | prologue | *flashback | climax | tie || Flashback.
 ## written
 Explain the difference between plot and composition. :: **The plot is the sequence of events (what happens); composition is how the author arranges the parts of the work — order of episodes, descriptions, dialogues, prologue, epilogue, flashbacks.**
 Draw (describe) the plot line of a story you know. :: **Answers vary; the description should name the exposition, tie, development, climax, denouement and ending with one sentence each.**
 ## assessment
-After the climax comes the… | tie | *denouement | exposition | prologue || Sıra.
-The decisive moment of a story is the… | exposition | *climax | epilogue | title || Kulminasiya.
-Telling events not in time order is a choice of… | rhyme | *composition | genre only | vocabulary || Kompozisiya.
-A part after the main events is the… | prologue | *epilogue | tie | climax || Epiloq.
-A plot without a clear resolution has… | no exposition | *an open ending | two climaxes | no characters || Açıq sonluq.
-Which element comes first? | climax | *exposition | denouement | ending || Ekspozisiya.
+After the climax comes the… | tie | *denouement | exposition | prologue || Order.
+The decisive moment of a story is the… | exposition | *climax | epilogue | title || Climax.
+Telling events not in time order is a choice of… | rhyme | *composition | genre only | vocabulary || Composition.
+A part after the main events is the… | prologue | *epilogue | tie | climax || Epilogue.
+A plot without a clear resolution has… | no exposition | *an open ending | two climaxes | no characters || Open ending.
+Which element comes first? | climax | *exposition | denouement | ending || Exposition.
 ## sources
 - Azerbaijan Ministry of Science and Education — Literature textbook, Grade 7.
 - Azerbaijan National Academy of Sciences, Institute of Literature named after Nizami — «Ədəbiyyatşünaslıq terminləri lüğəti».
