@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 449,
+ "lessons": 450,
  "lessons_by_lang": {
-  "en": 449,
-  "ru": 449,
-  "az": 449
+  "en": 450,
+  "ru": 450,
+  "az": 450
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -455,6 +455,7 @@
   "az7-math-monomials",
   "az7-math-polynomials-and-operations",
   "az7-math-special-products",
+  "az7-math-substitution-method",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
