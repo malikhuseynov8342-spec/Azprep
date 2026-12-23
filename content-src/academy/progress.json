@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 502,
+ "lessons": 503,
  "lessons_by_lang": {
-  "en": 502,
-  "ru": 502,
-  "az": 502
+  "en": 503,
+  "ru": 503,
+  "az": 503
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -425,6 +425,7 @@
   "az6-tech-household-electricity-safety",
   "az6-tech-textiles-and-sewing",
   "az6-tech-wood-processing-basics",
+  "az7-azhist-ildegizids",
   "az7-azhist-sajids-and-shirvanshahs",
   "az7-azhist-seljuk-period",
   "az7-azhist-shaddadids-and-ravvadids",
