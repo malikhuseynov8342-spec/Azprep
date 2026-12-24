@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 608,
+ "lessons": 609,
  "lessons_by_lang": {
-  "en": 608,
-  "ru": 608,
-  "az": 608
+  "en": 609,
+  "ru": 609,
+  "az": 609
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -568,6 +568,7 @@
   "az8-geog-features-of-the-caspian",
   "az8-geog-kur-araz-lowland",
   "az8-geog-location-and-borders",
+  "az8-geog-nakhchivan",
   "az8-geog-relief-greater-and-lesser-caucasus",
   "az8-geog-resources-of-the-caspian",
   "az8-geog-rivers-and-lakes",
