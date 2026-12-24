@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 541,
+ "lessons": 542,
  "lessons_by_lang": {
-  "en": 541,
-  "ru": 541,
-  "az": 541
+  "en": 542,
+  "ru": 542,
+  "az": 542
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -543,6 +543,7 @@
   "az7-tech-technical-drawing",
   "az8-lang-adverbial-modifiers",
   "az8-lang-homogeneous-parts",
+  "az8-lang-introductory-words-and-addresses",
   "az8-lang-main-parts-of-the-sentence",
   "az8-lang-object-and-attribute",
   "az8-lang-one-part-sentences",
