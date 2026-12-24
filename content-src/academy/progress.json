@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 567,
+ "lessons": 568,
  "lessons_by_lang": {
-  "en": 567,
-  "ru": 567,
-  "az": 567
+  "en": 568,
+  "ru": 568,
+  "az": 568
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -574,6 +574,7 @@
   "az8-math-the-quadratic-formula-and-discriminant",
   "az8-math-trapezoid",
   "az8-math-vietas-theorem",
+  "az8-phys-temperature-and-internal-energy",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
