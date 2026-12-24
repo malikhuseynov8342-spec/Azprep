@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 572,
+ "lessons": 573,
  "lessons_by_lang": {
-  "en": 572,
-  "ru": 572,
-  "az": 572
+  "en": 573,
+  "ru": 573,
+  "az": 573
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -574,6 +574,7 @@
   "az8-math-the-quadratic-formula-and-discriminant",
   "az8-math-trapezoid",
   "az8-math-vietas-theorem",
+  "az8-phys-current-voltage-resistance",
   "az8-phys-electric-charge",
   "az8-phys-heat-transfer-conduction-convection-radiation",
   "az8-phys-melting-boiling-evaporation",

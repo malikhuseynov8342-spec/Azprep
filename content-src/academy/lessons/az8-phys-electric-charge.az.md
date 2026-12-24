@@ -69,7 +69,7 @@ $$ q₁ + q₂ + … = const || yükün saxlanması
 - e = 1,6·10⁻¹⁹ Kl.
 - Tam yük saxlanılır.
 ## connections
-Dərs **Ərimə, qaynama, buxarlanma** mövzusundan sonra elektrik bölməsini açır və kimya ilə (**Protonlar, neytronlar, elektronlar**) bağlıdır. Növbəti mövzu: **Cərəyan şiddəti, gərginlik, müqavimət**.
+Dərs **Ərimə, qaynama, buxarlanma** mövzusundan sonra elektrik bölməsini açır və kimya ilə (**Proton, neytron, elektron**) bağlıdır. Növbəti mövzu: **Cərəyan şiddəti, gərginlik, müqavimət**.
 ## advanced
 **Kulon qanunu.** İki nöqtəvi yük arasındakı qüvvə yüklərin hasili ilə düz, aralarındakı məsafənin kvadratı ilə tərs mütənasibdir.
 
