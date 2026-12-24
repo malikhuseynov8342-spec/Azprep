@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 603,
+ "lessons": 604,
  "lessons_by_lang": {
-  "en": 603,
-  "ru": 603,
-  "az": 603
+  "en": 604,
+  "ru": 604,
+  "az": 604
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -566,6 +566,7 @@
   "az8-geog-climate-of-azerbaijan",
   "az8-geog-location-and-borders",
   "az8-geog-relief-greater-and-lesser-caucasus",
+  "az8-geog-rivers-and-lakes",
   "az8-lang-adverbial-modifiers",
   "az8-lang-colon-and-dash",
   "az8-lang-comma-and-semicolon",
