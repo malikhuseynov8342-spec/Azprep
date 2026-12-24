@@ -105,7 +105,7 @@ A semicolon is used between… | any two words | *long parts that contain commas
 Explain why a comma is needed in *O, gözəl mahnı oxudu*. :: **Without the comma, *o gözəl mahnı* would read as “that beautiful song”, and *o* would seem to be an attribute; the comma shows that *o* is the subject “he/she”.**
 Write a complex sentence with a semicolon and explain the choice. :: **For example: *Qış gəldi, dağlar ağardı; çaylar dondu, quşlar cənuba uçdu.* — the parts are long and contain commas, so the main boundary is shown with a semicolon.**
 ## assessment
-Which needs a comma? | *Kitab oxudum.* | *Bəli gələcəyəm.* | *Mən gəldim.* | *Hava soyuqdur.* || Bəli.
+Which needs a comma? | Kitab oxudum. | *Bəli gələcəyəm. | Mən gəldim. | Hava soyuqdur. || Bəli.
 *Gəl, gəl, gecikmə!* The commas separate… | homogeneous parts | *repeated words | introductory words | addresses || Repetition.
 A semicolon ends… | a question | *items in a numbered list except the last | an exclamation | a title || List.
 *Günəş çıxdı, hava isindi* is… | a simple sentence | *a complex sentence | a word combination | a one-part sentence || Two centres.

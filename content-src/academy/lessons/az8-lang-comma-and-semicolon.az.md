@@ -105,7 +105,7 @@ Nöqtəli vergül … arasında qoyulur. | istənilən iki söz | *içində verg
 *O, gözəl mahnı oxudu* cümləsində vergülün nə üçün lazım olduğunu izah et. :: **Vergülsüz *o gözəl mahnı* «həmin gözəl mahnı» kimi oxunardı və *o* təyin kimi görünərdi; vergül *o*-nun mübtəda olduğunu göstərir.**
 Nöqtəli vergüllü mürəkkəb cümlə yaz və seçimini izah et. :: **Məsələn: *Qış gəldi, dağlar ağardı; çaylar dondu, quşlar cənuba uçdu.* — hissələr uzundur və içində vergül var, ona görə əsas sərhəd nöqtəli vergüllə göstərilir.**
 ## assessment
-Harada vergül lazımdır? | *Kitab oxudum.* | *Bəli gələcəyəm.* | *Mən gəldim.* | *Hava soyuqdur.* || Bəli.
+Harada vergül lazımdır? | Kitab oxudum. | *Bəli gələcəyəm. | Mən gəldim. | Hava soyuqdur. || Bəli.
 *Gəl, gəl, gecikmə!* Vergüllər … ayırır. | həmcins üzvləri | *təkrarlanan sözləri | ara sözləri | müraciəti || Təkrar.
 Nöqtəli vergül … bitirir. | sualı | *nömrələnmiş siyahının sonuncudan başqa bəndlərini | nidanı | başlığı || Siyahı.
 *Günəş çıxdı, hava isindi* — … | sadə cümlədir | *mürəkkəb cümlədir | söz birləşməsidir | təktərkibli cümlədir || İki mərkəz.
