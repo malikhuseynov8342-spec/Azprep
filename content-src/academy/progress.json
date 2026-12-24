@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 612,
+ "lessons": 613,
  "lessons_by_lang": {
-  "en": 612,
-  "ru": 612,
-  "az": 612
+  "en": 613,
+  "ru": 613,
+  "az": 613
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -542,6 +542,7 @@
   "az7-tech-electrical-circuits-at-home",
   "az7-tech-technical-drawing",
   "az8-azhist-hulaguid-state",
+  "az8-azhist-kara-koyunlu-and-ag-koyunlu",
   "az8-azhist-mongol-invasions",
   "az8-bio-circulatory-system",
   "az8-bio-digestive-system",
