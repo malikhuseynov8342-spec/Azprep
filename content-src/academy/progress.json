@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 552,
+ "lessons": 553,
  "lessons_by_lang": {
-  "en": 552,
-  "ru": 552,
-  "az": 552
+  "en": 553,
+  "ru": 553,
+  "az": 553
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -556,6 +556,7 @@
   "az8-lit-jalil-mammadguluzade-and-molla-nasreddin",
   "az8-lit-literary-essay",
   "az8-lit-mirza-alakbar-sabir-satire",
+  "az8-lit-quoting-from-a-text",
   "az8-lit-structure-of-a-play",
   "az8-lit-uzeyir-hajibeyli-musical-comedies",
   "az8-math-the-quadratic-formula-and-discriminant",
