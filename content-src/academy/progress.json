@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 551,
+ "lessons": 552,
  "lessons_by_lang": {
-  "en": 551,
-  "ru": 551,
-  "az": 551
+  "en": 552,
+  "ru": 552,
+  "az": 552
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -554,6 +554,7 @@
   "az8-lit-abdulla-shaig",
   "az8-lit-conflict-in-drama",
   "az8-lit-jalil-mammadguluzade-and-molla-nasreddin",
+  "az8-lit-literary-essay",
   "az8-lit-mirza-alakbar-sabir-satire",
   "az8-lit-structure-of-a-play",
   "az8-lit-uzeyir-hajibeyli-musical-comedies",
