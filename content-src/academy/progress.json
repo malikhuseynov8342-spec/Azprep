@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 613,
+ "lessons": 614,
  "lessons_by_lang": {
-  "en": 613,
-  "ru": 613,
-  "az": 613
+  "en": 614,
+  "ru": 614,
+  "az": 614
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -541,6 +541,7 @@
   "az7-tech-design-project",
   "az7-tech-electrical-circuits-at-home",
   "az7-tech-technical-drawing",
+  "az8-azhist-founding-of-the-safavid-state",
   "az8-azhist-hulaguid-state",
   "az8-azhist-kara-koyunlu-and-ag-koyunlu",
   "az8-azhist-mongol-invasions",
