@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 553,
+ "lessons": 554,
  "lessons_by_lang": {
-  "en": 553,
-  "ru": 553,
-  "az": 553
+  "en": 554,
+  "ru": 554,
+  "az": 554
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -552,6 +552,7 @@
   "az8-lang-quotation-marks",
   "az8-lang-word-combinations",
   "az8-lit-abdulla-shaig",
+  "az8-lit-comparing-two-works",
   "az8-lit-conflict-in-drama",
   "az8-lit-jalil-mammadguluzade-and-molla-nasreddin",
   "az8-lit-literary-essay",
