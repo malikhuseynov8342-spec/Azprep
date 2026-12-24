@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 554,
+ "lessons": 555,
  "lessons_by_lang": {
-  "en": 554,
-  "ru": 554,
-  "az": 554
+  "en": 555,
+  "ru": 555,
+  "az": 555
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -560,6 +560,7 @@
   "az8-lit-quoting-from-a-text",
   "az8-lit-structure-of-a-play",
   "az8-lit-uzeyir-hajibeyli-musical-comedies",
+  "az8-math-square-root",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
