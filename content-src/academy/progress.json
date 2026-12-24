@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 610,
+ "lessons": 611,
  "lessons_by_lang": {
-  "en": 610,
-  "ru": 610,
-  "az": 610
+  "en": 611,
+  "ru": 611,
+  "az": 611
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -541,6 +541,7 @@
   "az7-tech-design-project",
   "az7-tech-electrical-circuits-at-home",
   "az7-tech-technical-drawing",
+  "az8-azhist-mongol-invasions",
   "az8-bio-circulatory-system",
   "az8-bio-digestive-system",
   "az8-bio-endocrine-system",
