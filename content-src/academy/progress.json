@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 563,
+ "lessons": 564,
  "lessons_by_lang": {
-  "en": 563,
-  "ru": 563,
-  "az": 563
+  "en": 564,
+  "ru": 564,
+  "az": 564
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -563,6 +563,7 @@
   "az8-math-incomplete-quadratic-equations",
   "az8-math-irrational-numbers",
   "az8-math-linear-inequalities",
+  "az8-math-parallelogram",
   "az8-math-problems-leading-to-quadratic-equations",
   "az8-math-properties-of-inequalities",
   "az8-math-properties-of-square-roots",
