@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 542,
+ "lessons": 543,
  "lessons_by_lang": {
-  "en": 542,
-  "ru": 542,
-  "az": 542
+  "en": 543,
+  "ru": 543,
+  "az": 543
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -542,6 +542,7 @@
   "az7-tech-electrical-circuits-at-home",
   "az7-tech-technical-drawing",
   "az8-lang-adverbial-modifiers",
+  "az8-lang-comma-and-semicolon",
   "az8-lang-homogeneous-parts",
   "az8-lang-introductory-words-and-addresses",
   "az8-lang-main-parts-of-the-sentence",
