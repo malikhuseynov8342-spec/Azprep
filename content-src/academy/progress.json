@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 614,
+ "lessons": 615,
  "lessons_by_lang": {
-  "en": 614,
-  "ru": 614,
-  "az": 614
+  "en": 615,
+  "ru": 615,
+  "az": 615
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -545,6 +545,7 @@
   "az8-azhist-hulaguid-state",
   "az8-azhist-kara-koyunlu-and-ag-koyunlu",
   "az8-azhist-mongol-invasions",
+  "az8-azhist-reforms-of-shah-abbas-i",
   "az8-bio-circulatory-system",
   "az8-bio-digestive-system",
   "az8-bio-endocrine-system",
