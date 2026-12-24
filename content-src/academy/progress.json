@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 594,
+ "lessons": 595,
  "lessons_by_lang": {
-  "en": 594,
-  "ru": 594,
-  "az": 594
+  "en": 595,
+  "ru": 595,
+  "az": 595
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -542,6 +542,7 @@
   "az7-tech-electrical-circuits-at-home",
   "az7-tech-technical-drawing",
   "az8-bio-circulatory-system",
+  "az8-bio-nervous-system",
   "az8-bio-respiratory-system",
   "az8-bio-skeletal-and-muscular-system",
   "az8-bio-tissues-and-organs",
