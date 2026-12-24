@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 621,
+ "lessons": 622,
  "lessons_by_lang": {
-  "en": 621,
-  "ru": 621,
-  "az": 621
+  "en": 622,
+  "ru": 622,
+  "az": 622
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -580,6 +580,7 @@
   "az8-geog-resources-of-the-caspian",
   "az8-geog-rivers-and-lakes",
   "az8-hist-absolute-monarchies",
+  "az8-hist-american-independence",
   "az8-hist-english-revolution",
   "az8-hist-enlightenment",
   "az8-hist-great-geographical-discoveries",
