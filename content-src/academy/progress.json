@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 573,
+ "lessons": 574,
  "lessons_by_lang": {
-  "en": 573,
-  "ru": 573,
-  "az": 573
+  "en": 574,
+  "ru": 574,
+  "az": 574
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -578,6 +578,7 @@
   "az8-phys-electric-charge",
   "az8-phys-heat-transfer-conduction-convection-radiation",
   "az8-phys-melting-boiling-evaporation",
+  "az8-phys-ohms-law",
   "az8-phys-specific-heat-capacity",
   "az8-phys-temperature-and-internal-energy",
   "az9-bio-photosynthesis",
