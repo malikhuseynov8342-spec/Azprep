@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 627,
+ "lessons": 628,
  "lessons_by_lang": {
-  "en": 627,
-  "ru": 627,
-  "az": 627
+  "en": 628,
+  "ru": 628,
+  "az": 628
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -570,6 +570,7 @@
   "az8-chem-protons-neutrons-electrons",
   "az8-chem-salts",
   "az8-eng-first-and-second-conditionals",
+  "az8-eng-listening-for-specific-information",
   "az8-eng-passive-voice-present-and-past",
   "az8-eng-relative-clauses",
   "az8-geog-climate-of-azerbaijan",
