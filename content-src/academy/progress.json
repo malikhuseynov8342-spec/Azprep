@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 623,
+ "lessons": 624,
  "lessons_by_lang": {
-  "en": 623,
-  "ru": 623,
-  "az": 623
+  "en": 624,
+  "ru": 624,
+  "az": 624
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -585,6 +585,7 @@
   "az8-hist-enlightenment",
   "az8-hist-french-revolution",
   "az8-hist-great-geographical-discoveries",
+  "az8-hist-industrial-revolution",
   "az8-hist-reformation",
   "az8-lang-adverbial-modifiers",
   "az8-lang-colon-and-dash",
