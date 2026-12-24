@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 549,
+ "lessons": 550,
  "lessons_by_lang": {
-  "en": 549,
-  "ru": 549,
-  "az": 549
+  "en": 550,
+  "ru": 550,
+  "az": 550
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -554,6 +554,7 @@
   "az8-lit-abdulla-shaig",
   "az8-lit-jalil-mammadguluzade-and-molla-nasreddin",
   "az8-lit-mirza-alakbar-sabir-satire",
+  "az8-lit-structure-of-a-play",
   "az8-lit-uzeyir-hajibeyli-musical-comedies",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
