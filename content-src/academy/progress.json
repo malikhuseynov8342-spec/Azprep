@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 575,
+ "lessons": 576,
  "lessons_by_lang": {
-  "en": 575,
-  "ru": 575,
-  "az": 575
+  "en": 576,
+  "ru": 576,
+  "az": 576
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -577,6 +577,7 @@
   "az8-phys-current-voltage-resistance",
   "az8-phys-electric-charge",
   "az8-phys-heat-transfer-conduction-convection-radiation",
+  "az8-phys-magnetic-field",
   "az8-phys-melting-boiling-evaporation",
   "az8-phys-ohms-law",
   "az8-phys-series-and-parallel-circuits",
