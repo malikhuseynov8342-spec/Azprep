@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 626,
+ "lessons": 627,
  "lessons_by_lang": {
-  "en": 626,
-  "ru": 626,
-  "az": 626
+  "en": 627,
+  "ru": 627,
+  "az": 627
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -571,6 +571,7 @@
   "az8-chem-salts",
   "az8-eng-first-and-second-conditionals",
   "az8-eng-passive-voice-present-and-past",
+  "az8-eng-relative-clauses",
   "az8-geog-climate-of-azerbaijan",
   "az8-geog-environmental-problems",
   "az8-geog-features-of-the-caspian",
