@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 598,
+ "lessons": 599,
  "lessons_by_lang": {
-  "en": 598,
-  "ru": 598,
-  "az": 598
+  "en": 599,
+  "ru": 599,
+  "az": 599
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -549,6 +549,7 @@
   "az8-bio-skeletal-and-muscular-system",
   "az8-bio-tissues-and-organs",
   "az8-bio-vision-and-hearing",
+  "az8-bio-vitamins-and-nutrition",
   "az8-chem-acids",
   "az8-chem-bases",
   "az8-chem-covalent-bond",
