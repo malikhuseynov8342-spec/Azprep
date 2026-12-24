@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 599,
+ "lessons": 600,
  "lessons_by_lang": {
-  "en": 599,
-  "ru": 599,
-  "az": 599
+  "en": 600,
+  "ru": 600,
+  "az": 600
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -544,6 +544,7 @@
   "az8-bio-circulatory-system",
   "az8-bio-digestive-system",
   "az8-bio-endocrine-system",
+  "az8-bio-kidneys-and-excretion",
   "az8-bio-nervous-system",
   "az8-bio-respiratory-system",
   "az8-bio-skeletal-and-muscular-system",
