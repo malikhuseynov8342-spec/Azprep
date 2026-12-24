@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 617,
+ "lessons": 618,
  "lessons_by_lang": {
-  "en": 617,
-  "ru": 617,
-  "az": 617
+  "en": 618,
+  "ru": 618,
+  "az": 618
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -580,6 +580,7 @@
   "az8-geog-resources-of-the-caspian",
   "az8-geog-rivers-and-lakes",
   "az8-hist-great-geographical-discoveries",
+  "az8-hist-reformation",
   "az8-lang-adverbial-modifiers",
   "az8-lang-colon-and-dash",
   "az8-lang-comma-and-semicolon",
