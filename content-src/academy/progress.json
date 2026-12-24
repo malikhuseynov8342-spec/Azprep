@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 601,
+ "lessons": 602,
  "lessons_by_lang": {
-  "en": 601,
-  "ru": 601,
-  "az": 601
+  "en": 602,
+  "ru": 602,
+  "az": 602
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -564,6 +564,7 @@
   "az8-chem-protons-neutrons-electrons",
   "az8-chem-salts",
   "az8-geog-location-and-borders",
+  "az8-geog-relief-greater-and-lesser-caucasus",
   "az8-lang-adverbial-modifiers",
   "az8-lang-colon-and-dash",
   "az8-lang-comma-and-semicolon",
