@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 558,
+ "lessons": 559,
  "lessons_by_lang": {
-  "en": 558,
-  "ru": 558,
-  "az": 558
+  "en": 559,
+  "ru": 559,
+  "az": 559
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -565,6 +565,7 @@
   "az8-math-properties-of-square-roots",
   "az8-math-square-root",
   "az8-math-the-quadratic-formula-and-discriminant",
+  "az8-math-vietas-theorem",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
