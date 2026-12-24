@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 586,
+ "lessons": 587,
  "lessons_by_lang": {
-  "en": 586,
-  "ru": 586,
-  "az": 586
+  "en": 587,
+  "ru": 587,
+  "az": 587
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -544,6 +544,7 @@
   "az8-chem-acids",
   "az8-chem-bases",
   "az8-chem-electron-shells",
+  "az8-chem-ionic-bond",
   "az8-chem-mendeleevs-periodic-law",
   "az8-chem-oxides",
   "az8-chem-periodic-trends",
