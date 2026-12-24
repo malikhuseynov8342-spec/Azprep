@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 547,
+ "lessons": 548,
  "lessons_by_lang": {
-  "en": 547,
-  "ru": 547,
-  "az": 547
+  "en": 548,
+  "ru": 548,
+  "az": 548
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -551,6 +551,7 @@
   "az8-lang-one-part-sentences",
   "az8-lang-quotation-marks",
   "az8-lang-word-combinations",
+  "az8-lit-abdulla-shaig",
   "az8-lit-jalil-mammadguluzade-and-molla-nasreddin",
   "az8-lit-mirza-alakbar-sabir-satire",
   "az8-math-the-quadratic-formula-and-discriminant",
