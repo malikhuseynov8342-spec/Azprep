@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 570,
+ "lessons": 571,
  "lessons_by_lang": {
-  "en": 570,
-  "ru": 570,
-  "az": 570
+  "en": 571,
+  "ru": 571,
+  "az": 571
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -575,6 +575,7 @@
   "az8-math-trapezoid",
   "az8-math-vietas-theorem",
   "az8-phys-heat-transfer-conduction-convection-radiation",
+  "az8-phys-melting-boiling-evaporation",
   "az8-phys-specific-heat-capacity",
   "az8-phys-temperature-and-internal-energy",
   "az9-bio-photosynthesis",
