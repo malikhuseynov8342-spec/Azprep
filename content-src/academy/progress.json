@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 539,
+ "lessons": 540,
  "lessons_by_lang": {
-  "en": 539,
-  "ru": 539,
-  "az": 539
+  "en": 540,
+  "ru": 540,
+  "az": 540
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -544,6 +544,7 @@
   "az8-lang-adverbial-modifiers",
   "az8-lang-main-parts-of-the-sentence",
   "az8-lang-object-and-attribute",
+  "az8-lang-one-part-sentences",
   "az8-lang-word-combinations",
   "az8-math-the-quadratic-formula-and-discriminant",
   "az9-bio-photosynthesis",
