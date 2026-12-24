@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 585,
+ "lessons": 586,
  "lessons_by_lang": {
-  "en": 585,
-  "ru": 585,
-  "az": 585
+  "en": 586,
+  "ru": 586,
+  "az": 586
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -546,6 +546,7 @@
   "az8-chem-electron-shells",
   "az8-chem-mendeleevs-periodic-law",
   "az8-chem-oxides",
+  "az8-chem-periodic-trends",
   "az8-chem-protons-neutrons-electrons",
   "az8-chem-salts",
   "az8-lang-adverbial-modifiers",
