@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 557,
+ "lessons": 558,
  "lessons_by_lang": {
-  "en": 557,
-  "ru": 557,
-  "az": 557
+  "en": 558,
+  "ru": 558,
+  "az": 558
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -560,6 +560,7 @@
   "az8-lit-quoting-from-a-text",
   "az8-lit-structure-of-a-play",
   "az8-lit-uzeyir-hajibeyli-musical-comedies",
+  "az8-math-incomplete-quadratic-equations",
   "az8-math-irrational-numbers",
   "az8-math-properties-of-square-roots",
   "az8-math-square-root",
