@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 639,
+ "lessons": 640,
  "lessons_by_lang": {
-  "en": 639,
-  "ru": 639,
-  "az": 639
+  "en": 640,
+  "ru": 640,
+  "az": 640
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -632,6 +632,7 @@
   "az8-math-vietas-theorem",
   "az8-pe-athletics-throwing",
   "az8-pe-basketball-tactics",
+  "az8-pe-sports-nutrition-basics",
   "az8-phys-current-voltage-resistance",
   "az8-phys-earths-magnetic-field",
   "az8-phys-electric-charge",
