@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 634,
+ "lessons": 635,
  "lessons_by_lang": {
-  "en": 634,
-  "ru": 634,
-  "az": 634
+  "en": 635,
+  "ru": 635,
+  "az": 635
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -641,6 +641,7 @@
   "az8-phys-series-and-parallel-circuits",
   "az8-phys-specific-heat-capacity",
   "az8-phys-temperature-and-internal-energy",
+  "az8-tech-mechanisms-and-gears",
   "az9-bio-photosynthesis",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
