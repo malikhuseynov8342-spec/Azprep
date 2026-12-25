@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 633,
+ "lessons": 634,
  "lessons_by_lang": {
-  "en": 633,
-  "ru": 633,
-  "az": 633
+  "en": 634,
+  "ru": 634,
+  "az": 634
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -593,6 +593,7 @@
   "az8-hist-great-geographical-discoveries",
   "az8-hist-industrial-revolution",
   "az8-hist-reformation",
+  "az8-inf-computer-networks-basics",
   "az8-inf-functions",
   "az8-inf-lists-and-loops",
   "az8-inf-python-first-programs",
