@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 687,
+ "lessons": 688,
  "lessons_by_lang": {
-  "en": 687,
-  "ru": 687,
-  "az": 687
+  "en": 688,
+  "ru": 688,
+  "az": 688
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -694,6 +694,7 @@
   "az9-lit-samad-vurgun",
   "az9-lit-writing-an-analytical-essay",
   "az9-math-graph-of-y-ax",
+  "az9-math-quadratic-inequalities",
   "az9-math-vertex-form-and-transformations",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
