@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 699,
+ "lessons": 700,
  "lessons_by_lang": {
-  "en": 699,
-  "ru": 699,
-  "az": 699
+  "en": 700,
+  "ru": 700,
+  "az": 700
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -698,6 +698,7 @@
   "az9-math-graph-of-y-ax",
   "az9-math-infinite-geometric-series",
   "az9-math-inscribed-and-central-angles",
+  "az9-math-inscribed-and-circumscribed-polygons",
   "az9-math-interval-method",
   "az9-math-law-of-cosines",
   "az9-math-law-of-sines",
