@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 644,
+ "lessons": 645,
  "lessons_by_lang": {
-  "en": 644,
-  "ru": 644,
-  "az": 644
+  "en": 645,
+  "ru": 645,
+  "az": 645
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -652,6 +652,7 @@
   "az9-dim-open-and-coded-answers",
   "az9-dim-phonetics-and-spelling-review",
   "az9-dim-time-management-and-test-strategy",
+  "az9-dim-vocabulary-and-word-formation-review",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
