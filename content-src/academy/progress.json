@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 701,
+ "lessons": 702,
  "lessons_by_lang": {
-  "en": 701,
-  "ru": 701,
-  "az": 701
+  "en": 702,
+  "ru": 702,
+  "az": 702
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -694,6 +694,7 @@
   "az9-lit-samad-vurgun",
   "az9-lit-writing-an-analytical-essay",
   "az9-math-arithmetic-progression",
+  "az9-math-classical-probability",
   "az9-math-geometric-progression",
   "az9-math-graph-of-y-ax",
   "az9-math-infinite-geometric-series",
