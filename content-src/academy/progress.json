@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 698,
+ "lessons": 699,
  "lessons_by_lang": {
-  "en": 698,
-  "ru": 698,
-  "az": 698
+  "en": 699,
+  "ru": 699,
+  "az": 699
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -705,6 +705,7 @@
   "az9-math-similar-triangles",
   "az9-math-sine-cosine-and-tangent-of-an-acute-angle",
   "az9-math-sum-of-an-arithmetic-progression",
+  "az9-math-tangent-to-a-circle",
   "az9-math-vertex-form-and-transformations",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
