@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 689,
+ "lessons": 690,
  "lessons_by_lang": {
-  "en": 689,
-  "ru": 689,
-  "az": 689
+  "en": 690,
+  "ru": 690,
+  "az": 690
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -693,6 +693,7 @@
   "az9-lit-nizami-ganjavi-khamsa",
   "az9-lit-samad-vurgun",
   "az9-lit-writing-an-analytical-essay",
+  "az9-math-arithmetic-progression",
   "az9-math-graph-of-y-ax",
   "az9-math-interval-method",
   "az9-math-quadratic-inequalities",
