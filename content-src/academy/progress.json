@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 665,
+ "lessons": 666,
  "lessons_by_lang": {
-  "en": 665,
-  "ru": 665,
-  "az": 665
+  "en": 666,
+  "ru": 666,
+  "az": 666
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -672,6 +672,7 @@
   "az9-dim-triangles-and-quadrilaterals-review",
   "az9-dim-vocabulary-and-word-formation-for-the-exam",
   "az9-dim-vocabulary-and-word-formation-review",
+  "az9-dim-writing-a-picture-based-story",
   "az9-dim-writing-open-answers",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
