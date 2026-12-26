@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 706,
+ "lessons": 707,
  "lessons_by_lang": {
-  "en": 706,
-  "ru": 706,
-  "az": 706
+  "en": 707,
+  "ru": 707,
+  "az": 707
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -711,6 +711,7 @@
   "az9-math-sum-of-an-arithmetic-progression",
   "az9-math-tangent-to-a-circle",
   "az9-math-vertex-form-and-transformations",
+  "az9-phys-circular-motion",
   "az9-phys-displacement-and-velocity",
   "az9-phys-free-fall",
   "az9-phys-newtons-laws-of-motion",
