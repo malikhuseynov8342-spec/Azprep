@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 673,
+ "lessons": 674,
  "lessons_by_lang": {
-  "en": 673,
-  "ru": 673,
-  "az": 673
+  "en": 674,
+  "ru": 674,
+  "az": 674
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -680,6 +680,7 @@
   "az9-lang-direct-and-indirect-speech",
   "az9-lang-functional-styles",
   "az9-lang-punctuation-in-complex-sentences",
+  "az9-lang-text-analysis-for-the-final-exam",
   "az9-lang-types-of-subordinate-clauses",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
