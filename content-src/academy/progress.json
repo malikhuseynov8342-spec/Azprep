@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 681,
+ "lessons": 682,
  "lessons_by_lang": {
-  "en": 681,
-  "ru": 681,
-  "az": 681
+  "en": 682,
+  "ru": 682,
+  "az": 682
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -686,6 +686,7 @@
   "az9-lang-types-of-subordinate-clauses",
   "az9-lit-fuzuli-leyli-and-majnun",
   "az9-lit-huseyn-javid-romantic-drama",
+  "az9-lit-mikayil-mushfig",
   "az9-lit-nasimi-and-sufi-poetry",
   "az9-lit-nizami-ganjavi-khamsa",
   "az9-lit-samad-vurgun",
