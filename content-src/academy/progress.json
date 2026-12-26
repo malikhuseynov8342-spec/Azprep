@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 712,
+ "lessons": 713,
  "lessons_by_lang": {
-  "en": 712,
-  "ru": 712,
-  "az": 712
+  "en": 713,
+  "ru": 713,
+  "az": 713
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -712,6 +712,7 @@
   "az9-math-tangent-to-a-circle",
   "az9-math-vertex-form-and-transformations",
   "az9-phys-circular-motion",
+  "az9-phys-conservation-of-mechanical-energy",
   "az9-phys-conservation-of-momentum",
   "az9-phys-displacement-and-velocity",
   "az9-phys-elastic-force-and-hookes-law",
