@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 641,
+ "lessons": 642,
  "lessons_by_lang": {
-  "en": 641,
-  "ru": 641,
-  "az": 641
+  "en": 642,
+  "ru": 642,
+  "az": 642
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -649,6 +649,7 @@
   "az8-tech-mechanisms-and-gears",
   "az9-bio-photosynthesis",
   "az9-dim-exam-format-and-scoring",
+  "az9-dim-time-management-and-test-strategy",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
