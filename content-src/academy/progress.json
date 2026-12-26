@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 700,
+ "lessons": 701,
  "lessons_by_lang": {
-  "en": 700,
-  "ru": 700,
-  "az": 700
+  "en": 701,
+  "ru": 701,
+  "az": 701
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -702,6 +702,7 @@
   "az9-math-interval-method",
   "az9-math-law-of-cosines",
   "az9-math-law-of-sines",
+  "az9-math-mean-median-mode",
   "az9-math-quadratic-inequalities",
   "az9-math-similar-triangles",
   "az9-math-sine-cosine-and-tangent-of-an-acute-angle",
