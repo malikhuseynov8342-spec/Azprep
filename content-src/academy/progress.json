@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 676,
+ "lessons": 677,
  "lessons_by_lang": {
-  "en": 676,
-  "ru": 676,
-  "az": 676
+  "en": 677,
+  "ru": 677,
+  "az": 677
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -684,6 +684,7 @@
   "az9-lang-punctuation-in-complex-sentences",
   "az9-lang-text-analysis-for-the-final-exam",
   "az9-lang-types-of-subordinate-clauses",
+  "az9-lit-nizami-ganjavi-khamsa",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
