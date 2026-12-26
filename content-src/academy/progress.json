@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 653,
+ "lessons": 654,
  "lessons_by_lang": {
-  "en": 653,
-  "ru": 653,
-  "az": 653
+  "en": 654,
+  "ru": 654,
+  "az": 654
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -649,6 +649,7 @@
   "az8-tech-mechanisms-and-gears",
   "az9-bio-photosynthesis",
   "az9-dim-algebraic-expressions-review",
+  "az9-dim-equations-and-systems-review",
   "az9-dim-exam-format-and-scoring",
   "az9-dim-fractions-percentages-and-proportions",
   "az9-dim-morphology-review",
