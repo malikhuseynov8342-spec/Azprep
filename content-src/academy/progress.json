@@ -1,13 +1,13 @@
 {
- "school_topics": 983,
+ "school_topics": 1009,
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 640,
+ "lessons": 641,
  "lessons_by_lang": {
-  "en": 640,
-  "ru": 640,
-  "az": 640
+  "en": 641,
+  "ru": 641,
+  "az": 641
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -648,6 +648,7 @@
   "az8-tech-intro-to-robotics",
   "az8-tech-mechanisms-and-gears",
   "az9-bio-photosynthesis",
+  "az9-dim-exam-format-and-scoring",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]

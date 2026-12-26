@@ -19,6 +19,7 @@ SUBJ = {
  'civ': 'Civics and society|Обществознание|Vətəndaşlıq və cəmiyyət',
  'def': 'Pre-conscription training|Допризывная подготовка|Çağırışaqədərki hazırlıq',
  'econ': 'Economics and finance|Экономика и финансы|İqtisadiyyat və maliyyə',
+ 'dim': 'DİM exam prep|Подготовка к экзамену ГЭЦ|DİM imtahanına hazırlıq',
 }
 G = {}
 G[1] = {

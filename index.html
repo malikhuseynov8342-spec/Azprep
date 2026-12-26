@@ -1947,7 +1947,7 @@ let mt;function saveMeta(){local();clearTimeout(mt);mt=setTimeout(()=>put('meta'
 const saveMat=m=>put('m-'+m.id,m);
 
 /* ---------- routing ---------- */
-const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='89e7bf08';
+const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='e46eeb1f';
 function route(){const h=location.hash.slice(1).split('/')[0];cur.view=VIEWS.includes(h)?h:h==='materials'?'library':'home';for(const v of VIEWS)$('#v-'+v).hidden=v!==cur.view;$$('#tabs a').forEach(a=>{const on=a.dataset.v===cur.view;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});enterView();renderView()}
 function go(v){if(location.hash!=='#'+v)location.hash=v;else route();scrollTo(0,0)}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
@@ -3237,7 +3237,7 @@ const ACA=(()=>{
  const ICON={school:'<svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.4 9 2.4 12 0v-5"/></svg>',uni:'<svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg>',
   search:'<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>',check:'<svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>',
   book:'<svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/></svg>',dot:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/></svg>'};
- const SUBI={math:'∑',alg:'x²',geo:'△',phys:'F',chem:'⚗',bio:'❦',hist:'Ⅳ',azhist:'Ⅳ',geog:'◍',eng:'En',lang:'Aa',lit:'¶',inf:'</>',econ:'€',civ:'⚖',art:'✎',music:'♪',pe:'◎',life:'☀',tech:'⚙',rus:'Ру',phil:'φ',psy:'Ψ',env:'❧',def:'★'};
+ const SUBI={math:'∑',alg:'x²',geo:'△',phys:'F',chem:'⚗',bio:'❦',hist:'Ⅳ',azhist:'Ⅳ',geog:'◍',eng:'En',lang:'Aa',lit:'¶',inf:'</>',econ:'€',civ:'⚖',art:'✎',music:'♪',pe:'◎',life:'☀',tech:'⚙',rus:'Ру',phil:'φ',psy:'Ψ',env:'❧',def:'★',dim:'✓'};
 
  /* ---------- views ---------- */
  const root=()=>document.getElementById('v-academy');
