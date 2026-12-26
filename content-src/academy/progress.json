@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 718,
+ "lessons": 719,
  "lessons_by_lang": {
-  "en": 718,
-  "ru": 718,
-  "az": 718
+  "en": 719,
+  "ru": 719,
+  "az": 719
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -650,6 +650,7 @@
   "az9-bio-photosynthesis",
   "az9-chem-electrolytes-and-non-electrolytes",
   "az9-chem-ionic-equations",
+  "az9-chem-ph-scale",
   "az9-dim-algebraic-expressions-review",
   "az9-dim-circles-areas-and-coordinates-review",
   "az9-dim-equations-and-systems-review",
