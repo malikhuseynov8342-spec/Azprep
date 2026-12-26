@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 680,
+ "lessons": 681,
  "lessons_by_lang": {
-  "en": 680,
-  "ru": 680,
-  "az": 680
+  "en": 681,
+  "ru": 681,
+  "az": 681
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -688,6 +688,7 @@
   "az9-lit-huseyn-javid-romantic-drama",
   "az9-lit-nasimi-and-sufi-poetry",
   "az9-lit-nizami-ganjavi-khamsa",
+  "az9-lit-samad-vurgun",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
