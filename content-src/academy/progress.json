@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 704,
+ "lessons": 705,
  "lessons_by_lang": {
-  "en": 704,
-  "ru": 704,
-  "az": 704
+  "en": 705,
+  "ru": 705,
+  "az": 705
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -713,6 +713,7 @@
   "az9-math-vertex-form-and-transformations",
   "az9-phys-displacement-and-velocity",
   "az9-phys-newtons-laws-of-motion",
+  "az9-phys-uniformly-accelerated-motion",
   "m-introir-realism"
  ]
 }
