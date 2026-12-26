@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 656,
+ "lessons": 657,
  "lessons_by_lang": {
-  "en": 656,
-  "ru": 656,
-  "az": 656
+  "en": 657,
+  "ru": 657,
+  "az": 657
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -658,6 +658,7 @@
   "az9-dim-numbers-and-calculations-review",
   "az9-dim-open-and-coded-answers",
   "az9-dim-phonetics-and-spelling-review",
+  "az9-dim-progressions-review",
   "az9-dim-reading-literary-texts",
   "az9-dim-reading-publicistic-texts",
   "az9-dim-syntax-and-punctuation-review",
