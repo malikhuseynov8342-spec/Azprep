@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 692,
+ "lessons": 693,
  "lessons_by_lang": {
-  "en": 692,
-  "ru": 692,
-  "az": 692
+  "en": 693,
+  "ru": 693,
+  "az": 693
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -696,6 +696,7 @@
   "az9-math-arithmetic-progression",
   "az9-math-geometric-progression",
   "az9-math-graph-of-y-ax",
+  "az9-math-infinite-geometric-series",
   "az9-math-interval-method",
   "az9-math-quadratic-inequalities",
   "az9-math-sum-of-an-arithmetic-progression",
