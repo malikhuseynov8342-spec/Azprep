@@ -69,7 +69,7 @@ $$ çünki → səbəb ;  ki + arzu şəkli → məqsəd ;  -sa → şərt ;  -s
 - nə qədər… o qədər — kəmiyyət.
 - elə… ki — nəticə.
 ## connections
-Dərs **Tabeli mürəkkəb cümlələr** mövzusunu davam etdirir və **Tamamlıq və təyin** və **Zərfliklər** mövzularına əsaslanır.
+Dərs **Tabeli mürəkkəb cümlələr** mövzusunu davam etdirir və **Tamamlıq və təyin** və **Zərflik** mövzularına əsaslanır.
 ## advanced
 **Bir cümlədə bir neçə növ.** *Əgər imkanım olsa, Şəkiyə gedəcəyəm ki, Xan sarayını görüm* — şərt + məqsəd.
 
