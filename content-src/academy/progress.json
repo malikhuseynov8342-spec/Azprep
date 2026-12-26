@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 685,
+ "lessons": 686,
  "lessons_by_lang": {
-  "en": 685,
-  "ru": 685,
-  "az": 685
+  "en": 686,
+  "ru": 686,
+  "az": 686
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -693,6 +693,7 @@
   "az9-lit-nizami-ganjavi-khamsa",
   "az9-lit-samad-vurgun",
   "az9-lit-writing-an-analytical-essay",
+  "az9-math-graph-of-y-ax",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
