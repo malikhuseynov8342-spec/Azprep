@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 709,
+ "lessons": 710,
  "lessons_by_lang": {
-  "en": 709,
-  "ru": 709,
-  "az": 709
+  "en": 710,
+  "ru": 710,
+  "az": 710
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -715,6 +715,7 @@
   "az9-phys-displacement-and-velocity",
   "az9-phys-elastic-force-and-hookes-law",
   "az9-phys-free-fall",
+  "az9-phys-friction-force",
   "az9-phys-law-of-universal-gravitation",
   "az9-phys-newtons-laws-of-motion",
   "az9-phys-uniformly-accelerated-motion",
