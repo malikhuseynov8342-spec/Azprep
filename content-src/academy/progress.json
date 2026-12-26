@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 668,
+ "lessons": 669,
  "lessons_by_lang": {
-  "en": 668,
-  "ru": 668,
-  "az": 668
+  "en": 669,
+  "ru": 669,
+  "az": 669
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -676,6 +676,7 @@
   "az9-dim-writing-open-answers",
   "az9-lang-complex-sentences-with-subordinate-clauses",
   "az9-lang-compound-sentences",
+  "az9-lang-types-of-subordinate-clauses",
   "az9-phys-newtons-laws-of-motion",
   "m-introir-realism"
  ]
