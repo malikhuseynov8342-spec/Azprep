@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 694,
+ "lessons": 695,
  "lessons_by_lang": {
-  "en": 694,
-  "ru": 694,
-  "az": 694
+  "en": 695,
+  "ru": 695,
+  "az": 695
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -700,6 +700,7 @@
   "az9-math-interval-method",
   "az9-math-quadratic-inequalities",
   "az9-math-similar-triangles",
+  "az9-math-sine-cosine-and-tangent-of-an-acute-angle",
   "az9-math-sum-of-an-arithmetic-progression",
   "az9-math-vertex-form-and-transformations",
   "az9-phys-newtons-laws-of-motion",
