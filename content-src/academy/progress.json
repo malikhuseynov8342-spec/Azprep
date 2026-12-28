@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 747,
+ "lessons": 748,
  "lessons_by_lang": {
-  "en": 747,
-  "ru": 747,
-  "az": 747
+  "en": 748,
+  "ru": 748,
+  "az": 748
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -702,6 +702,7 @@
   "az9-geog-agriculture",
   "az9-geog-migration",
   "az9-geog-oil-and-gas-industry",
+  "az9-geog-tourism",
   "az9-geog-transport-corridors",
   "az9-geog-urbanisation",
   "az9-geog-world-population-growth",
