@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 733,
+ "lessons": 734,
  "lessons_by_lang": {
-  "en": 733,
-  "ru": 733,
-  "az": 733
+  "en": 734,
+  "ru": 734,
+  "az": 734
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -647,6 +647,7 @@
   "az8-tech-3d-modelling",
   "az8-tech-intro-to-robotics",
   "az8-tech-mechanisms-and-gears",
+  "az9-bio-cell-membrane-and-transport",
   "az9-bio-cell-organelles",
   "az9-bio-cell-theory",
   "az9-bio-photosynthesis",
