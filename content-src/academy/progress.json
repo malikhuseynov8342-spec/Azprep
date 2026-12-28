@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 760,
+ "lessons": 761,
  "lessons_by_lang": {
-  "en": 760,
-  "ru": 760,
-  "az": 760
+  "en": 761,
+  "ru": 761,
+  "az": 761
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -718,6 +718,7 @@
   "az9-hist-colonial-empires",
   "az9-hist-napoleonic-wars",
   "az9-hist-nationalism-and-unification-of-germany-and-italy",
+  "az9-hist-ottoman-tanzimat-reforms",
   "az9-lang-common-spelling-errors",
   "az9-lang-complex-sentences-with-subordinate-clauses",
   "az9-lang-compound-sentences",
