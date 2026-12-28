@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 737,
+ "lessons": 738,
  "lessons_by_lang": {
-  "en": 737,
-  "ru": 737,
-  "az": 737
+  "en": 738,
+  "ru": 738,
+  "az": 738
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -651,6 +651,7 @@
   "az9-bio-cell-organelles",
   "az9-bio-cell-theory",
   "az9-bio-cellular-respiration",
+  "az9-bio-dna-and-genes",
   "az9-bio-enzymes",
   "az9-bio-mitosis",
   "az9-bio-photosynthesis",
