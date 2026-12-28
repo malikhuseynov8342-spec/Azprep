@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 750,
+ "lessons": 751,
  "lessons_by_lang": {
-  "en": 750,
-  "ru": 750,
-  "az": 750
+  "en": 751,
+  "ru": 751,
+  "az": 751
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -702,6 +702,7 @@
   "az9-geog-absheron-khizi",
   "az9-geog-agriculture",
   "az9-geog-ganja-dashkasan-and-gazakh-tovuz",
+  "az9-geog-karabakh-and-east-zangezur",
   "az9-geog-migration",
   "az9-geog-oil-and-gas-industry",
   "az9-geog-tourism",
