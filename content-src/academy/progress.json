@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 754,
+ "lessons": 755,
  "lessons_by_lang": {
-  "en": 754,
-  "ru": 754,
-  "az": 754
+  "en": 755,
+  "ru": 755,
+  "az": 755
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -650,6 +650,7 @@
   "az9-azhist-gulustan-and-turkmenchay-treaties",
   "az9-azhist-karabakh-guba-and-shaki-khanates",
   "az9-azhist-nadir-shah-and-the-rise-of-khanates",
+  "az9-azhist-oil-boom-in-baku",
   "az9-bio-cell-membrane-and-transport",
   "az9-bio-cell-organelles",
   "az9-bio-cell-theory",
