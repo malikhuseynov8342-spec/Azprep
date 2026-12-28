@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 770,
+ "lessons": 771,
  "lessons_by_lang": {
-  "en": 770,
-  "ru": 770,
-  "az": 770
+  "en": 771,
+  "ru": 771,
+  "az": 771
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -711,6 +711,7 @@
   "az9-eng-tenses-review",
   "az9-eng-third-conditional",
   "az9-eng-vocabulary-in-context",
+  "az9-eng-writing-an-essay",
   "az9-geog-absheron-khizi",
   "az9-geog-agriculture",
   "az9-geog-ganja-dashkasan-and-gazakh-tovuz",
