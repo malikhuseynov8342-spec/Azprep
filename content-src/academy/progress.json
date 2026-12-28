@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 761,
+ "lessons": 762,
  "lessons_by_lang": {
-  "en": 761,
-  "ru": 761,
-  "az": 761
+  "en": 762,
+  "ru": 762,
+  "az": 762
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -715,6 +715,7 @@
   "az9-geog-transport-corridors",
   "az9-geog-urbanisation",
   "az9-geog-world-population-growth",
+  "az9-hist-causes-of-world-war-i",
   "az9-hist-colonial-empires",
   "az9-hist-napoleonic-wars",
   "az9-hist-nationalism-and-unification-of-germany-and-italy",
