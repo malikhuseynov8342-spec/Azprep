@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 742,
+ "lessons": 743,
  "lessons_by_lang": {
-  "en": 742,
-  "ru": 742,
-  "az": 742
+  "en": 743,
+  "ru": 743,
+  "az": 743
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -699,6 +699,7 @@
   "az9-dim-vocabulary-and-word-formation-review",
   "az9-dim-writing-a-picture-based-story",
   "az9-dim-writing-open-answers",
+  "az9-geog-migration",
   "az9-geog-world-population-growth",
   "az9-lang-common-spelling-errors",
   "az9-lang-complex-sentences-with-subordinate-clauses",
