@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 772,
+ "lessons": 773,
  "lessons_by_lang": {
-  "en": 772,
-  "ru": 772,
-  "az": 772
+  "en": 773,
+  "ru": 773,
+  "az": 773
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -729,6 +729,7 @@
   "az9-hist-ottoman-tanzimat-reforms",
   "az9-hist-russian-revolutions-of-1917",
   "az9-hist-world-war-i",
+  "az9-inf-databases-tables-and-queries",
   "az9-inf-spreadsheets-functions-and-charts",
   "az9-lang-common-spelling-errors",
   "az9-lang-complex-sentences-with-subordinate-clauses",
