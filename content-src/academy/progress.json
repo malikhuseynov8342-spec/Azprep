@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 777,
+ "lessons": 778,
  "lessons_by_lang": {
-  "en": 777,
-  "ru": 777,
-  "az": 777
+  "en": 778,
+  "ru": 778,
+  "az": 778
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -784,6 +784,7 @@
   "az9-phys-pendulum-and-spring-oscillations",
   "az9-phys-sound",
   "az9-phys-uniformly-accelerated-motion",
+  "az9-tech-choosing-a-profession",
   "az9-tech-electronics-basics",
   "az9-tech-product-design-process",
   "m-introir-realism"
