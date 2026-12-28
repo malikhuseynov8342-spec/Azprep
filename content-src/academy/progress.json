@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 735,
+ "lessons": 736,
  "lessons_by_lang": {
-  "en": 735,
-  "ru": 735,
-  "az": 735
+  "en": 736,
+  "ru": 736,
+  "az": 736
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -650,6 +650,7 @@
   "az9-bio-cell-membrane-and-transport",
   "az9-bio-cell-organelles",
   "az9-bio-cell-theory",
+  "az9-bio-enzymes",
   "az9-bio-mitosis",
   "az9-bio-photosynthesis",
   "az9-chem-alkali-and-alkaline-earth-metals",
