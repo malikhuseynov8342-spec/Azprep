@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 768,
+ "lessons": 769,
  "lessons_by_lang": {
-  "en": 768,
-  "ru": 768,
-  "az": 768
+  "en": 769,
+  "ru": 769,
+  "az": 769
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -706,6 +706,7 @@
   "az9-dim-writing-a-picture-based-story",
   "az9-dim-writing-open-answers",
   "az9-eng-gerunds-and-infinitives",
+  "az9-eng-reading-comprehension-strategies",
   "az9-eng-reported-speech",
   "az9-eng-tenses-review",
   "az9-eng-third-conditional",
