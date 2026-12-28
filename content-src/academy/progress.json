@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 758,
+ "lessons": 759,
  "lessons_by_lang": {
-  "en": 758,
-  "ru": 758,
-  "az": 758
+  "en": 759,
+  "ru": 759,
+  "az": 759
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -716,6 +716,7 @@
   "az9-geog-urbanisation",
   "az9-geog-world-population-growth",
   "az9-hist-napoleonic-wars",
+  "az9-hist-nationalism-and-unification-of-germany-and-italy",
   "az9-lang-common-spelling-errors",
   "az9-lang-complex-sentences-with-subordinate-clauses",
   "az9-lang-compound-sentences",
