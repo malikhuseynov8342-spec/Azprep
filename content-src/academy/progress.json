@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 766,
+ "lessons": 767,
  "lessons_by_lang": {
-  "en": 766,
-  "ru": 766,
-  "az": 766
+  "en": 767,
+  "ru": 767,
+  "az": 767
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -705,6 +705,7 @@
   "az9-dim-vocabulary-and-word-formation-review",
   "az9-dim-writing-a-picture-based-story",
   "az9-dim-writing-open-answers",
+  "az9-eng-gerunds-and-infinitives",
   "az9-eng-reported-speech",
   "az9-eng-tenses-review",
   "az9-geog-absheron-khizi",
