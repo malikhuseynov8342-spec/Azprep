@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 756,
+ "lessons": 757,
  "lessons_by_lang": {
-  "en": 756,
-  "ru": 756,
-  "az": 756
+  "en": 757,
+  "ru": 757,
+  "az": 757
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -648,6 +648,7 @@
   "az8-tech-intro-to-robotics",
   "az8-tech-mechanisms-and-gears",
   "az9-azhist-gulustan-and-turkmenchay-treaties",
+  "az9-azhist-haji-zeynalabdin-taghiyev-and-philanthropy",
   "az9-azhist-karabakh-guba-and-shaki-khanates",
   "az9-azhist-nadir-shah-and-the-rise-of-khanates",
   "az9-azhist-national-enlightenment",
