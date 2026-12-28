@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 727,
+ "lessons": 728,
  "lessons_by_lang": {
-  "en": 727,
-  "ru": 727,
-  "az": 727
+  "en": 728,
+  "ru": 728,
+  "az": 728
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -652,6 +652,7 @@
   "az9-chem-electrolysis",
   "az9-chem-electrolytes-and-non-electrolytes",
   "az9-chem-electron-balance-method",
+  "az9-chem-general-properties-of-metals",
   "az9-chem-halogens",
   "az9-chem-hydrolysis-of-salts",
   "az9-chem-ionic-equations",
