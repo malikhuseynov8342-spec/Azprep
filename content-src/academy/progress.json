@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 725,
+ "lessons": 726,
  "lessons_by_lang": {
-  "en": 725,
-  "ru": 725,
-  "az": 725
+  "en": 726,
+  "ru": 726,
+  "az": 726
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -654,6 +654,7 @@
   "az9-chem-halogens",
   "az9-chem-hydrolysis-of-salts",
   "az9-chem-ionic-equations",
+  "az9-chem-nitrogen-and-phosphorus",
   "az9-chem-oxidation-and-reduction",
   "az9-chem-oxygen-and-sulfur",
   "az9-chem-ph-scale",
