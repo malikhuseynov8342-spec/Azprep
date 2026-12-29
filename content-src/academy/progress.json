@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 805,
+ "lessons": 806,
  "lessons_by_lang": {
-  "en": 805,
-  "ru": 805,
-  "az": 805
+  "en": 806,
+  "ru": 806,
+  "az": 806
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -89,6 +89,7 @@
   "az10-lit-vagif-and-vidadi",
   "az10-math-addition-and-double-angle-formulas",
   "az10-math-radian-measure",
+  "az10-math-trigonometric-equations",
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
   "az11-chem-the-mole-and-molar-mass",
