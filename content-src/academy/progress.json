@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 785,
+ "lessons": 786,
  "lessons_by_lang": {
-  "en": 785,
-  "ru": 785,
-  "az": 785
+  "en": 786,
+  "ru": 786,
+  "az": 786
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -69,6 +69,7 @@
   "az10-bio-protein-synthesis",
   "az10-lang-lexicology-and-phraseology",
   "az10-lang-morphology-review",
+  "az10-lang-norms-of-the-literary-language",
   "az10-lang-phonetics-and-orthoepy",
   "az10-lang-syntax-review",
   "az11-chem-the-mole-and-molar-mass",
