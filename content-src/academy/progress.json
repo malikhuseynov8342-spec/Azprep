@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 781,
+ "lessons": 782,
  "lessons_by_lang": {
-  "en": 781,
-  "ru": 781,
-  "az": 781
+  "en": 782,
+  "ru": 782,
+  "az": 782
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -67,6 +67,7 @@
   "az1-pe-safety-during-exercise",
   "az1-pe-walking-running-jumping",
   "az10-bio-protein-synthesis",
+  "az10-lang-phonetics-and-orthoepy",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
