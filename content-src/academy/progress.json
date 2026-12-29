@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 828,
+ "lessons": 829,
  "lessons_by_lang": {
-  "en": 828,
-  "ru": 828,
-  "az": 828
+  "en": 829,
+  "ru": 829,
+  "az": 829
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -112,6 +112,7 @@
   "az10-phys-heat-engines-and-efficiency",
   "az10-phys-ideal-gas-law",
   "az10-phys-internal-energy-and-work-of-a-gas",
+  "az10-phys-ohms-law-for-a-complete-circuit",
   "az10-phys-potential-and-voltage",
   "az10-phys-second-law-of-thermodynamics",
   "az11-chem-the-mole-and-molar-mass",
