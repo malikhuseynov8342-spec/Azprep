@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 833,
+ "lessons": 834,
  "lessons_by_lang": {
-  "en": 833,
-  "ru": 833,
-  "az": 833
+  "en": 834,
+  "ru": 834,
+  "az": 834
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -69,6 +69,7 @@
   "az10-bio-protein-synthesis",
   "az10-chem-butlerovs-theory-of-structure",
   "az10-chem-isomerism",
+  "az10-chem-naming-organic-compounds-iupac",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
   "az10-lang-morphology-review",
