@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 800,
+ "lessons": 801,
  "lessons_by_lang": {
-  "en": 800,
-  "ru": 800,
-  "az": 800
+  "en": 801,
+  "ru": 801,
+  "az": 801
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -81,6 +81,7 @@
   "az10-lit-fuzulis-leyli-and-majnun-in-depth",
   "az10-lit-khagani-shirvani",
   "az10-lit-khurshidbanu-natavan",
+  "az10-lit-najaf-bey-vazirov",
   "az10-lit-nizamis-philosophy-of-humanism",
   "az10-lit-orkhon-yenisei-inscriptions",
   "az10-lit-shah-ismail-khatais-poetry",
