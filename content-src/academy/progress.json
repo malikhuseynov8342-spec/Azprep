@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 793,
+ "lessons": 794,
  "lessons_by_lang": {
-  "en": 793,
-  "ru": 793,
-  "az": 793
+  "en": 794,
+  "ru": 794,
+  "az": 794
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -77,6 +77,7 @@
   "az10-lang-speech-etiquette",
   "az10-lang-spelling-rules-for-the-exam",
   "az10-lang-syntax-review",
+  "az10-lit-khagani-shirvani",
   "az10-lit-orkhon-yenisei-inscriptions",
   "az10-lit-the-book-of-dede-korkut-in-depth",
   "az11-chem-the-mole-and-molar-mass",
