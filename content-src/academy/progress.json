@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 791,
+ "lessons": 792,
  "lessons_by_lang": {
-  "en": 791,
-  "ru": 791,
-  "az": 791
+  "en": 792,
+  "ru": 792,
+  "az": 792
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -77,6 +77,7 @@
   "az10-lang-speech-etiquette",
   "az10-lang-spelling-rules-for-the-exam",
   "az10-lang-syntax-review",
+  "az10-lit-orkhon-yenisei-inscriptions",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
