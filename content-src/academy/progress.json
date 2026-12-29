@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 796,
+ "lessons": 797,
  "lessons_by_lang": {
-  "en": 796,
-  "ru": 796,
-  "az": 796
+  "en": 797,
+  "ru": 797,
+  "az": 797
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -81,6 +81,7 @@
   "az10-lit-khagani-shirvani",
   "az10-lit-nizamis-philosophy-of-humanism",
   "az10-lit-orkhon-yenisei-inscriptions",
+  "az10-lit-shah-ismail-khatais-poetry",
   "az10-lit-the-book-of-dede-korkut-in-depth",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
