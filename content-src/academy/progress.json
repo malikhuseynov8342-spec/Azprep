@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 819,
+ "lessons": 820,
  "lessons_by_lang": {
-  "en": 819,
-  "ru": 819,
-  "az": 819
+  "en": 820,
+  "ru": 820,
+  "az": 820
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -104,6 +104,7 @@
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
   "az10-phys-basics-of-molecular-kinetic-theory",
+  "az10-phys-gas-laws-isoprocesses",
   "az10-phys-ideal-gas-law",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
