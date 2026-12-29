@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 816,
+ "lessons": 817,
  "lessons_by_lang": {
-  "en": 816,
-  "ru": 816,
-  "az": 816
+  "en": 817,
+  "ru": 817,
+  "az": 817
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -89,6 +89,7 @@
   "az10-lit-vagif-and-vidadi",
   "az10-math-addition-and-double-angle-formulas",
   "az10-math-axioms-of-solid-geometry",
+  "az10-math-dihedral-angles",
   "az10-math-domain-and-range",
   "az10-math-even-odd-and-periodic-functions",
   "az10-math-graph-transformations",
