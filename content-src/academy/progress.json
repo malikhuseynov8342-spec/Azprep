@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 839,
+ "lessons": 840,
  "lessons_by_lang": {
-  "en": 839,
-  "ru": 839,
-  "az": 839
+  "en": 840,
+  "ru": 840,
+  "az": 840
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -67,6 +67,7 @@
   "az1-pe-safety-during-exercise",
   "az1-pe-walking-running-jumping",
   "az10-bio-protein-synthesis",
+  "az10-chem-alcohols",
   "az10-chem-alkanes",
   "az10-chem-alkenes",
   "az10-chem-alkynes",
