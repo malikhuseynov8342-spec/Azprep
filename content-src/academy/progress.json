@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 838,
+ "lessons": 839,
  "lessons_by_lang": {
-  "en": 838,
-  "ru": 838,
-  "az": 838
+  "en": 839,
+  "ru": 839,
+  "az": 839
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -74,6 +74,7 @@
   "az10-chem-butlerovs-theory-of-structure",
   "az10-chem-isomerism",
   "az10-chem-naming-organic-compounds-iupac",
+  "az10-chem-oil-and-its-refining",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
   "az10-lang-morphology-review",
