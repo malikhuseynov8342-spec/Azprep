@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 815,
+ "lessons": 816,
  "lessons_by_lang": {
-  "en": 815,
-  "ru": 815,
-  "az": 815
+  "en": 816,
+  "ru": 816,
+  "az": 816
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -96,6 +96,7 @@
   "az10-math-irrational-equations",
   "az10-math-n-th-roots",
   "az10-math-parallel-lines-and-planes-in-space",
+  "az10-math-perpendicularity-in-space",
   "az10-math-radian-measure",
   "az10-math-rational-exponents",
   "az10-math-trigonometric-equations",
