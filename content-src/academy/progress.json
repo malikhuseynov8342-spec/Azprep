@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 829,
+ "lessons": 830,
  "lessons_by_lang": {
-  "en": 829,
-  "ru": 829,
-  "az": 829
+  "en": 830,
+  "ru": 830,
+  "az": 830
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -115,6 +115,7 @@
   "az10-phys-ohms-law-for-a-complete-circuit",
   "az10-phys-potential-and-voltage",
   "az10-phys-second-law-of-thermodynamics",
+  "az10-phys-work-and-power-of-current",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
