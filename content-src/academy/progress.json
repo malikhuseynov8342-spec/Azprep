@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 804,
+ "lessons": 805,
  "lessons_by_lang": {
-  "en": 804,
-  "ru": 804,
-  "az": 804
+  "en": 805,
+  "ru": 805,
+  "az": 805
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -87,6 +87,7 @@
   "az10-lit-shah-ismail-khatais-poetry",
   "az10-lit-the-book-of-dede-korkut-in-depth",
   "az10-lit-vagif-and-vidadi",
+  "az10-math-addition-and-double-angle-formulas",
   "az10-math-radian-measure",
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
