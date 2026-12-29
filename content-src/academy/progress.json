@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 827,
+ "lessons": 828,
  "lessons_by_lang": {
-  "en": 827,
-  "ru": 827,
-  "az": 827
+  "en": 828,
+  "ru": 828,
+  "az": 828
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -104,6 +104,7 @@
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
   "az10-phys-basics-of-molecular-kinetic-theory",
+  "az10-phys-capacitors",
   "az10-phys-coulombs-law",
   "az10-phys-electric-field-and-field-strength",
   "az10-phys-first-law-of-thermodynamics",
