@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 822,
+ "lessons": 823,
  "lessons_by_lang": {
-  "en": 822,
-  "ru": 822,
-  "az": 822
+  "en": 823,
+  "ru": 823,
+  "az": 823
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -106,6 +106,7 @@
   "az10-phys-basics-of-molecular-kinetic-theory",
   "az10-phys-first-law-of-thermodynamics",
   "az10-phys-gas-laws-isoprocesses",
+  "az10-phys-heat-engines-and-efficiency",
   "az10-phys-ideal-gas-law",
   "az10-phys-internal-energy-and-work-of-a-gas",
   "az11-chem-the-mole-and-molar-mass",
