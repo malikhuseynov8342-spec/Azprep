@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 830,
+ "lessons": 831,
  "lessons_by_lang": {
-  "en": 830,
-  "ru": 830,
-  "az": 830
+  "en": 831,
+  "ru": 831,
+  "az": 831
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -106,6 +106,7 @@
   "az10-phys-basics-of-molecular-kinetic-theory",
   "az10-phys-capacitors",
   "az10-phys-coulombs-law",
+  "az10-phys-current-in-different-media",
   "az10-phys-electric-field-and-field-strength",
   "az10-phys-first-law-of-thermodynamics",
   "az10-phys-gas-laws-isoprocesses",
