@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 848,
+ "lessons": 849,
  "lessons_by_lang": {
-  "en": 848,
-  "ru": 848,
-  "az": 848
+  "en": 849,
+  "ru": 849,
+  "az": 849
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -67,6 +67,7 @@
   "az1-pe-safety-during-exercise",
   "az1-pe-walking-running-jumping",
   "az10-bio-asexual-and-sexual-reproduction",
+  "az10-bio-gametogenesis",
   "az10-bio-genetic-code",
   "az10-bio-nucleic-acids",
   "az10-bio-protein-synthesis",
