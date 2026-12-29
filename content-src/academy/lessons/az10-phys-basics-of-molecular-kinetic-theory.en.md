@@ -13,9 +13,9 @@ Open a bottle of perfume in one corner of a room, and soon it can be smelled in 
 
 **2. Evidence: diffusion and Brownian motion.** **Diffusion** is the spontaneous mixing of substances because of the random motion of their particles; it is fast in gases, slower in liquids and very slow in solids, and it speeds up when temperature rises. **Brownian motion** is the random jittering of small particles suspended in a liquid or gas, first described by the botanist **Robert Brown** in **1827**. In **1905** Albert Einstein explained it by the impacts of molecules, and in **1908** Jean **Perrin** confirmed this theory experimentally — direct proof that molecules exist.
 
-**3. Size and mass of molecules.** Molecules are extremely small: their size is about **10⁻¹⁰ m** (0.1 nm). Masses of atoms are measured in atomic mass units; the **relative molecular mass** Mr is found from the periodic table (for water Mr = 18). The **molar mass** is **M = Mr · 10⁻³ kg/mol** (water: M = 0.018 kg/mol). The mass of one molecule is **m₀ = M/N_A**; for water m₀ ≈ 0.018/(6.02 · 10²³) ≈ **3 · 10⁻²⁶ kg**.
+**3. Size and mass of molecules.** Molecules are extremely small: their size is about **10⁻¹⁰ m** (0.1 nm). Masses of atoms are measured in atomic mass units; the **relative molecular mass** Mr is found from the periodic table (for water Mr = 18). The **molar mass** is **M = Mr · 10⁻³ kg/mol** (water: M = 0.018 kg/mol). The mass of one molecule is **m₀ = M/Nₐ**; for water m₀ ≈ 0.018/(6.02 · 10²³) ≈ **3 · 10⁻²⁶ kg**.
 
-**4. Amount of substance and the Avogadro constant.** The **amount of substance** ν is measured in **moles**. One mole contains as many particles as there are atoms in 12 g of carbon-12: **N_A = 6.02 · 10²³ mol⁻¹** (the **Avogadro constant**). Hence **ν = N/N_A = m/M**, and the number of molecules is **N = (m/M) · N_A**. Example: 36 g of water is ν = 0.036/0.018 = 2 mol, containing N = 2 · 6.02 · 10²³ ≈ **1.2 · 10²⁴** molecules.
+**4. Amount of substance and the Avogadro constant.** The **amount of substance** ν is measured in **moles**. One mole contains as many particles as there are atoms in 12 g of carbon-12: **Nₐ = 6.02 · 10²³ mol⁻¹** (the **Avogadro constant**). Hence **ν = N/Nₐ = m/M**, and the number of molecules is **N = (m/M) · Nₐ**. Example: 36 g of water is ν = 0.036/0.018 = 2 mol, containing N = 2 · 6.02 · 10²³ ≈ **1.2 · 10²⁴** molecules.
 
 **5. Forces and states of matter.** In **gases** the distances between molecules are much larger than the molecules themselves, so the attraction is weak; molecules fly freely and fill the whole vessel. In **liquids** the molecules are close together, vibrate and jump from place to place, so a liquid keeps its volume but takes the shape of its container. In **solids** particles vibrate about fixed positions, often forming a **crystal lattice**, so solids keep both shape and volume.
 
@@ -23,15 +23,15 @@ Open a bottle of perfume in one corner of a room, and soon it can be smelled in 
 ## concepts
 - Matter consists of particles in random motion that interact.
 - Diffusion and Brownian motion prove the existence of molecules.
-- Size of molecules ~10⁻¹⁰ m; m₀ = M/N_A.
-- ν = N/N_A = m/M; N_A = 6.02 · 10²³ mol⁻¹.
+- Size of molecules ~10⁻¹⁰ m; m₀ = M/Nₐ.
+- ν = N/Nₐ = m/M; Nₐ = 6.02 · 10²³ mol⁻¹.
 - Gases, liquids and solids differ by distances and forces between particles.
 - p = ⅔ n Ē; Ē = (3/2) kT; T = t + 273.
 ## terms
 Molecule (molekul) :: the smallest particle of a substance that keeps its chemical properties.
 Diffusion (diffuziya) :: spontaneous mixing of substances due to random motion of particles.
 Brownian motion (Broun hərəkəti) :: random motion of small particles suspended in a fluid, caused by molecular impacts.
-Mole (mol) :: the amount of substance containing N_A particles.
+Mole (mol) :: the amount of substance containing Nₐ particles.
 Molar mass (molyar kütlə) :: the mass of one mole of a substance.
 Absolute temperature (mütləq temperatur) :: temperature measured in kelvins from absolute zero.
 ## definitions
@@ -40,7 +40,7 @@ Molecular-kinetic theory :: the theory that explains the properties of matter by
 1. Write the molar mass M = Mr · 10⁻³ kg/mol.
 2. Convert the mass to kilograms.
 3. Find the amount of substance ν = m/M.
-4. Find the number of particles N = ν · N_A.
+4. Find the number of particles N = ν · Nₐ.
 5. For gases, find the concentration n = N/V.
 6. Use p = ⅔ n Ē or Ē = (3/2) kT as needed.
 ## examples
@@ -52,12 +52,12 @@ Molecular-kinetic theory :: the theory that explains the properties of matter by
 ## applications
 MKT explains how gases are stored and compressed, why tyres need more air in winter, how diffusion is used in metal hardening and semiconductor production, how cooking and drying work, and it is the basis of thermodynamics and chemistry.
 ## formulas
-$$ ν = N/N_A = m/M || amount of substance
-$$ m₀ = M/N_A || mass of one molecule
+$$ ν = N/Nₐ = m/M || amount of substance
+$$ m₀ = M/Nₐ || mass of one molecule
 $$ p = ⅔ n Ē || basic MKT equation
 $$ Ē = (3/2) kT ; T = t + 273 || temperature and energy
 ## diagram
-<figure><svg viewBox="0 0 540 210" role="img" aria-label="Six cards. Three ideas: matter is made of particles; particles move randomly; particles interact. Evidence: diffusion; Brownian motion; Perrin 1908. Size and mass: about 10 to the minus 10 metres; m0 equals M over NA; tiny. Amount of substance: nu equals N over NA; nu equals m over M; mole. Avogadro: NA equals 6.02 times 10 to the 23; per mole; carbon 12. Gas pressure: p equals two thirds n E; E equals three halves k T; T equals t plus 273." xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12"><text x="270" y="22" text-anchor="middle" fill="#f4efe4" font-weight="bold" font-size="13">Basics of molecular-kinetic theory</text><rect x="16" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#5dade2"/><text x="98" y="53" text-anchor="middle" fill="#5dade2" font-weight="bold" font-size="12">Three ideas</text><text x="98" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">made of particles</text><text x="98" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">random motion</text><text x="98" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">interaction</text><rect x="188" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#c8b07e"/><text x="270" y="53" text-anchor="middle" fill="#c8b07e" font-weight="bold" font-size="12">Evidence</text><text x="270" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">diffusion</text><text x="270" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">Brownian motion</text><text x="270" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">Perrin, 1908</text><rect x="360" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#7bbf6a"/><text x="442" y="53" text-anchor="middle" fill="#7bbf6a" font-weight="bold" font-size="12">Size, mass</text><text x="442" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">~10⁻¹⁰ m</text><text x="442" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">m₀ = M/N_A</text><text x="442" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">tiny</text><rect x="16" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#ef3340"/><text x="98" y="139" text-anchor="middle" fill="#ef3340" font-weight="bold" font-size="12">Amount</text><text x="98" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">ν = N/N_A</text><text x="98" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">ν = m/M</text><text x="98" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">mole</text><rect x="188" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#c97fb0"/><text x="270" y="139" text-anchor="middle" fill="#c97fb0" font-weight="bold" font-size="12">Avogadro</text><text x="270" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">N_A = 6.02 · 10²³</text><text x="270" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">mol⁻¹</text><text x="270" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">12 g of carbon</text><rect x="360" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#e8e2d4"/><text x="442" y="139" text-anchor="middle" fill="#e8e2d4" font-weight="bold" font-size="12">Gas pressure</text><text x="442" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">p = ⅔ n Ē</text><text x="442" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">Ē = (3/2) kT</text><text x="442" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">T = t + 273</text></svg><figcaption>Molecular-kinetic theory explains the properties of matter by the motion and interaction of a huge number of tiny particles.</figcaption></figure>
+<figure><svg viewBox="0 0 540 210" role="img" aria-label="Six cards. Three ideas: matter is made of particles; particles move randomly; particles interact. Evidence: diffusion; Brownian motion; Perrin 1908. Size and mass: about 10 to the minus 10 metres; m0 equals M over NA; tiny. Amount of substance: nu equals N over NA; nu equals m over M; mole. Avogadro: NA equals 6.02 times 10 to the 23; per mole; carbon 12. Gas pressure: p equals two thirds n E; E equals three halves k T; T equals t plus 273." xmlns="http://www.w3.org/2000/svg" font-family="sans-serif" font-size="12"><text x="270" y="22" text-anchor="middle" fill="#f4efe4" font-weight="bold" font-size="13">Basics of molecular-kinetic theory</text><rect x="16" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#5dade2"/><text x="98" y="53" text-anchor="middle" fill="#5dade2" font-weight="bold" font-size="12">Three ideas</text><text x="98" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">made of particles</text><text x="98" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">random motion</text><text x="98" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">interaction</text><rect x="188" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#c8b07e"/><text x="270" y="53" text-anchor="middle" fill="#c8b07e" font-weight="bold" font-size="12">Evidence</text><text x="270" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">diffusion</text><text x="270" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">Brownian motion</text><text x="270" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">Perrin, 1908</text><rect x="360" y="34" width="164" height="78" rx="9" fill="#1a2430" stroke="#7bbf6a"/><text x="442" y="53" text-anchor="middle" fill="#7bbf6a" font-weight="bold" font-size="12">Size, mass</text><text x="442" y="71" text-anchor="middle" fill="#e8e2d4" font-size="10.5">~10⁻¹⁰ m</text><text x="442" y="87" text-anchor="middle" fill="#e8e2d4" font-size="10.5">m₀ = M/Nₐ</text><text x="442" y="103" text-anchor="middle" fill="#a9a294" font-size="10.5">tiny</text><rect x="16" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#ef3340"/><text x="98" y="139" text-anchor="middle" fill="#ef3340" font-weight="bold" font-size="12">Amount</text><text x="98" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">ν = N/Nₐ</text><text x="98" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">ν = m/M</text><text x="98" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">mole</text><rect x="188" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#c97fb0"/><text x="270" y="139" text-anchor="middle" fill="#c97fb0" font-weight="bold" font-size="12">Avogadro</text><text x="270" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">Nₐ = 6.02 · 10²³</text><text x="270" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">mol⁻¹</text><text x="270" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">12 g of carbon</text><rect x="360" y="120" width="164" height="78" rx="9" fill="#1a2430" stroke="#e8e2d4"/><text x="442" y="139" text-anchor="middle" fill="#e8e2d4" font-weight="bold" font-size="12">Gas pressure</text><text x="442" y="157" text-anchor="middle" fill="#e8e2d4" font-size="10.5">p = ⅔ n Ē</text><text x="442" y="173" text-anchor="middle" fill="#e8e2d4" font-size="10.5">Ē = (3/2) kT</text><text x="442" y="189" text-anchor="middle" fill="#a9a294" font-size="10.5">T = t + 273</text></svg><figcaption>Molecular-kinetic theory explains the properties of matter by the motion and interaction of a huge number of tiny particles.</figcaption></figure>
 ## mistakes
 - Thinking Brownian particles are molecules — they are much larger particles pushed by molecules.
 - Forgetting to convert grams to kilograms in M.
@@ -66,8 +66,8 @@ $$ Ē = (3/2) kT ; T = t + 273 || temperature and energy
 - Confusing concentration n (per m³) with amount of substance ν (in mol).
 ## memorize
 - Particles, random motion, interaction.
-- N_A = 6.02 · 10²³ mol⁻¹.
-- ν = m/M = N/N_A.
+- Nₐ = 6.02 · 10²³ mol⁻¹.
+- ν = m/M = N/Nₐ.
 - p = ⅔ n Ē.
 - Ē = (3/2) kT, k = 1.38 · 10⁻²³ J/K.
 ## connections
@@ -77,7 +77,7 @@ This lesson builds on **Temperature and internal energy**, **Melting, boiling, e
 
 **Estimating molecular size.** Oleic acid spreads on water as a layer one molecule thick; dividing the volume of a drop by the area of the layer gives a molecular size of about 10⁻⁹ m.
 ## summary
-Molecular-kinetic theory states that all substances consist of particles that move randomly and continuously and interact, attracting at larger and repelling at small distances. Diffusion and Brownian motion, explained by Einstein in 1905 and confirmed by Perrin in 1908, prove this. Molecules are about 10⁻¹⁰ m in size; the amount of substance is ν = N/N_A = m/M, with N_A = 6.02 · 10²³ mol⁻¹, and one molecule has mass m₀ = M/N_A. The arrangement and forces of particles explain the properties of gases, liquids and solids. In an ideal gas, molecular impacts create pressure p = ⅔ n Ē, and temperature measures mean kinetic energy: Ē = (3/2) kT with T = t + 273.
+Molecular-kinetic theory states that all substances consist of particles that move randomly and continuously and interact, attracting at larger and repelling at small distances. Diffusion and Brownian motion, explained by Einstein in 1905 and confirmed by Perrin in 1908, prove this. Molecules are about 10⁻¹⁰ m in size; the amount of substance is ν = N/Nₐ = m/M, with Nₐ = 6.02 · 10²³ mol⁻¹, and one molecule has mass m₀ = M/Nₐ. The arrangement and forces of particles explain the properties of gases, liquids and solids. In an ideal gas, molecular impacts create pressure p = ⅔ n Ē, and temperature measures mean kinetic energy: Ē = (3/2) kT with T = t + 273.
 ## revision
 - Three main ideas.
 - Evidence: diffusion and Brownian motion.
@@ -96,7 +96,7 @@ Diffusion is fastest in… | solids | *gases | liquids | crystals || Diffusion.
 The size of a molecule is about… | 10⁻³ m | *10⁻¹⁰ m | 10⁻²⁰ m | 1 mm || Size.
 Temperature is a measure of the mean… | potential energy | *kinetic energy of molecules | mass of molecules | number of molecules || Temperature.
 ## written
-Find the mass of one molecule of carbon dioxide CO₂ (Mr = 44). :: **M = 0.044 kg/mol; m₀ = M/N_A = 0.044/(6.02 · 10²³) ≈ 7.3 · 10⁻²⁶ kg.**
+Find the mass of one molecule of carbon dioxide CO₂ (Mr = 44). :: **M = 0.044 kg/mol; m₀ = M/Nₐ = 0.044/(6.02 · 10²³) ≈ 7.3 · 10⁻²⁶ kg.**
 Explain why the pressure of a gas in a closed container increases when it is heated. :: **Heating raises the temperature, so the mean kinetic energy Ē = (3/2) kT of molecules increases; they hit the walls faster and harder, so by p = ⅔ n Ē the pressure grows while n stays the same.**
 ## assessment
 Brownian motion was explained theoretically by… | Newton | *Einstein | Brown | Avogadro || History.
