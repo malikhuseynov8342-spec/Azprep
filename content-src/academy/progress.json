@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 826,
+ "lessons": 827,
  "lessons_by_lang": {
-  "en": 826,
-  "ru": 826,
-  "az": 826
+  "en": 827,
+  "ru": 827,
+  "az": 827
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -111,6 +111,7 @@
   "az10-phys-heat-engines-and-efficiency",
   "az10-phys-ideal-gas-law",
   "az10-phys-internal-energy-and-work-of-a-gas",
+  "az10-phys-potential-and-voltage",
   "az10-phys-second-law-of-thermodynamics",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
