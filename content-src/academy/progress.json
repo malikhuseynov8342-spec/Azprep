@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 802,
+ "lessons": 803,
  "lessons_by_lang": {
-  "en": 802,
-  "ru": 802,
-  "az": 802
+  "en": 803,
+  "ru": 803,
+  "az": 803
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -88,6 +88,7 @@
   "az10-lit-the-book-of-dede-korkut-in-depth",
   "az10-lit-vagif-and-vidadi",
   "az10-math-radian-measure",
+  "az10-math-unit-circle-and-trigonometric-functions",
   "az11-chem-the-mole-and-molar-mass",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
