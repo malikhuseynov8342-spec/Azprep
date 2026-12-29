@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 798,
+ "lessons": 799,
  "lessons_by_lang": {
-  "en": 798,
-  "ru": 798,
-  "az": 798
+  "en": 799,
+  "ru": 799,
+  "az": 799
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -77,6 +77,7 @@
   "az10-lang-speech-etiquette",
   "az10-lang-spelling-rules-for-the-exam",
   "az10-lang-syntax-review",
+  "az10-lit-akhundzades-comedies",
   "az10-lit-fuzulis-leyli-and-majnun-in-depth",
   "az10-lit-khagani-shirvani",
   "az10-lit-nizamis-philosophy-of-humanism",
