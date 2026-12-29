@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 790,
+ "lessons": 791,
  "lessons_by_lang": {
-  "en": 790,
-  "ru": 790,
-  "az": 790
+  "en": 791,
+  "ru": 791,
+  "az": 791
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -73,6 +73,7 @@
   "az10-lang-norms-of-the-literary-language",
   "az10-lang-phonetics-and-orthoepy",
   "az10-lang-punctuation-rules-for-the-exam",
+  "az10-lang-reading-comprehension-tasks",
   "az10-lang-speech-etiquette",
   "az10-lang-spelling-rules-for-the-exam",
   "az10-lang-syntax-review",
