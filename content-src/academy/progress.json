@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 811,
+ "lessons": 812,
  "lessons_by_lang": {
-  "en": 811,
-  "ru": 811,
-  "az": 811
+  "en": 812,
+  "ru": 812,
+  "az": 812
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -94,6 +94,7 @@
   "az10-math-inverse-functions",
   "az10-math-n-th-roots",
   "az10-math-radian-measure",
+  "az10-math-rational-exponents",
   "az10-math-trigonometric-equations",
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
