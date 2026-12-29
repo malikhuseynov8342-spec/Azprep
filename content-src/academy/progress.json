@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 850,
+ "lessons": 851,
  "lessons_by_lang": {
-  "en": 850,
-  "ru": 850,
-  "az": 850
+  "en": 851,
+  "ru": 851,
+  "az": 851
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -70,6 +70,7 @@
   "az10-bio-embryonic-development",
   "az10-bio-gametogenesis",
   "az10-bio-genetic-code",
+  "az10-bio-linked-inheritance",
   "az10-bio-nucleic-acids",
   "az10-bio-protein-synthesis",
   "az10-bio-proteins-structure-and-functions",
