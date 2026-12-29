@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 806,
+ "lessons": 807,
  "lessons_by_lang": {
-  "en": 806,
-  "ru": 806,
-  "az": 806
+  "en": 807,
+  "ru": 807,
+  "az": 807
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -88,6 +88,7 @@
   "az10-lit-the-book-of-dede-korkut-in-depth",
   "az10-lit-vagif-and-vidadi",
   "az10-math-addition-and-double-angle-formulas",
+  "az10-math-domain-and-range",
   "az10-math-radian-measure",
   "az10-math-trigonometric-equations",
   "az10-math-trigonometric-identities",
