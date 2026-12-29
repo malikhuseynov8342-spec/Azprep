@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 808,
+ "lessons": 809,
  "lessons_by_lang": {
-  "en": 808,
-  "ru": 808,
-  "az": 808
+  "en": 809,
+  "ru": 809,
+  "az": 809
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -90,6 +90,7 @@
   "az10-math-addition-and-double-angle-formulas",
   "az10-math-domain-and-range",
   "az10-math-even-odd-and-periodic-functions",
+  "az10-math-inverse-functions",
   "az10-math-radian-measure",
   "az10-math-trigonometric-equations",
   "az10-math-trigonometric-identities",
