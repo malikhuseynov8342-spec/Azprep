@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 947,
+ "lessons": 948,
  "lessons_by_lang": {
-  "en": 947,
-  "ru": 947,
-  "az": 947
+  "en": 948,
+  "ru": 948,
+  "az": 948
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -181,6 +181,7 @@
   "az10-phys-potential-and-voltage",
   "az10-phys-second-law-of-thermodynamics",
   "az10-phys-work-and-power-of-current",
+  "az11-chem-amines",
   "az11-chem-the-mole-and-molar-mass",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
