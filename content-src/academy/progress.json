@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 905,
+ "lessons": 906,
  "lessons_by_lang": {
-  "en": 905,
-  "ru": 905,
-  "az": 905
+  "en": 906,
+  "ru": 906,
+  "az": 906
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -191,6 +191,7 @@
   "az11-lang-writing-under-time-limits",
   "az11-lit-huseyn-javid-iblis",
   "az11-lit-jafar-jabbarli",
+  "az11-lit-literature-of-the-world-war-ii-years",
   "az11-lit-samad-vurgun-vagif",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
