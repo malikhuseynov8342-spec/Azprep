@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 939,
+ "lessons": 940,
  "lessons_by_lang": {
-  "en": 939,
-  "ru": 939,
-  "az": 939
+  "en": 940,
+  "ru": 940,
+  "az": 940
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -225,6 +225,7 @@
   "az11-phys-electromagnetic-waves",
   "az11-phys-lorentz-force",
   "az11-phys-magnetic-force-on-a-current",
+  "az11-phys-radio-and-communication",
   "az11-phys-self-induction",
   "az11-phys-transformers",
   "az2-art-azerbaijani-ornaments",
