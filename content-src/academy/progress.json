@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 938,
+ "lessons": 939,
  "lessons_by_lang": {
-  "en": 938,
-  "ru": 938,
-  "az": 938
+  "en": 939,
+  "ru": 939,
+  "az": 939
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -222,6 +222,7 @@
   "az11-math-volumes-of-solids",
   "az11-phys-alternating-current",
   "az11-phys-electromagnetic-induction",
+  "az11-phys-electromagnetic-waves",
   "az11-phys-lorentz-force",
   "az11-phys-magnetic-force-on-a-current",
   "az11-phys-self-induction",
