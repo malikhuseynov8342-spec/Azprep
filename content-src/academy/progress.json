@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 919,
+ "lessons": 920,
  "lessons_by_lang": {
-  "en": 919,
-  "ru": 919,
-  "az": 919
+  "en": 920,
+  "ru": 920,
+  "az": 920
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -199,6 +199,7 @@
   "az11-lit-preparing-for-the-literature-exam",
   "az11-lit-samad-vurgun-vagif",
   "az11-lit-translation-and-reception",
+  "az11-math-curve-sketching",
   "az11-math-definition-of-the-derivative",
   "az11-math-derivatives-of-elementary-functions",
   "az11-math-extrema-of-a-function",
