@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 869,
+ "lessons": 870,
  "lessons_by_lang": {
-  "en": 869,
-  "ru": 869,
-  "az": 869
+  "en": 870,
+  "ru": 870,
+  "az": 870
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -104,6 +104,7 @@
   "az10-geog-sustainable-development",
   "az10-geog-water-and-land-resources",
   "az10-geog-world-economy-and-globalisation",
+  "az10-hist-great-depression",
   "az10-hist-versailles-washington-system",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
