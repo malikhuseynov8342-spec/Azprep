@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 865,
+ "lessons": 866,
  "lessons_by_lang": {
-  "en": 865,
-  "ru": 865,
-  "az": 865
+  "en": 866,
+  "ru": 866,
+  "az": 866
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -70,6 +70,7 @@
   "az10-azhist-declaration-of-independence-28-may-1918",
   "az10-azhist-fall-of-the-republic-in-1920",
   "az10-azhist-mammad-amin-rasulzade",
+  "az10-azhist-repressions-of-the-1930s",
   "az10-bio-asexual-and-sexual-reproduction",
   "az10-bio-embryonic-development",
   "az10-bio-gametogenesis",
