@@ -1,7 +1,7 @@
 @title Darvin və təbii seçmə
 @level 11-ci sinif · Biologiya · Təkamül
 ## intro
-Bir treska balığı ildə milyonlarla kürü qoya bilər, bir lalə isə minlərlə toxum verir, buna baxmayaraq, treskaların və lalələrin sayı təxminən sabit qalır. Nəslin əksəriyyəti çoxalmağa macal tapmadan məhv olur. Çarlz Darvin sadə, lakin dərin bir sual verdi: kim sağ qalır və niyə? Onun 1859-cu ildə “Növlərin mənşəyi” kitabında dərc olunmuş cavabı **təbii seçmədir**: mühitə daha yaxşı uyğun gələn əlamətləri olan fərdlər daha tez-tez sağ qalır və çoxalır, buna görə onların əlamətləri nəsildən-nəslə daha çox yayılır. Seleksiyaçılar çoxdan eyni prinsipdən istifadə edərək məşhur **Qarabağ atı** kimi cinslər yaradıblar. Bu dərsdə Darvinə görə təkamülün hərəkətverici qüvvələrini, təbii seçmənin formalarını və seçmənin yaxşı öyrənilmiş nümunələrini öyrənəcəksən.
+Bir treska balığı ildə milyonlarla kürü qoya bilər, bir xaşxaş isə minlərlə toxum verir, buna baxmayaraq, treskaların və xaşxaşların sayı təxminən sabit qalır. Nəslin əksəriyyəti çoxalmağa macal tapmadan məhv olur. Çarlz Darvin sadə, lakin dərin bir sual verdi: kim sağ qalır və niyə? Onun 1859-cu ildə “Növlərin mənşəyi” kitabında dərc olunmuş cavabı **təbii seçmədir**: mühitə daha yaxşı uyğun gələn əlamətləri olan fərdlər daha tez-tez sağ qalır və çoxalır, buna görə onların əlamətləri nəsildən-nəslə daha çox yayılır. Seleksiyaçılar çoxdan eyni prinsipdən istifadə edərək məşhur **Qarabağ atı** kimi cinslər yaradıblar. Bu dərsdə Darvinə görə təkamülün hərəkətverici qüvvələrini, təbii seçmənin formalarını və seçmənin yaxşı öyrənilmiş nümunələrini öyrənəcəksən.
 ## objectives
 - Təkamüldə dəyişkənliyin və irsiyyətin rolunu izah etmək.
 - Artıq nəsil verilməsini və yaşamaq uğrunda mübarizənin formalarını təsvir etmək.
