@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 930,
+ "lessons": 931,
  "lessons_by_lang": {
-  "en": 930,
-  "ru": 930,
-  "az": 930
+  "en": 931,
+  "ru": 931,
+  "az": 931
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -218,6 +218,7 @@
   "az11-math-prisms-and-pyramids",
   "az11-math-rules-of-differentiation",
   "az11-math-tangent-line-equation",
+  "az11-math-volumes-of-solids",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
   "az2-art-warm-and-cool-colours",
