@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 858,
+ "lessons": 859,
  "lessons_by_lang": {
-  "en": 858,
-  "ru": 858,
-  "az": 858
+  "en": 859,
+  "ru": 859,
+  "az": 859
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -93,6 +93,7 @@
   "az10-geog-international-organisations",
   "az10-geog-mineral-and-energy-resources",
   "az10-geog-political-map-of-the-world",
+  "az10-geog-water-and-land-resources",
   "az10-geog-world-economy-and-globalisation",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
