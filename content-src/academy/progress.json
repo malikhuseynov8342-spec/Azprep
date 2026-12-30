@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 909,
+ "lessons": 910,
  "lessons_by_lang": {
-  "en": 909,
-  "ru": 909,
-  "az": 909
+  "en": 910,
+  "ru": 910,
+  "az": 910
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -196,6 +196,7 @@
   "az11-lit-literature-of-independence",
   "az11-lit-literature-of-the-world-war-ii-years",
   "az11-lit-samad-vurgun-vagif",
+  "az11-lit-translation-and-reception",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
