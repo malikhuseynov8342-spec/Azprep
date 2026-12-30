@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 926,
+ "lessons": 927,
  "lessons_by_lang": {
-  "en": 926,
-  "ru": 926,
-  "az": 926
+  "en": 927,
+  "ru": 927,
+  "az": 927
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -205,6 +205,7 @@
   "az11-math-definite-integral-and-newton-leibniz-formula",
   "az11-math-definition-of-the-derivative",
   "az11-math-derivatives-of-elementary-functions",
+  "az11-math-exponential-and-logarithmic-equations",
   "az11-math-exponential-function",
   "az11-math-extrema-of-a-function",
   "az11-math-increasing-and-decreasing-functions",
