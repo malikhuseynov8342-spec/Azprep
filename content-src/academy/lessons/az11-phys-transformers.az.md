@@ -1,7 +1,7 @@
 @title Transformatorlar
 @level 11-ci sinif · Fizika · Elektromaqnit rəqsləri və dalğaları
 ## intro
-Elektrik stansiyası elektrik enerjisini təxminən 10–20 kV gərginlikdə hasil edir, yüksək gərginlikli xətlər onu bütün ölkə boyu yüzlərlə kilovoltda ötürür, otağındakı rozetka 220 V verir, telefonun isə cəmi 5 V-la dolur. Bütün bu dəyişiklikləri **transformatorlar** — dəyişən cərəyanın gərginliyini dəyişən, heç bir hərəkətli hissəsi olmayan qurğular həyata keçirir. Qapalı dəmir içlikli ilk praktik transformatorları 1885-ci ildə Budapeştdə mühəndislər Siperovski, Blati və Deri qurdular və onlar müasir enerji şəbəkəsini mümkün etdi. Bu dərsdə transformatorun quruluşunu, niyə yalnız dəyişən cərəyanla işlədiyini, transformasiya əmsalını, cərəyanlar arasındakı əlaqəni, FİƏ-ni və itkiləri, həmçinin elektrik enerjisinin niyə yüksək gərginlikdə ötürüldüyünü öyrənəcəksən.
+Elektrik stansiyası elektrik enerjisini təxminən 10–20 kV gərginlikdə hasil edir, yüksək gərginlikli xətlər onu bütün ölkə boyu yüzlərlə kilovoltda ötürür, otağındakı rozetka 220 V verir, telefonun isə cəmi 5 V-la dolur. Bütün bu dəyişiklikləri **transformatorlar** — dəyişən cərəyanın gərginliyini dəyişən, heç bir hərəkətli hissəsi olmayan qurğular həyata keçirir. Qapalı dəmir içlikli ilk praktik transformatorları 1885-ci ildə Budapeştdə mühəndislər Sipernovski, Blati və Deri qurdular və onlar müasir enerji şəbəkəsini mümkün etdi. Bu dərsdə transformatorun quruluşunu, niyə yalnız dəyişən cərəyanla işlədiyini, transformasiya əmsalını, cərəyanlar arasındakı əlaqəni, FİƏ-ni və itkiləri, həmçinin elektrik enerjisinin niyə yüksək gərginlikdə ötürüldüyünü öyrənəcəksən.
 ## objectives
 - Transformatorun quruluşunu təsvir etmək.
 - Onun iş prinsipini qarşılıqlı induksiya ilə izah etmək.
