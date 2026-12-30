@@ -5,9 +5,9 @@
  "majors": 99,
  "lessons": 952,
  "lessons_by_lang": {
-  "en": 952,
-  "ru": 952,
-  "az": 952
+  "en": 953,
+  "ru": 953,
+  "az": 953
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -184,6 +184,7 @@
   "az11-chem-amines",
   "az11-chem-amino-acids-and-proteins",
   "az11-chem-carbohydrates",
+  "az11-chem-chemical-equilibrium-and-le-chatelier-s-principle",
   "az11-chem-polymers-and-plastics",
   "az11-chem-rates-of-reaction",
   "az11-chem-the-mole-and-molar-mass",
