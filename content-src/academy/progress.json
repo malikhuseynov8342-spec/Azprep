@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 915,
+ "lessons": 916,
  "lessons_by_lang": {
-  "en": 915,
-  "ru": 915,
-  "az": 915
+  "en": 916,
+  "ru": 916,
+  "az": 916
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -203,6 +203,7 @@
   "az11-math-derivatives-of-elementary-functions",
   "az11-math-limit-of-a-function",
   "az11-math-rules-of-differentiation",
+  "az11-math-tangent-line-equation",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
   "az2-art-warm-and-cool-colours",
