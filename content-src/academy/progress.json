@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 902,
+ "lessons": 903,
  "lessons_by_lang": {
-  "en": 902,
-  "ru": 902,
-  "az": 902
+  "en": 903,
+  "ru": 903,
+  "az": 903
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -189,6 +189,7 @@
   "az11-lang-text-types-and-their-features",
   "az11-lang-typical-punctuation-traps",
   "az11-lang-writing-under-time-limits",
+  "az11-lit-huseyn-javid-iblis",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
