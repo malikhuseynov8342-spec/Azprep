@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 861,
+ "lessons": 862,
  "lessons_by_lang": {
-  "en": 861,
-  "ru": 861,
-  "az": 861
+  "en": 862,
+  "ru": 862,
+  "az": 862
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -66,6 +66,7 @@
   "az1-pe-ball-games",
   "az1-pe-safety-during-exercise",
   "az1-pe-walking-running-jumping",
+  "az10-azhist-declaration-of-independence-28-may-1918",
   "az10-bio-asexual-and-sexual-reproduction",
   "az10-bio-embryonic-development",
   "az10-bio-gametogenesis",
