@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 933,
+ "lessons": 934,
  "lessons_by_lang": {
-  "en": 933,
-  "ru": 933,
-  "az": 933
+  "en": 934,
+  "ru": 934,
+  "az": 934
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -220,6 +220,7 @@
   "az11-math-tangent-line-equation",
   "az11-math-vectors-in-space",
   "az11-math-volumes-of-solids",
+  "az11-phys-lorentz-force",
   "az11-phys-magnetic-force-on-a-current",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
