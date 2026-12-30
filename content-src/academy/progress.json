@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 941,
+ "lessons": 942,
  "lessons_by_lang": {
-  "en": 941,
-  "ru": 941,
-  "az": 941
+  "en": 942,
+  "ru": 942,
+  "az": 942
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -223,6 +223,7 @@
   "az11-phys-alternating-current",
   "az11-phys-electromagnetic-induction",
   "az11-phys-electromagnetic-waves",
+  "az11-phys-lenses-and-image-formation",
   "az11-phys-lorentz-force",
   "az11-phys-magnetic-force-on-a-current",
   "az11-phys-radio-and-communication",
