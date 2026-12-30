@@ -1,7 +1,7 @@
 @title Atom modelləri
 @level 11-ci sinif · Fizika · Müasir fizika
 ## intro
-Heç kim atomu adi gözlə görməyib, buna baxmayaraq, onun quruluşunu ən xırda təfərrüatlarına qədər bilirik — bu biliyin hər addımını isə ağıllı bir təcrübə gətirib. Neon lövhələri qırmızı, natrium küçə fənərləri sarı işıq saçır, astronomlar isə min işıq ili uzaqlıqdakı ulduzun nədən ibarət olduğunu yalnız onun işığına görə deyə bilirlər. Bütün bunlar atomun quruluşu ilə izah olunur: yalnız müəyyən enerji səviyyələrini tuta bilən elektronlarla əhatə olunmuş kiçik ağır nüvə. Bu dərsdə atom modellərinin inkişafını — Tomson modelindən Rezerfordun nüvəli atomuna, Bor postulatlarına və müasir kvant modelinə qədər izləyəcək və atomların işığı necə şüalandırıb uduğunu öyrənəcəksən.
+Heç kim atomu adi gözlə görməyib, buna baxmayaraq, onun quruluşunu ən xırda təfərrüatlarına qədər bilirik — bu biliyin hər addımını isə ağıllı bir təcrübə gətirib. Neon lövhələri qırmızı, natrium küçə fənərləri sarı işıq saçır, astronomlar isə min işıq ili uzaqlıqdakı ulduzun nədən ibarət olduğunu yalnız onun işığına görə deyə bilirlər. Bütün bunlar atomun quruluşu ilə izah olunur: yalnız müəyyən enerji səviyyələrini tuta bilən elektronlarla əhatə olunmuş kiçik ağır nüvə. Bu dərsdə atom modellərinin inkişafını — Tomson modelindən Rezerfordun nüvəli atomuna, Bor postulatlarına və müasir kvant modelinə qədər izləyəcək və atomların işığı necə şüalandırıb udduğunu öyrənəcəksən.
 ## objectives
 - Tomson modelini və elektronun kəşfini təsvir etmək.
 - Rezerford təcrübəsini və atomun nüvə modelini izah etmək.
@@ -35,7 +35,7 @@ Enerji səviyyəsi (energy level) :: atomun icazə verilən enerji qiymətlərin
 Xətti spektr (line spectrum) :: elementə xas olan ayrı-ayrı parlaq və ya qaranlıq xətlərdən ibarət spektr.
 İonlaşma enerjisi (ionisation energy) :: elektronu atomdan çıxarmaq üçün lazım olan enerji.
 ## definitions
-Borun atom modeli :: atomdakı elektronların yalnız müəyyən Eₙ enerjili stasionar hallarda ola bildiyi (hidrogen üçün Eₙ = −13,6/n² eV), bu hallarda şüalanmadığı və onlar arasında keçidlər zamanı hν = Eₘ − Eₙ enerjili foton şüalandırdığı və ya uduğu model; o, atomların dayanıqlığını və xətti spektrlərini izah edir.
+Borun atom modeli :: atomdakı elektronların yalnız müəyyən Eₙ enerjili stasionar hallarda ola bildiyi (hidrogen üçün Eₙ = −13,6/n² eV), bu hallarda şüalanmadığı və onlar arasında keçidlər zamanı hν = Eₘ − Eₙ enerjili foton şüalandırdığı və ya udduğu model; o, atomların dayanıqlığını və xətti spektrlərini izah edir.
 ## steps
 1. İki səviyyənin enerjisini yaz (hidrogen üçün Eₙ = −13,6/n² eV).
 2. ΔE = Eₘ − Eₙ enerji fərqini tap.
