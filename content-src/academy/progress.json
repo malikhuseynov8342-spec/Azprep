@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 922,
+ "lessons": 923,
  "lessons_by_lang": {
-  "en": 922,
-  "ru": 922,
-  "az": 922
+  "en": 923,
+  "ru": 923,
+  "az": 923
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -201,6 +201,7 @@
   "az11-lit-translation-and-reception",
   "az11-math-antiderivative",
   "az11-math-curve-sketching",
+  "az11-math-definite-integral-and-newton-leibniz-formula",
   "az11-math-definition-of-the-derivative",
   "az11-math-derivatives-of-elementary-functions",
   "az11-math-extrema-of-a-function",
