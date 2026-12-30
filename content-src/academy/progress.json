@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 943,
+ "lessons": 944,
  "lessons_by_lang": {
-  "en": 943,
-  "ru": 943,
-  "az": 943
+  "en": 944,
+  "ru": 944,
+  "az": 944
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -230,6 +230,7 @@
   "az11-phys-radio-and-communication",
   "az11-phys-reflection-and-refraction",
   "az11-phys-self-induction",
+  "az11-phys-special-relativity-basics",
   "az11-phys-transformers",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
