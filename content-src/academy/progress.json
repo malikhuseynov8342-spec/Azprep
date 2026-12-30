@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 894,
+ "lessons": 895,
  "lessons_by_lang": {
-  "en": 894,
-  "ru": 894,
-  "az": 894
+  "en": 895,
+  "ru": 895,
+  "az": 895
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -165,6 +165,7 @@
   "az10-math-trigonometric-identities",
   "az10-math-unit-circle-and-trigonometric-functions",
   "az10-pe-designing-a-personal-training-plan",
+  "az10-pe-stress-and-physical-activity",
   "az10-pe-team-sports-leadership",
   "az10-phys-basics-of-molecular-kinetic-theory",
   "az10-phys-capacitors",
