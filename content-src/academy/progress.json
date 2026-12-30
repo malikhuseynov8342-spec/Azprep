@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 925,
+ "lessons": 926,
  "lessons_by_lang": {
-  "en": 925,
-  "ru": 925,
-  "az": 925
+  "en": 926,
+  "ru": 926,
+  "az": 926
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -210,6 +210,7 @@
   "az11-math-increasing-and-decreasing-functions",
   "az11-math-indefinite-integral",
   "az11-math-limit-of-a-function",
+  "az11-math-logarithms-and-their-properties",
   "az11-math-optimisation-problems",
   "az11-math-rules-of-differentiation",
   "az11-math-tangent-line-equation",
