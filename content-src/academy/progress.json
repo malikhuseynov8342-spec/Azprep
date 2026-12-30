@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 945,
+ "lessons": 946,
  "lessons_by_lang": {
-  "en": 945,
-  "ru": 945,
-  "az": 945
+  "en": 946,
+  "ru": 946,
+  "az": 946
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -221,6 +221,7 @@
   "az11-math-vectors-in-space",
   "az11-math-volumes-of-solids",
   "az11-phys-alternating-current",
+  "az11-phys-atomic-models",
   "az11-phys-electromagnetic-induction",
   "az11-phys-electromagnetic-waves",
   "az11-phys-interference-and-diffraction",
