@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 874,
+ "lessons": 875,
  "lessons_by_lang": {
-  "en": 874,
-  "ru": 874,
-  "az": 874
+  "en": 875,
+  "ru": 875,
+  "az": 875
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -108,6 +108,7 @@
   "az10-hist-great-depression",
   "az10-hist-main-fronts-and-turning-points",
   "az10-hist-republic-of-t-rkiye-and-atat-rks-reforms",
+  "az10-hist-results-and-the-united-nations",
   "az10-hist-totalitarian-regimes",
   "az10-hist-versailles-washington-system",
   "az10-lang-debate-and-argument",
