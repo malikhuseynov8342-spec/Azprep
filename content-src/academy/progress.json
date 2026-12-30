@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 957,
+ "lessons": 958,
  "lessons_by_lang": {
-  "en": 957,
-  "ru": 957,
-  "az": 957
+  "en": 958,
+  "ru": 958,
+  "az": 958
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -181,6 +181,7 @@
   "az10-phys-potential-and-voltage",
   "az10-phys-second-law-of-thermodynamics",
   "az10-phys-work-and-power-of-current",
+  "az11-bio-history-of-evolutionary-ideas",
   "az11-chem-amines",
   "az11-chem-amino-acids-and-proteins",
   "az11-chem-carbohydrates",
