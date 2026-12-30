@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 928,
+ "lessons": 929,
  "lessons_by_lang": {
-  "en": 928,
-  "ru": 928,
-  "az": 928
+  "en": 929,
+  "ru": 929,
+  "az": 929
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -214,6 +214,7 @@
   "az11-math-limit-of-a-function",
   "az11-math-logarithms-and-their-properties",
   "az11-math-optimisation-problems",
+  "az11-math-prisms-and-pyramids",
   "az11-math-rules-of-differentiation",
   "az11-math-tangent-line-equation",
   "az2-art-azerbaijani-ornaments",
