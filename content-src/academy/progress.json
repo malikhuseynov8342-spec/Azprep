@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 888,
+ "lessons": 889,
  "lessons_by_lang": {
-  "en": 888,
-  "ru": 888,
-  "az": 888
+  "en": 889,
+  "ru": 889,
+  "az": 889
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -100,6 +100,7 @@
   "az10-def-armed-forces-of-azerbaijan",
   "az10-def-civil-defence-in-emergencies",
   "az10-def-first-aid-for-injuries",
+  "az10-econ-scarcity-and-choice",
   "az10-eng-argumentative-essays",
   "az10-eng-ielts-style-reading-tasks",
   "az10-eng-modal-verbs-of-deduction",
