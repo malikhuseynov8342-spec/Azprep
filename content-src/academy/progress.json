@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 959,
+ "lessons": 960,
  "lessons_by_lang": {
-  "en": 959,
-  "ru": 959,
-  "az": 959
+  "en": 960,
+  "ru": 960,
+  "az": 960
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -183,6 +183,7 @@
   "az10-phys-work-and-power-of-current",
   "az11-bio-darwin-and-natural-selection",
   "az11-bio-history-of-evolutionary-ideas",
+  "az11-bio-speciation",
   "az11-chem-amines",
   "az11-chem-amino-acids-and-proteins",
   "az11-chem-carbohydrates",
