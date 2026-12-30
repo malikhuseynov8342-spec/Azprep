@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 923,
+ "lessons": 924,
  "lessons_by_lang": {
-  "en": 923,
-  "ru": 923,
-  "az": 923
+  "en": 924,
+  "ru": 924,
+  "az": 924
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -200,6 +200,7 @@
   "az11-lit-samad-vurgun-vagif",
   "az11-lit-translation-and-reception",
   "az11-math-antiderivative",
+  "az11-math-area-under-a-curve",
   "az11-math-curve-sketching",
   "az11-math-definite-integral-and-newton-leibniz-formula",
   "az11-math-definition-of-the-derivative",
