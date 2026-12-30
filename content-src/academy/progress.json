@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 851,
+ "lessons": 852,
  "lessons_by_lang": {
-  "en": 851,
-  "ru": 851,
-  "az": 851
+  "en": 852,
+  "ru": 852,
+  "az": 852
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -74,6 +74,7 @@
   "az10-bio-nucleic-acids",
   "az10-bio-protein-synthesis",
   "az10-bio-proteins-structure-and-functions",
+  "az10-bio-sex-linked-traits",
   "az10-chem-alcohols",
   "az10-chem-aldehydes-and-ketones",
   "az10-chem-alkanes",
