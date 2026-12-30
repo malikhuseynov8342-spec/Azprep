@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 935,
+ "lessons": 936,
  "lessons_by_lang": {
-  "en": 935,
-  "ru": 935,
-  "az": 935
+  "en": 936,
+  "ru": 936,
+  "az": 936
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -223,6 +223,7 @@
   "az11-phys-electromagnetic-induction",
   "az11-phys-lorentz-force",
   "az11-phys-magnetic-force-on-a-current",
+  "az11-phys-self-induction",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
   "az2-art-warm-and-cool-colours",
