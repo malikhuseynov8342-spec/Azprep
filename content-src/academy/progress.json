@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 854,
+ "lessons": 855,
  "lessons_by_lang": {
-  "en": 854,
-  "ru": 854,
-  "az": 854
+  "en": 855,
+  "ru": 855,
+  "az": 855
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -90,6 +90,7 @@
   "az10-chem-naming-organic-compounds-iupac",
   "az10-chem-oil-and-its-refining",
   "az10-chem-phenols",
+  "az10-geog-political-map-of-the-world",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
   "az10-lang-morphology-review",
