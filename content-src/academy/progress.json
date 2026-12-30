@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 949,
+ "lessons": 950,
  "lessons_by_lang": {
-  "en": 949,
-  "ru": 949,
-  "az": 949
+  "en": 950,
+  "ru": 950,
+  "az": 950
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -183,6 +183,7 @@
   "az10-phys-work-and-power-of-current",
   "az11-chem-amines",
   "az11-chem-amino-acids-and-proteins",
+  "az11-chem-carbohydrates",
   "az11-chem-the-mole-and-molar-mass",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
