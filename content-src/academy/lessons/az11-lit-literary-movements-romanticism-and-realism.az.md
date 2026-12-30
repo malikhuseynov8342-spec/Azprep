@@ -90,7 +90,7 @@ Romantizmin əsas konflikti nədir? :: **Ülvi ideal ilə qeyri-kamil gerçəkli
 Hansı jurnal Azərbaycan romantiklərinin tribunasına çevrilib? :: **1906-cı ildən Əli bəy Hüseynzadənin redaktorluğu ilə çıxan “Füyuzat”.**
 “Molla Nəsrəddin”i kim və nə vaxt təsis edib? :: **Cəlil Məmmədquluzadə, 7 aprel 1906-cı ildə, Tiflisdə.**
 ## mcq
-Romantizmin qəhrəmanı adətən… | adi məmurdur | *müstəsna üsyankar və ya xəyalpərvərdir | tipik tacirdir | hisssiz təhkiyəçidir || Romantizm.
+Romantizmin qəhrəmanı adətən… | adi məmurdur | *müstəsna üsyankar və ya xəyalpərvərdir | tipik tacirdir | hissiz təhkiyəçidir || Romantizm.
 Hansı yazıçı realistdir? | Bayron | *Balzak | Hüseyn Cavid | Məhəmməd Hadi || Avropa.
 “Molla Nəsrəddin” hansı cərəyana aiddir? | romantizmə | *tənqidi realizmə | klassisizmə | simvolizmə || Azərbaycan.
 Cavidin “İblis” əsəri nəyin nümunəsidir? | realizmin | *romantizmin | naturalizmin | sosialist realizminin || Azərbaycan.
