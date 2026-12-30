@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 900,
+ "lessons": 901,
  "lessons_by_lang": {
-  "en": 900,
-  "ru": 900,
-  "az": 900
+  "en": 901,
+  "ru": 901,
+  "az": 901
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -187,6 +187,7 @@
   "az11-lang-final-exam-language-tasks",
   "az11-lang-stylistic-devices",
   "az11-lang-text-types-and-their-features",
+  "az11-lang-writing-under-time-limits",
   "az11-math-definition-of-the-derivative",
   "az2-art-azerbaijani-ornaments",
   "az2-art-drawing-animals",
