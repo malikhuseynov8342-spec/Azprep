@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 867,
+ "lessons": 868,
  "lessons_by_lang": {
-  "en": 867,
-  "ru": 867,
-  "az": 867
+  "en": 868,
+  "ru": 868,
+  "az": 868
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -69,6 +69,7 @@
   "az10-azhist-achievements-of-the-republic",
   "az10-azhist-azerbaijan-in-world-war-ii",
   "az10-azhist-declaration-of-independence-28-may-1918",
+  "az10-azhist-development-in-1969-1982",
   "az10-azhist-fall-of-the-republic-in-1920",
   "az10-azhist-mammad-amin-rasulzade",
   "az10-azhist-repressions-of-the-1930s",
