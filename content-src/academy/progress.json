@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 914,
+ "lessons": 915,
  "lessons_by_lang": {
-  "en": 914,
-  "ru": 914,
-  "az": 914
+  "en": 915,
+  "ru": 915,
+  "az": 915
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -200,6 +200,7 @@
   "az11-lit-samad-vurgun-vagif",
   "az11-lit-translation-and-reception",
   "az11-math-definition-of-the-derivative",
+  "az11-math-derivatives-of-elementary-functions",
   "az11-math-limit-of-a-function",
   "az11-math-rules-of-differentiation",
   "az2-art-azerbaijani-ornaments",
