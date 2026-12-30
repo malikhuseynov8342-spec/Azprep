@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 881,
+ "lessons": 882,
  "lessons_by_lang": {
-  "en": 881,
-  "ru": 881,
-  "az": 881
+  "en": 882,
+  "ru": 882,
+  "az": 882
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -117,6 +117,7 @@
   "az10-hist-results-and-the-united-nations",
   "az10-hist-totalitarian-regimes",
   "az10-hist-versailles-washington-system",
+  "az10-inf-boolean-logic",
   "az10-lang-debate-and-argument",
   "az10-lang-lexicology-and-phraseology",
   "az10-lang-morphology-review",
