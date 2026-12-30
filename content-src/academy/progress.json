@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 877,
+ "lessons": 878,
  "lessons_by_lang": {
-  "en": 877,
-  "ru": 877,
-  "az": 877
+  "en": 878,
+  "ru": 878,
+  "az": 878
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -98,6 +98,7 @@
   "az10-chem-oil-and-its-refining",
   "az10-chem-phenols",
   "az10-eng-modal-verbs-of-deduction",
+  "az10-eng-passive-with-all-tenses",
   "az10-eng-perfect-continuous-tenses",
   "az10-geog-global-environmental-problems",
   "az10-geog-international-organisations",
