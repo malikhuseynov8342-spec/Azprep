@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 946,
+ "lessons": 947,
  "lessons_by_lang": {
-  "en": 946,
-  "ru": 946,
-  "az": 946
+  "en": 947,
+  "ru": 947,
+  "az": 947
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -230,6 +230,7 @@
   "az11-phys-magnetic-force-on-a-current",
   "az11-phys-photoelectric-effect",
   "az11-phys-radio-and-communication",
+  "az11-phys-radioactivity-and-nuclear-reactions",
   "az11-phys-reflection-and-refraction",
   "az11-phys-self-induction",
   "az11-phys-special-relativity-basics",
