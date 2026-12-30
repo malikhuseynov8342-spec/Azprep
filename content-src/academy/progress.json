@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 921,
+ "lessons": 922,
  "lessons_by_lang": {
-  "en": 921,
-  "ru": 921,
-  "az": 921
+  "en": 922,
+  "ru": 922,
+  "az": 922
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -205,6 +205,7 @@
   "az11-math-derivatives-of-elementary-functions",
   "az11-math-extrema-of-a-function",
   "az11-math-increasing-and-decreasing-functions",
+  "az11-math-indefinite-integral",
   "az11-math-limit-of-a-function",
   "az11-math-optimisation-problems",
   "az11-math-rules-of-differentiation",
