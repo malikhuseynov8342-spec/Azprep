@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 916,
+ "lessons": 917,
  "lessons_by_lang": {
-  "en": 916,
-  "ru": 916,
-  "az": 916
+  "en": 917,
+  "ru": 917,
+  "az": 917
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -201,6 +201,7 @@
   "az11-lit-translation-and-reception",
   "az11-math-definition-of-the-derivative",
   "az11-math-derivatives-of-elementary-functions",
+  "az11-math-increasing-and-decreasing-functions",
   "az11-math-limit-of-a-function",
   "az11-math-rules-of-differentiation",
   "az11-math-tangent-line-equation",
