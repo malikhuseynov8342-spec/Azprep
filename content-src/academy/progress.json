@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 906,
+ "lessons": 907,
  "lessons_by_lang": {
-  "en": 906,
-  "ru": 906,
-  "az": 906
+  "en": 907,
+  "ru": 907,
+  "az": 907
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -189,6 +189,7 @@
   "az11-lang-text-types-and-their-features",
   "az11-lang-typical-punctuation-traps",
   "az11-lang-writing-under-time-limits",
+  "az11-lit-bakhtiyar-vahabzade",
   "az11-lit-huseyn-javid-iblis",
   "az11-lit-jafar-jabbarli",
   "az11-lit-literature-of-the-world-war-ii-years",
