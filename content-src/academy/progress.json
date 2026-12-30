@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 907,
+ "lessons": 908,
  "lessons_by_lang": {
-  "en": 907,
-  "ru": 907,
-  "az": 907
+  "en": 908,
+  "ru": 908,
+  "az": 908
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -191,6 +191,7 @@
   "az11-lang-writing-under-time-limits",
   "az11-lit-bakhtiyar-vahabzade",
   "az11-lit-huseyn-javid-iblis",
+  "az11-lit-ismayil-shikhli",
   "az11-lit-jafar-jabbarli",
   "az11-lit-literature-of-the-world-war-ii-years",
   "az11-lit-samad-vurgun-vagif",
