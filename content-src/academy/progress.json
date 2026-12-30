@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 955,
+ "lessons": 956,
  "lessons_by_lang": {
-  "en": 955,
-  "ru": 955,
-  "az": 955
+  "en": 956,
+  "ru": 956,
+  "az": 956
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -188,6 +188,7 @@
   "az11-chem-polymers-and-plastics",
   "az11-chem-rates-of-reaction",
   "az11-chem-solutions-and-concentration",
+  "az11-chem-stoichiometry-problems",
   "az11-chem-the-mole-and-molar-mass",
   "az11-chem-thermochemistry",
   "az11-lang-editing-a-text",
