@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 971,
+ "lessons": 972,
  "lessons_by_lang": {
-  "en": 971,
-  "ru": 971,
-  "az": 971
+  "en": 972,
+  "ru": 972,
+  "az": 972
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -203,6 +203,7 @@
   "az11-chem-the-mole-and-molar-mass",
   "az11-chem-thermochemistry",
   "az11-chem-yield-and-excess-reagent",
+  "az11-geog-africa-and-oceania",
   "az11-geog-americas",
   "az11-geog-asia",
   "az11-geog-europe",
