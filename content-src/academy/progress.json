@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 985,
+ "lessons": 986,
  "lessons_by_lang": {
-  "en": 985,
-  "ru": 985,
-  "az": 985
+  "en": 986,
+  "ru": 986,
+  "az": 986
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -220,6 +220,7 @@
   "az11-geog-geography-exam-review",
   "az11-hist-arms-race-and-crises",
   "az11-hist-bipolar-world",
+  "az11-hist-decolonisation",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
   "az11-lang-final-exam-language-tasks",
