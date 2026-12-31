@@ -89,7 +89,7 @@ def lesson_lang(path):
 # ---------------- school ----------------
 A, B = mod('school_az_a'), mod('school_az_b')
 SUBJ = A.SUBJ; G = dict(A.G); G.update(B.G)
-ORDER = ['lang', 'lit', 'math', 'phys', 'chem', 'bio', 'geog', 'azhist', 'hist', 'eng', 'inf', 'life', 'econ', 'civ', 'tech', 'art', 'music', 'def', 'pe']
+ORDER = ['dim', 'lang', 'lit', 'math', 'phys', 'chem', 'bio', 'geog', 'azhist', 'hist', 'eng', 'inf', 'life', 'econ', 'civ', 'tech', 'art', 'music', 'def', 'pe']
 lesson_files = {}
 for f in glob.glob(f'{SRC}/lessons/*.md'):
     base = os.path.basename(f)[:-3]; tid, lg = base.rsplit('.', 1); lesson_files.setdefault(tid, {})[lg] = f
