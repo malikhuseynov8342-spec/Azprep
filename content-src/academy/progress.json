@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 995,
+ "lessons": 996,
  "lessons_by_lang": {
-  "en": 995,
-  "ru": 995,
-  "az": 995
+  "en": 996,
+  "ru": 996,
+  "az": 996
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -216,6 +216,7 @@
   "az11-eng-ielts-writing-task-2",
   "az11-eng-phrasal-verbs-and-collocations",
   "az11-eng-reading-inference-questions",
+  "az11-eng-speaking-fluency-and-coherence",
   "az11-geog-africa-and-oceania",
   "az11-geog-americas",
   "az11-geog-asia",
