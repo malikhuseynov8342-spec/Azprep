@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 989,
+ "lessons": 990,
  "lessons_by_lang": {
-  "en": 989,
-  "ru": 989,
-  "az": 989
+  "en": 990,
+  "ru": 990,
+  "az": 990
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -220,6 +220,7 @@
   "az11-geog-geography-exam-review",
   "az11-hist-arms-race-and-crises",
   "az11-hist-bipolar-world",
+  "az11-hist-challenges-of-the-21st-century",
   "az11-hist-collapse-of-the-ussr",
   "az11-hist-decolonisation",
   "az11-hist-european-integration",
