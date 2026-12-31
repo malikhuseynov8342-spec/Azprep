@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 992,
+ "lessons": 993,
  "lessons_by_lang": {
-  "en": 992,
-  "ru": 992,
-  "az": 992
+  "en": 993,
+  "ru": 993,
+  "az": 993
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -213,6 +213,7 @@
   "az11-chem-yield-and-excess-reagent",
   "az11-eng-grammar-review-for-the-entrance-exam",
   "az11-eng-phrasal-verbs-and-collocations",
+  "az11-eng-reading-inference-questions",
   "az11-geog-africa-and-oceania",
   "az11-geog-americas",
   "az11-geog-asia",
