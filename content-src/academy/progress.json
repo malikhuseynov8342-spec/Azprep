@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1002,
+ "lessons": 1003,
  "lessons_by_lang": {
-  "en": 1002,
-  "ru": 1002,
-  "az": 1002
+  "en": 1003,
+  "ru": 1003,
+  "az": 1003
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -213,6 +213,7 @@
   "az11-chem-yield-and-excess-reagent",
   "az11-econ-inflation-and-unemployment",
   "az11-econ-market-structures",
+  "az11-econ-taxes-and-the-state-budget",
   "az11-eng-grammar-review-for-the-entrance-exam",
   "az11-eng-ielts-writing-task-1",
   "az11-eng-ielts-writing-task-2",
