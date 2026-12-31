@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1009,
+ "lessons": 1010,
  "lessons_by_lang": {
-  "en": 1009,
-  "ru": 1009,
-  "az": 1009
+  "en": 1010,
+  "ru": 1010,
+  "az": 1010
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -280,6 +280,7 @@
   "az11-math-tangent-line-equation",
   "az11-math-vectors-in-space",
   "az11-math-volumes-of-solids",
+  "az11-pe-organising-a-school-tournament",
   "az11-pe-self-assessment-of-fitness",
   "az11-pe-sport-and-career",
   "az11-phys-alternating-current",
