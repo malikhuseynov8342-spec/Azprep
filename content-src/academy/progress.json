@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1006,
+ "lessons": 1007,
  "lessons_by_lang": {
-  "en": 1006,
-  "ru": 1006,
-  "az": 1006
+  "en": 1007,
+  "ru": 1007,
+  "az": 1007
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -211,6 +211,7 @@
   "az11-chem-the-mole-and-molar-mass",
   "az11-chem-thermochemistry",
   "az11-chem-yield-and-excess-reagent",
+  "az11-def-emergency-evacuation",
   "az11-def-military-service-and-duty",
   "az11-def-orientation-and-map-reading-in-the-field",
   "az11-econ-inflation-and-unemployment",
