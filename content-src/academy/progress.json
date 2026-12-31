@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 966,
+ "lessons": 967,
  "lessons_by_lang": {
-  "en": 966,
-  "ru": 966,
-  "az": 966
+  "en": 967,
+  "ru": 967,
+  "az": 967
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -188,6 +188,7 @@
   "az11-bio-genetics-problem-solving",
   "az11-bio-history-of-evolutionary-ideas",
   "az11-bio-human-evolution",
+  "az11-bio-human-physiology-review",
   "az11-bio-populations-and-communities",
   "az11-bio-speciation",
   "az11-chem-amines",
