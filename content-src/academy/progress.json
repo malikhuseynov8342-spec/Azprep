@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 969,
+ "lessons": 970,
  "lessons_by_lang": {
-  "en": 969,
-  "ru": 969,
-  "az": 969
+  "en": 970,
+  "ru": 970,
+  "az": 970
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -203,6 +203,7 @@
   "az11-chem-the-mole-and-molar-mass",
   "az11-chem-thermochemistry",
   "az11-chem-yield-and-excess-reagent",
+  "az11-geog-asia",
   "az11-geog-europe",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
