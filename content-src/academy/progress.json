@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 982,
+ "lessons": 983,
  "lessons_by_lang": {
-  "en": 982,
-  "ru": 982,
-  "az": 982
+  "en": 983,
+  "ru": 983,
+  "az": 983
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -185,6 +185,7 @@
   "az11-azhist-azerbaijan-in-international-organisations",
   "az11-azhist-constitution-of-1995",
   "az11-azhist-constitutional-act-on-independence-1991",
+  "az11-azhist-history-exam-review",
   "az11-azhist-khojaly-tragedy",
   "az11-azhist-patriotic-war-of-2020",
   "az11-azhist-the-contract-of-the-century",
