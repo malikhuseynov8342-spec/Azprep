@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 981,
+ "lessons": 982,
  "lessons_by_lang": {
-  "en": 981,
-  "ru": 981,
-  "az": 981
+  "en": 982,
+  "ru": 982,
+  "az": 982
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -182,6 +182,7 @@
   "az10-phys-second-law-of-thermodynamics",
   "az10-phys-work-and-power-of-current",
   "az11-azhist-20-january-1990",
+  "az11-azhist-azerbaijan-in-international-organisations",
   "az11-azhist-constitution-of-1995",
   "az11-azhist-constitutional-act-on-independence-1991",
   "az11-azhist-khojaly-tragedy",
