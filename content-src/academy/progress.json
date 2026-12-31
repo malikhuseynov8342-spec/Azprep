@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 961,
+ "lessons": 962,
  "lessons_by_lang": {
-  "en": 961,
-  "ru": 961,
-  "az": 961
+  "en": 962,
+  "ru": 962,
+  "az": 962
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -182,6 +182,7 @@
   "az10-phys-second-law-of-thermodynamics",
   "az10-phys-work-and-power-of-current",
   "az11-bio-darwin-and-natural-selection",
+  "az11-bio-ecological-factors",
   "az11-bio-history-of-evolutionary-ideas",
   "az11-bio-human-evolution",
   "az11-bio-speciation",
