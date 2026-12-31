@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 980,
+ "lessons": 981,
  "lessons_by_lang": {
-  "en": 980,
-  "ru": 980,
-  "az": 980
+  "en": 981,
+  "ru": 981,
+  "az": 981
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -185,6 +185,7 @@
   "az11-azhist-constitution-of-1995",
   "az11-azhist-constitutional-act-on-independence-1991",
   "az11-azhist-khojaly-tragedy",
+  "az11-azhist-patriotic-war-of-2020",
   "az11-azhist-the-contract-of-the-century",
   "az11-bio-biosphere-and-human-impact",
   "az11-bio-botany-and-zoology-review",
