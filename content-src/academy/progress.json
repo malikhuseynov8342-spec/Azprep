@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 974,
+ "lessons": 975,
  "lessons_by_lang": {
-  "en": 974,
-  "ru": 974,
-  "az": 974
+  "en": 975,
+  "ru": 975,
+  "az": 975
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -209,6 +209,7 @@
   "az11-geog-azerbaijans-place-in-the-world-economy",
   "az11-geog-energy-projects-and-pipelines",
   "az11-geog-europe",
+  "az11-geog-geography-exam-review",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
   "az11-lang-final-exam-language-tasks",
