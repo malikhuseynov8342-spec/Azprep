@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 997,
+ "lessons": 998,
  "lessons_by_lang": {
-  "en": 997,
-  "ru": 997,
-  "az": 997
+  "en": 998,
+  "ru": 998,
+  "az": 998
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -232,6 +232,7 @@
   "az11-hist-european-integration",
   "az11-hist-globalisation-and-technology",
   "az11-inf-algorithms-complexity",
+  "az11-inf-object-oriented-programming-basics",
   "az11-lang-editing-a-text",
   "az11-lang-entrance-exam-grammar-test-strategies",
   "az11-lang-final-exam-language-tasks",
