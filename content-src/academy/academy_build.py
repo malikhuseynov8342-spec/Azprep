@@ -16,7 +16,7 @@ def slug(s, n=48):
     return s[:n].rstrip('-')
 
 # ---------------- lessons ----------------
-INLINE = [(re.compile(r'\*\*(.+?)\*\*'), r'<b>\1</b>'), (re.compile(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)'), r'<i>\1</i>'), (re.compile(r'`(.+?)`'), r'<code>\1</code>'), (re.compile(r'\^\{(.+?)\}'), r'<sup>\1</sup>'), (re.compile(r'_\{(.+?)\}'), r'<sub>\1</sub>')]
+INLINE = [(re.compile(r'\[([^\]]+)\]\((https?://[^)\s]+)\)'), r'<a href="\2" target="_blank" rel="noopener">\1</a>'), (re.compile(r'\*\*(.+?)\*\*'), r'<b>\1</b>'), (re.compile(r'(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?!\w)'), r'<i>\1</i>'), (re.compile(r'`(.+?)`'), r'<code>\1</code>'), (re.compile(r'\^\{(.+?)\}'), r'<sup>\1</sup>'), (re.compile(r'_\{(.+?)\}'), r'<sub>\1</sub>')]
 def inl(t):
     t = html.escape(t, quote=False)
     for r, s in INLINE: t = r.sub(s, t)

@@ -2025,7 +2025,7 @@ let mt;function saveMeta(){local();clearTimeout(mt);mt=setTimeout(()=>put('meta'
 const saveMat=m=>put('m-'+m.id,m);
 
 /* ---------- routing ---------- */
-const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='bc566714';
+const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='656fb194';
 function route(){const h=location.hash.slice(1).split('/')[0];cur.view=VIEWS.includes(h)?h:h==='materials'?'library':'home';for(const v of VIEWS)$('#v-'+v).hidden=v!==cur.view;$$('#tabs a').forEach(a=>{const on=a.dataset.v===cur.view||(a.dataset.v==='study'&&(cur.view==='library'||cur.view==='toolkit'));a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});$$('.subtabs a').forEach(a=>{const on=a.dataset.sv===cur.view;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});enterView();renderView()}
 function go(v){if(location.hash!=='#'+v)location.hash=v;else route();scrollTo(0,0)}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
@@ -3258,7 +3258,7 @@ const ACA=(()=>{
   ['concepts',{en:'Fundamental concepts',ru:'Основные понятия',az:'Əsas anlayışlar'}],['terms',{en:'Important terminology',ru:'Важная терминология',az:'Vacib terminlər'}],['definitions',{en:'Definitions',ru:'Определения',az:'Təriflər'}],
   ['steps',{en:'Step by step',ru:'Шаг за шагом',az:'Addım-addım'}],['examples',{en:'Real-life examples',ru:'Примеры из жизни',az:'Həyatdan nümunələr'}],['applications',{en:'Practical applications',ru:'Практическое применение',az:'Praktik tətbiq'}],
   ['formulas',{en:'Formulas and equations',ru:'Формулы и уравнения',az:'Düsturlar və tənliklər'}],['diagram',{en:'Diagrams',ru:'Схемы',az:'Sxemlər'}],['mistakes',{en:'Common mistakes',ru:'Типичные ошибки',az:'Tipik səhvlər'}],
-  ['memorize',{en:'Facts to memorise',ru:'Что запомнить',az:'Yadda saxlanılmalı faktlar'}],['connections',{en:'Connections to other topics',ru:'Связи с другими темами',az:'Digər mövzularla əlaqə'}],['advanced',{en:'Going deeper',ru:'Для углублённого изучения',az:'Dərinləşdirilmiş izah'}],
+  ['memorize',{en:'Facts to memorise',ru:'Что запомнить',az:'Yadda saxlanılmalı faktlar'}],['connections',{en:'Connections to other topics',ru:'Связи с другими темами',az:'Digər mövzularla əlaqə'}],['advanced',{en:'Going deeper',ru:'Для углублённого изучения',az:'Dərinləşdirilmiş izah'}],['curriculum',{en:'How universities teach this',ru:'Как это изучают в университетах',az:'Universitetlərdə necə tədris olunur'}],
   ['summary',{en:'Summary',ru:'Итоги',az:'Xülasə'}],['revision',{en:'Revision notes',ru:'Конспект для повторения',az:'Təkrar üçün qeydlər'}],['practice',{en:'Practice questions',ru:'Вопросы для практики',az:'Məşq sualları'}],
   ['mcq',{en:'Multiple-choice questions',ru:'Тесты с выбором ответа',az:'Test sualları'}],['written',{en:'Written exercises',ru:'Письменные задания',az:'Yazılı tapşırıqlar'}],['answers',{en:'Answers with explanations',ru:'Ответы с объяснениями',az:'İzahlı cavablar'}],
   ['assessment',{en:'Final knowledge check',ru:'Итоговая проверка',az:'Yekun yoxlama'}],['sources',{en:'Sources and further reading',ru:'Источники и литература',az:'Mənbələr və əlavə ədəbiyyat'}]];

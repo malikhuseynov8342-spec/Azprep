@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1010,
+ "lessons": 1011,
  "lessons_by_lang": {
-  "en": 1010,
-  "ru": 1010,
-  "az": 1010
+  "en": 1011,
+  "ru": 1011,
+  "az": 1011
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1019,6 +1019,7 @@
   "az9-tech-choosing-a-profession",
   "az9-tech-electronics-basics",
   "az9-tech-product-design-process",
-  "m-introir-realism"
+  "m-introir-realism",
+  "m-micro-scarcity-choice-and-opportunity-cost"
  ]
 }
