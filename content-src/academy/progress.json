@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1041,
+ "lessons": 1042,
  "lessons_by_lang": {
-  "en": 1041,
-  "ru": 1041,
-  "az": 1041
+  "en": 1042,
+  "ru": 1042,
+  "az": 1042
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1029,6 +1029,7 @@
   "m-bmath-functions-and-graphs-in-economics",
   "m-bmath-matrices-in-economics",
   "m-bmath-optimisation",
+  "m-intmicro-preferences-and-utility",
   "m-introir-realism",
   "m-macro-aggregate-demand-and-supply",
   "m-macro-economic-growth",
