@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1020,
+ "lessons": 1021,
  "lessons_by_lang": {
-  "en": 1020,
-  "ru": 1020,
-  "az": 1020
+  "en": 1021,
+  "ru": 1021,
+  "az": 1021
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1022,6 +1022,7 @@
   "m-introir-realism",
   "m-macro-inflation-and-price-indices",
   "m-macro-measuring-gdp",
+  "m-macro-unemployment",
   "m-micro-consumer-choice",
   "m-micro-costs-of-production",
   "m-micro-elasticity",
