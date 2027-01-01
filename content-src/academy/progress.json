@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1024,
+ "lessons": 1025,
  "lessons_by_lang": {
-  "en": 1024,
-  "ru": 1024,
-  "az": 1024
+  "en": 1025,
+  "ru": 1025,
+  "az": 1025
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1021,6 +1021,7 @@
   "az9-tech-product-design-process",
   "m-introir-realism",
   "m-macro-aggregate-demand-and-supply",
+  "m-macro-economic-growth",
   "m-macro-fiscal-policy",
   "m-macro-inflation-and-price-indices",
   "m-macro-measuring-gdp",
