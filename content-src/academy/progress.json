@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1040,
+ "lessons": 1041,
  "lessons_by_lang": {
-  "en": 1040,
-  "ru": 1040,
-  "az": 1040
+  "en": 1041,
+  "ru": 1041,
+  "az": 1041
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1020,6 +1020,7 @@
   "az9-tech-electronics-basics",
   "az9-tech-product-design-process",
   "m-acwrite-note-taking-and-summarising",
+  "m-acwrite-presenting-research",
   "m-acwrite-reading-academic-texts",
   "m-acwrite-referencing-and-avoiding-plagiarism",
   "m-acwrite-structuring-an-academic-essay",
