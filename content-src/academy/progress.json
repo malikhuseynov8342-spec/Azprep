@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1016,
+ "lessons": 1017,
  "lessons_by_lang": {
-  "en": 1016,
-  "ru": 1016,
-  "az": 1016
+  "en": 1017,
+  "ru": 1017,
+  "az": 1017
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1023,6 +1023,7 @@
   "m-micro-consumer-choice",
   "m-micro-costs-of-production",
   "m-micro-elasticity",
+  "m-micro-monopoly-and-oligopoly",
   "m-micro-perfect-competition",
   "m-micro-scarcity-choice-and-opportunity-cost",
   "m-micro-supply-and-demand"
