@@ -1254,6 +1254,82 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 .tkc .tkd{color:var(--mut);font-size:14.5px;display:block}
 .tkc .tkh,.tkc .tkm{display:flex}
 .view.enter .stagger>*{animation-fill-mode:backwards}
+
+/* ---------- UX layer (2027-01): study sub-tabs, shortcuts, continue card, guided tour, compact phone layout ---------- */
+.subtabs{display:flex;gap:4px;width:max-content;max-width:100%;overflow-x:auto;scrollbar-width:none;margin:0 0 18px;padding:4px;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.subtabs::-webkit-scrollbar{display:none}
+.subtabs a{flex:none;padding:8px 16px;border-radius:9px;font-weight:600;font-size:14.5px;color:var(--mut);text-decoration:none;white-space:nowrap;transition:background .18s,color .18s}
+.subtabs a:hover{color:var(--ink);background:rgb(127 127 127/.08)}
+.subtabs a.on{background:var(--golds);color:var(--gold);box-shadow:inset 0 0 0 1px rgb(200 176 126/.35)}
+
+.hcont{display:flex;align-items:center;gap:16px;padding:16px 18px;margin:0 0 18px;text-decoration:none;color:inherit}
+.hcont:hover{border-color:rgb(200 176 126/.45)}
+.hci,.acyi{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:12px;background:var(--golds);color:var(--gold)}
+.hci svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hct,.acyt{flex:1;min-width:0;display:grid;gap:2px}
+.hct small,.acyt small{font-size:12.5px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--gold)}
+.hct b{font-size:16.5px;line-height:1.3;color:var(--ink);overflow:hidden;text-overflow:ellipsis;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.hcont .btn{flex:none;pointer-events:none}
+
+.acyou{display:flex;align-items:center;gap:16px;padding:18px 20px;margin:0 0 16px;text-decoration:none;color:inherit}
+.acyou:hover{border-color:rgb(200 176 126/.45)}
+.acyi{font:700 20px/1 var(--serif)}
+.acyt b{font:700 21px/1.2 var(--serif);color:var(--ink)}
+.acyt span{font-size:14px;color:var(--mut)}
+.acyg{flex:none;font-weight:700;color:var(--gold);white-space:nowrap}
+
+.acx{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
+.acxh{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:0 0 8px}
+.acxh.acxm{margin-top:14px}
+.acxg{display:grid;gap:6px}
+.acxb{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;border-radius:10px;border:1px solid var(--line);background:transparent;color:var(--ink);font:inherit;font-weight:600;font-size:14.5px;text-align:left;cursor:pointer}
+.acxb:hover{border-color:rgb(200 176 126/.45);background:rgb(200 176 126/.06)}
+.acxb svg{flex:none;width:19px;height:19px;fill:none;stroke:var(--gold);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:901px){.acxm{display:none!important}}
+
+/* guided tour */
+.tour{position:fixed;inset:0;z-index:10050;animation:tourIn .22s ease}
+.tour-out{opacity:0;transition:opacity .2s}
+.tour-hole{position:fixed;border-radius:12px;box-shadow:0 0 0 200vmax rgb(0 0 0/.66),0 0 0 2px var(--gold) inset;transition:left .32s var(--ease),top .32s var(--ease),width .32s var(--ease),height .32s var(--ease);pointer-events:none}
+.tour-c .tour-hole{box-shadow:0 0 0 200vmax rgb(0 0 0/.66)}
+.tour-card{position:fixed;background:var(--card);color:var(--ink);border:1px solid rgb(200 176 126/.35);border-radius:16px;padding:18px 18px 14px;box-shadow:0 24px 60px -18px rgb(0 0 0/.7);transition:left .32s var(--ease),top .32s var(--ease);outline:none}
+.tour-k{margin:0 0 6px;font-size:12px;font-weight:700;letter-spacing:.07em;text-transform:uppercase;color:var(--gold)}
+.tour-card h3{margin:0 0 6px;font:700 21px/1.2 var(--serif);color:var(--ink)}
+.tour-card p#tourD{margin:0;font-size:15px;line-height:1.55;color:var(--mut)}
+.tour-dots{display:flex;gap:5px;margin:14px 0 12px}
+.tour-dots i{width:6px;height:6px;border-radius:9px;background:var(--line);transition:width .25s,background .25s}
+.tour-dots i.on{width:18px;background:var(--gold)}
+.tour-a{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tour-a span{flex:1}
+.tour-skip{background:none;border:0;padding:6px 2px;color:var(--mut);font:inherit;font-weight:600;font-size:14px;cursor:pointer}
+.tour-skip:hover{color:var(--ink)}
+@keyframes tourIn{from{opacity:0}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.tour,.tour-hole,.tour-card{animation:none;transition:none}}
+
+/* phones: one-row header, 5-tab bar, compact timer */
+@media(max-width:900px){
+ .side{row-gap:8px}
+ .side #themeBtn,.side #motBtn,.side #sfxBtn{display:none}
+ .tools{gap:6px!important}
+ .langsw .sseg button{padding:0 8px;font-size:12.5px;min-height:32px}
+ body.su-ok .lvl{display:none}
+ .nav{justify-content:space-around}
+ .nav a{max-width:none;font-size:11px;letter-spacing:0;white-space:nowrap;padding:7px 2px 6px}
+ .nav a svg{width:22px;height:22px}
+ .timer .tbtn{width:48px;height:48px;min-width:48px;padding:0;justify-content:center;border-radius:50%}
+ .timer .tbtn #tTime{display:none}
+ .timer.run .tbtn{width:auto;padding:0 14px;border-radius:999px}
+ .timer.run .tbtn #tTime{display:inline}
+ .subtabs{width:100%}
+ .subtabs a{flex:1;text-align:center;padding:8px 10px}
+ .hcont{flex-wrap:wrap;padding:14px}
+ .hcont .btn{width:100%;justify-content:center}
+ .acyou{padding:14px 16px}
+}
+@media(max-width:900px){.side{column-gap:8px}.langsw .sseg button{padding:0 7px}}
+@media(max-width:380px){.side .brand{font-size:0;gap:0}}
+@media(max-width:900px){body.modal-open .timer{display:none}}
+.nsh{display:none}@media(max-width:480px){.nav .nfl{display:none}.nav .nsh{display:inline}}
 </style>
 </head>
 <body>
@@ -1262,16 +1338,13 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="flg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffb347"/><stop offset="1" stop-color="#ef3340"/></linearGradient></defs></svg>
 <aside class="side">
   <a class="brand" href="#home"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true"><defs><clipPath id="lg"><rect width="32" height="32" rx="9"/></clipPath></defs><g clip-path="url(#lg)"><rect width="32" height="11" fill="#00b5e2"/><rect y="10.6" width="32" height="10.8" fill="#ef3340"/><rect y="21.3" width="32" height="10.7" fill="#509e2f"/></g><circle cx="14.2" cy="16" r="4.1" fill="#fff"/><circle cx="15.3" cy="16" r="3.35" fill="#ef3340"/><polygon points="20.30,13.50 20.74,14.94 22.07,14.23 21.36,15.56 22.80,16.00 21.36,16.44 22.07,17.77 20.74,17.06 20.30,18.50 19.86,17.06 18.53,17.77 19.24,16.44 17.80,16.00 19.24,15.56 18.53,14.23 19.86,14.94" fill="#fff"/></svg>AzPrep</a>
-  <div class="tools"><button class="tool" id="cmdBtn" type="button" data-act="cmd" aria-label="Search and commands"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="tt2">Search</span><kbd>Ctrl K</kbd></button><button class="tool ico" id="themeBtn" type="button" data-act="theme"></button><button class="tool ico motb" id="motBtn" type="button" data-act="mot-toggle" aria-pressed="true" aria-label="Motivation pop-ups" title="Motivation pop-ups"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></button><button class="tool ico sfxb" id="sfxBtn" type="button" aria-pressed="true" aria-label="Sound effects" title="Sound effects"></button><button class="tool ico" id="bellBtn" type="button" data-act="ac-bell" aria-label="Notifications" title="Notifications"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7.5 2 7.5H4S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><b class="nbadge" id="nBadge" hidden>0</b></button><button class="tool ico" id="acBtn" type="button" data-act="ac-open" aria-label="Account" title="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></button></div>
+  <div class="tools"><button class="tool" id="cmdBtn" type="button" data-act="cmd" aria-label="Search and commands"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="tt2">Search</span><kbd>Ctrl K</kbd></button><button class="tool ico" id="themeBtn" type="button" data-act="theme" title="Theme" aria-label="Theme"></button><button class="tool ico motb" id="motBtn" type="button" data-act="mot-toggle" aria-pressed="true" aria-label="Motivation pop-ups" title="Motivation pop-ups"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg></button><button class="tool ico sfxb" id="sfxBtn" type="button" aria-pressed="true" aria-label="Sound effects" title="Sound effects"></button><button class="tool ico" id="bellBtn" type="button" data-act="ac-bell" aria-label="Notifications" title="Notifications"><svg viewBox="0 0 24 24"><path d="M6 9a6 6 0 0 1 12 0c0 6 2 7.5 2 7.5H4S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg><b class="nbadge" id="nBadge" hidden>0</b></button><button class="tool ico" id="acBtn" type="button" data-act="ac-open" aria-label="Account" title="Account"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg></button></div>
   <nav class="nav" id="tabs" aria-label="Sections">
     <a href="#home" data-v="home"><svg viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Home</a>
-    <a href="#library" data-v="library"><svg viewBox="0 0 24 24"><path d="M4 19V5a2 2 0 0 1 2-2h12v15H6a2 2 0 0 0-2 2 2 2 0 0 0 2 2h12"/><path d="M9 8h5"/></svg>Library</a>
     <a href="#academy" data-v="academy"><svg viewBox="0 0 24 24"><path d="M3 10l9-6 9 6"/><path d="M5 10v8M9 10v8M15 10v8M19 10v8M3 20h18"/></svg>Academy</a>
-    <a href="#toolkit" data-v="toolkit"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M19 15l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>Toolkit</a>
-    <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Study plan</a>
-    <a href="#study" data-v="study"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="14" rx="2.5"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg>Practice</a>
-    <a href="#tutor" data-v="tutor"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.4-4.8A8.5 8.5 0 1 1 21 12z"/></svg>AI tutor</a>
-    <a href="#pricing" data-v="pricing"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg>Plans</a>
+    <a href="#study" data-v="study"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="14" rx="2.5"/><path d="M7 3h11a3 3 0 0 1 3 3v11"/></svg><span class="notr" data-l3="Study|Учёба|Məşğələ">Study</span></a>
+    <a href="#plan" data-v="plan"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span class="nfl">Study plan</span><span class="nsh notr" data-l3="Plan|План|Plan"></span></a>
+    <a href="#tutor" data-v="tutor"><svg viewBox="0 0 24 24"><path d="M21 12a8.5 8.5 0 0 1-12.4 7.6L3.5 21l1.4-4.8A8.5 8.5 0 1 1 21 12z"/></svg><span class="nfl">AI tutor</span><span class="nsh notr" data-l3="Tutor|Репетитор|Müəllim"></span></a>
   </nav>
   <div class="langsw">
     <p class="sl">Language</p>
@@ -1295,9 +1368,10 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 
 <section class="view" id="v-home">
   <div class="ph"><div><p class="mut" id="today"></p><h1 id="greet">Welcome back</h1></div><div class="acts"><button class="btn" type="button" data-act="upload">Upload materials</button><a class="btn primary" href="#study">Start practising</a></div></div>
+  <div id="ctxBanner"></div>
+  <div id="homeCont"></div>
   <div id="hero"></div>
   <div id="quests"></div>
-  <div id="ctxBanner"></div>
   <div class="stats stagger" id="stats"></div>
   <div class="homegrid stagger">
     <section class="card"><div class="ch"><h2>Today&rsquo;s agenda</h2><a href="#plan">Full plan &rarr;</a></div><div id="todayList"></div></section>
@@ -1309,6 +1383,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 </section>
 
 <section class="view" id="v-library" hidden>
+  <nav class="subtabs" aria-label="Study sections"><a href="#study" data-sv="study">Practice</a><a href="#toolkit" data-sv="toolkit">Toolkit</a><a href="#library" data-sv="library">Library</a></nav>
   <div class="ph"><div><h1>Library</h1><p class="mut" id="lede"></p></div></div>
   <div class="drop" id="drop">
     <div class="dico"><svg viewBox="0 0 24 24"><path d="M12 16V4m-5 5 5-5 5 5"/><path d="M4 15v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg></div>
@@ -1327,6 +1402,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 
 <section class="view" id="v-academy" hidden></section>
 <section class="view" id="v-toolkit" hidden>
+  <nav class="subtabs" aria-label="Study sections"><a href="#study" data-sv="study">Practice</a><a href="#toolkit" data-sv="toolkit">Toolkit</a><a href="#library" data-sv="library">Library</a></nav>
   <div class="ph"><div><h1>Study Toolkit</h1><p class="mut">Ready-made guides, cheat sheets, flashcard decks and tools. No AI needed, free for everyone.</p></div><div class="tkprog" id="tkStat"></div></div>
   <div class="tkbar"><div class="seg" id="tkTabs" role="group" aria-label="Toolkit sections"><button type="button" data-act="tk-tab" data-t="guides">Guides</button><button type="button" data-act="tk-tab" data-t="decks">Flashcard decks</button><button type="button" data-act="tk-tab" data-t="tools">Tools</button></div><input id="tkSearch" type="search" placeholder="Search guides, decks and tools" aria-label="Search guides, decks and tools"></div>
   <div class="filters" id="tkCats" style="margin-top:14px"></div>
@@ -1352,6 +1428,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
 </section>
 
 <section class="view" id="v-study" hidden>
+  <nav class="subtabs" aria-label="Study sections"><a href="#study" data-sv="study">Practice</a><a href="#toolkit" data-sv="toolkit">Toolkit</a><a href="#library" data-sv="library">Library</a></nav>
   <div class="ph"><div><h1>Practice</h1><p class="mut">Pick a subject or one of your files, then study with a guide, flashcards or a quiz.</p></div></div>
   <div class="studybar">
     <select id="target" aria-label="What to study"></select>
@@ -1442,6 +1519,7 @@ input:focus,textarea:focus,select:focus{border-color:var(--gold);box-shadow:0 0 
       <button class="btn acforgot" id="acForgot" type="button" data-act="ac-forgot">Forgot password?</button></form>
      <p class="mut acnote" id="acNote">We email you a welcome message when you sign up and a heads-up when someone signs in.</p></div>
     <div id="acIn" hidden><p class="acwho"><span class="notr" id="acMail"></span></p><button class="btn" type="button" data-act="ac-bell">Notifications</button> <button class="btn" type="button" data-act="ac-out">Log out</button></div>
+    <div class="acx"><p class="acxh">Shortcuts</p><div class="acxg"><button type="button" class="acxb" data-x="plans"><svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.9L12 16.9l-5.2 2.8 1-5.9-4.3-4.1 5.9-.8z"/></svg><span>Plans and Premium</span></button><button type="button" class="acxb" data-x="setup"><svg viewBox="0 0 24 24"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg><span>Change grade or degree</span></button><button type="button" class="acxb" data-x="tour"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6v.6M12 17h.01"/></svg><span>Replay the tour</span></button></div><p class="acxh acxm">Settings</p><div class="acxg acxm"><button type="button" class="acxb" data-proxy="#themeBtn"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 3v18a9 9 0 0 0 0-18z"/></svg><span>Theme</span></button><button type="button" class="acxb" data-proxy="#motBtn"><svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/></svg><span>Motivation pop-ups</span></button><button type="button" class="acxb" data-proxy="#sfxBtn"><svg viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 8.5a5 5 0 0 1 0 7"/></svg><span>Sound effects</span></button></div></div>
    </div></div>
 </div>
 <div class="modal" id="nlist" hidden role="dialog" aria-modal="true" aria-labelledby="nlH">
@@ -1942,13 +2020,13 @@ function local(){try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}}
 const pend={},busy={};
 function put(k,v){local();if(!C)return;pend[k]=v;if(!busy[k])flush(k)}
 async function flush(k){busy[k]=true;while(k in pend){const v=pend[k];delete pend[k];if(!C)break;try{v===null?await C.doc(k).delete():await C.doc(k).set(v)}catch(e){if(e&&e.code==='quota_exceeded')toast('Your storage is full. Remove some materials to save new ones.');else if(e&&(e.code==='invalid_argument'||e.code==='revoked')){C=null;toast('Saving in this browser only.')}}}busy[k]=false}
-const metaOf=()=>({exams:S.exams,hours:S.hours,note:S.note,plan:S.plan,done:S.done,level:S.level,course:S.course,subjects:S.subjects,tier:S.tier,trialEnd:S.trialEnd,trialUsed:S.trialUsed,usage:S.usage,lang:S.lang,grade:S.grade,major:S.major,year:S.year,setupDone:S.setupDone,theme:S.theme,days:S.days,focus:S.focus,read:S.read,mot:S.mot,badges:S.badges||{},quizzes:S.quizzes,lvl:S.lvl,gpa:S.gpa,gpaScale:S.gpaScale,langs:S.langs,examNote:S.examNote,corn:S.corn});
+const metaOf=()=>({exams:S.exams,hours:S.hours,note:S.note,plan:S.plan,done:S.done,level:S.level,course:S.course,subjects:S.subjects,tier:S.tier,trialEnd:S.trialEnd,trialUsed:S.trialUsed,usage:S.usage,lang:S.lang,grade:S.grade,major:S.major,year:S.year,setupDone:S.setupDone,theme:S.theme,days:S.days,focus:S.focus,read:S.read,mot:S.mot,badges:S.badges||{},quizzes:S.quizzes,lvl:S.lvl,gpa:S.gpa,gpaScale:S.gpaScale,langs:S.langs,examNote:S.examNote,corn:S.corn,tourDone:S.tourDone});
 let mt;function saveMeta(){local();clearTimeout(mt);mt=setTimeout(()=>put('meta',metaOf()),500)}
 const saveMat=m=>put('m-'+m.id,m);
 
 /* ---------- routing ---------- */
 const VIEWS=['home','library','academy','toolkit','plan','study','tutor','pricing'];window.ACA_V='bc566714';
-function route(){const h=location.hash.slice(1).split('/')[0];cur.view=VIEWS.includes(h)?h:h==='materials'?'library':'home';for(const v of VIEWS)$('#v-'+v).hidden=v!==cur.view;$$('#tabs a').forEach(a=>{const on=a.dataset.v===cur.view;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});enterView();renderView()}
+function route(){const h=location.hash.slice(1).split('/')[0];cur.view=VIEWS.includes(h)?h:h==='materials'?'library':'home';for(const v of VIEWS)$('#v-'+v).hidden=v!==cur.view;$$('#tabs a').forEach(a=>{const on=a.dataset.v===cur.view||(a.dataset.v==='study'&&(cur.view==='library'||cur.view==='toolkit'));a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});$$('.subtabs a').forEach(a=>{const on=a.dataset.sv===cur.view;a.classList.toggle('on',on);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});enterView();renderView()}
 function go(v){if(location.hash!=='#'+v)location.hash=v;else route();scrollTo(0,0)}
 addEventListener('hashchange',()=>{route();scrollTo(0,0)});
 function renderView(){renderSide();$('#subs').innerHTML=allSubjects().map(s=>`<option value="${esc(s)}">`).join('');({home:renderHome,library:renderLib,toolkit:renderToolkit,plan:renderPlanView,study:renderStudy,tutor:renderTutor,pricing:renderPricing,academy:renderAcademy})[cur.view]();restagger()}
@@ -3252,17 +3330,18 @@ const ACA=(()=>{
   const last=st.last&&T[st.last]?st.last:null,weak=Object.keys(st.weak).filter(id=>T[id]&&!st.done[id]).slice(0,6);
   const sS=stat(st.curr+'-g1');let schoolN=0,schoolL=0;gs.forEach(G=>{const s=stat(st.curr+'-g'+G.g);schoolN+=s.n;schoolL+=s.l});
   let uniN=0,uniL=0,majors=0;CAT.uni.faculties.forEach(F=>{majors+=F.majors.length});for(const mid in CAT.uni.modules){const s=stat(mid);uniN+=s.n;uniL+=s.l}
-  return shell(header(u('title'),u('sub'),'')+searchBox()+
+  const myG=(typeof S==='object'&&S.level!=='uni'&&+S.grade)||0,myS=myG?stat(st.curr+'-g'+myG):null;
+  return shell(header(u('title'),u('sub'),'')+searchBox()+(myG&&myS?`<a class="card acyou" href="${link('school',st.curr,myG)}"><span class="acyi">${myG}</span><span class="acyt"><small>${e(t3({en:'Your grade',ru:'Ваш класс',az:'Sizin sinif'}))}</small><b>${e(t3({en:'Grade '+myG,ru:myG+' класс',az:myG+'-ci sinif'}))}</b><span>${myS.l} ${e(u('lessons'))}${myS.d?` · ${myS.d} ✓`:''}</span></span><span class="acyg">${e(t3({en:'Open',ru:'Открыть',az:'Aç'}))} →</span></a>`:'')+
    `<div class="acgrid2">
     <a class="card acbig" href="${link('school',st.curr)}"><span class="aci">${ICON.school}</span><div><h2>${e(u('school'))}</h2><p>${e(u('schoolD'))}</p><p class="acmeta">${gs.length} · ${schoolN} ${e(u('topics'))} · ${schoolL} ${e(u('lessons'))}</p></div></a>
     <a class="card acbig" href="${link('uni')}"><span class="aci">${ICON.uni}</span><div><h2>${e(u('uni'))}</h2><p>${e(u('uniD'))}</p><p class="acmeta">${CAT.uni.faculties.length} · ${majors} ${e(u('majors'))} · ${uniL} ${e(u('lessons'))}</p></div></a>
    </div>`+
    (last?`<section class="card acsec"><h2>${e(u('cont'))}</h2>${topicRow(last)}</section>`:'')+
    (weak.length?`<section class="card acsec"><h2>${e(u('weak'))}</h2>${weak.map(id=>topicRow(id)).join('')}</section>`:'')+
-   `<section class="card acsec accov"><h2>${e(u('cov'))}</h2><p class="mut">${e(u('covD'))}</p><div class="accovrow"><b>${ln}</b><span>/ ${all.length} ${e(u('topics'))}</span>${bar(ln,all.length)}</div></section>`)}
+   '')}
 
  function currSwitch(cid,where){return `<div class="acseg" role="group" aria-label="${e(u('curr'))}">${Object.keys(CAT.school).map(k=>`<a href="${where(k)}" class="${k===cid?'on':''}" ${k===cid?'aria-current="true"':''}>${e(t3(CAT.curricula[k].name))}</a>`).join('')}</div>`}
- function vSchool(cid,g){cid=CAT.school[cid]?cid:'az';st.curr=cid;save();const C=CAT.school[cid];g=+g||st.g||10;if(!C.grades.find(x=>x.g===g))g=C.grades[0].g;st.g=g;save();
+ function vSchool(cid,g){cid=CAT.school[cid]?cid:'az';st.curr=cid;save();const C=CAT.school[cid];g=+g||((typeof S==='object'&&S.level!=='uni'&&S.grade)||0)||st.g||10;if(!C.grades.find(x=>x.g===g))g=C.grades[0].g;st.g=g;save();
   const G=C.grades.find(x=>x.g===g);
   const chips=`<div class="acchips" role="tablist">${C.grades.map(x=>`<a role="tab" href="${link('school',cid,x.g)}" class="${x.g===g?'on':''}" aria-selected="${x.g===g}">${x.g}</a>`).join('')}</div>`;
   const cards=G.subjects.map(S=>{const s=stat(S.id);return `<a class="card acsub" href="${link('sub',S.id)}"><span class="acsi" aria-hidden="true">${e(SUBI[S.s]||SUBI.def)}</span><div><h3>${e(t3(S.t))}</h3><p class="acmeta">${S.ch.length} ${e(u('chapters'))} · ${s.n} ${e(u('topics'))}</p>${bar(s.l,s.n)}<p class="acmeta">${s.l} ${e(u('lessons'))}${s.d?` · ${s.d} ✓`:''}</p></div></a>`}).join('');
@@ -3299,7 +3378,7 @@ const ACA=(()=>{
   else{const m=T[n.path[0].id];if(m.major)cr.push([link('maj',m.major,m.deg),t3(T[m.major].t)]);cr.push([link('mod',m.id),t3(m.t)])}
   cr.push([null,t3(n.t)]);return crumbs(cr)}
  function sib(id,d){const o=T._order,n=T[id],par=n.path[n.path.length-1].id;const same=o.filter(x=>T[x].path[T[x].path.length-1].id===par||(n.path[0].k==='grade'&&T[x].path[1]&&T[x].path[1].id===n.path[1].id));const i=same.indexOf(id);return same[i+d]}
- function vTopic(id){const n=T[id];if(!n)return vHome();st.last=id;save();
+ function vTopic(id){const n=T[id];if(!n)return vHome();st.last=id;st.lastT=n.t;save();
   if(!n.l)return shell(topicCrumbs(id)+header(t3(n.t),'')+`<div class="card acprep"><h2>${e(u('prepT'))}</h2><p>${e(u('prepD'))}</p><a class="btn" href="#library">${e(t3({en:'Open Library',ru:'Открыть библиотеку',az:'Kitabxananı aç'}))}</a></div>`+navNext(id));
   const L=LES[id];if(!L){getJ('lessons/'+id+'.json').then(j=>{LES[id]=j;if(parts()[1]===id)render()}).catch(()=>{root().querySelector('.aca').insertAdjacentHTML('beforeend',`<div class="empty">${e(u('offline'))}</div>`)});
    return shell(topicCrumbs(id)+header(t3(n.t),'')+`<div class="acload">${e(u('loading'))}</div>`)}
@@ -3317,7 +3396,7 @@ const ACA=(()=>{
    else if(C.s[k])body=C.s[k];
    if(!body)continue;toc.push([k,lab]);secs.push(`<section class="acs" id="acs-${k}"><h2>${e(t3(lab))}</h2>${body}</section>`)}
   const d=st.done[id];
-  return shell(topicCrumbs(id)+`<div class="aclesson"><article class="acart"><header class="achd"><p class="eyb">${e(t3(L.level))}</p><h1>${e(C.title||t3(n.t))}</h1><p class="acmeta">${mins} ${e(u('min'))}${L.ver?` · ${e(u('version'))}: ${e(t3(L.ver))}`:''}</p></header>${secs.join('')}
+  return shell(topicCrumbs(id)+`<div class="aclesson"><article class="acart"><header class="achd"><p class="eyb">${e([...new Set(String(t3(L.level)||'').split(' · '))].join(' · '))}</p><h1>${e(C.title||t3(n.t))}</h1><p class="acmeta">${mins} ${e(u('min'))}${L.ver?` · ${e(u('version'))}: ${e(t3(L.ver))}`:''}</p></header>${secs.join('')}
    <div class="acdone"><button class="btn ${d?'':'primary'}" type="button" data-acdone="${e(id)}" aria-pressed="${!!d}">${d?ICON.check+' '+e(u('marked')):e(u('mark'))}</button></div>${navNext(id)}</article>
    <aside class="actoc"><p>${e(u('onpage'))}</p>${toc.map(([k,lab])=>`<a href="#acs-${k}" data-acjump="${k}">${e(t3(lab))}</a>`).join('')}</aside></div>`)}
  function quiz(id,kind,qs,final){return `<form class="acquiz" data-acquiz="${e(id)}" data-kind="${kind}" data-final="${final?1:0}">${qs.map((q,i)=>`<fieldset class="acq"><legend><span>${i+1}.</span> ${q.q}</legend>${q.o.map((o,j)=>`<label><input type="radio" name="q${i}" value="${j}"><span>${o}</span></label>`).join('')}<p class="acwhy" hidden data-ok="${q.c}">${q.w||''}</p></fieldset>`).join('')}<div class="acqf"><button class="btn primary" type="submit">${e(u('check'))}</button><p class="acres" aria-live="polite"></p></div></form>`}
@@ -3382,7 +3461,7 @@ function renderAcademy(){ACA.render()}
  </section>`}
  function placeHero(){
   const home=$1('#v-home');if(!home)return;
-  const want=!signedIn()&&!heroOff()&&!home.hidden;
+  const want=!signedIn()&&!heroOff()&&!home.hidden&&!(typeof S==='object'&&S.setupDone);
   if(!want){if(hero){hero.remove();hero=null}return}
   if(hero&&hero.dataset.lang!==document.documentElement.lang){hero.remove();hero=null}
   if(!hero){hero=mk(heroHTML());hero.dataset.lang=document.documentElement.lang;hero.classList.add('notr');home.parentNode.insertBefore(hero,home)}
@@ -3428,7 +3507,7 @@ window.azReveal=()=>{const h=document.documentElement;if(h.classList.contains('a
  const H=document.documentElement,force=/[?&]intro\b/.test(location.search);
  const done=()=>{el.remove();H.classList.add('az-revealed')};
  if(!force&&/checkout=|type=recovery|access_token|error_code/.test(location.search+location.hash)){done();return}
- let seen=false;try{seen=sessionStorage.getItem('azprep-intro')==='1';sessionStorage.setItem('azprep-intro','1')}catch(e){}
+ let seen=false;try{seen=localStorage.getItem('azprep-intro')==='1'||sessionStorage.getItem('azprep-intro')==='1';localStorage.setItem('azprep-intro','1')}catch(e){}
  if(seen&&!force){done();return}
  let lg='az';try{const m=JSON.parse(localStorage.getItem('satchel-v1')||'{}');lg=(m.meta&&m.meta.lang)||m.lang||'az'}catch(e){}
  const SKIP={az:'Keç',ru:'Пропустить',en:'Skip'}[lg]||'Keç';
@@ -3443,7 +3522,7 @@ window.azReveal=()=>{const h=document.documentElement;if(h.classList.contains('a
  el.classList.add('i3','i3-load');
  add('i3-title','AZ PREP');const sk=add('i3-skip',SKIP+' <span aria-hidden="true">→</span>','button');sk.type='button';sk.setAttribute('aria-label',SKIP);
  let started=false,cancel=false;
- sk.addEventListener('click',()=>{if(!started){cancel=true;azReveal();done()}});
+ sk.addEventListener('click',e=>{e.stopPropagation();cancel=true;azReveal();done()});
  const to=setTimeout(()=>{if(!started){cancel=true;fallback()}},5000);
  setTimeout(()=>{if(document.body.contains(el)){azReveal();done()}},32000);
  import('./intro3d.js?v=f83dde79ec').then(m=>{if(cancel)return;clearTimeout(to);started=true;el.classList.remove('i3-load');
@@ -3490,10 +3569,116 @@ const use=n=>window.claude&&claude.use?claude.use(n).catch(()=>null):Promise.res
   try{const snap=await col.get();clearTimeout(tm);C=col;
     if(!snap.empty){const mats=[],decks={};let meta=null;for(const d of snap.docs){const v=JSON.parse(JSON.stringify(d.data()));if(d.id==='meta')meta=v;else if(d.id.startsWith('m-'))mats.push(v);else if(d.id.startsWith('d-')&&v.key)decks[v.key]=v}
       mats.sort((a,b)=>(a.added||0)-(b.added||0));S.mats=mats;S.decks=decks;
-      if(meta)Object.assign(S,{exams:meta.exams||[],hours:meta.hours||2,note:meta.note||'',plan:meta.plan||null,done:meta.done||{},level:meta.level==='uni'?'uni':'school',course:meta.course||'',subjects:Array.isArray(meta.subjects)?meta.subjects:[],tier:['plus','premium'].includes(meta.tier)?meta.tier:'free',trialEnd:meta.trialEnd||'',trialUsed:!!meta.trialUsed,usage:meta.usage||null,lang:['en','ru','az'].includes(meta.lang)?meta.lang:S.lang,grade:+meta.grade||0,major:meta.major||'',year:+meta.year||1,setupDone:!!meta.setupDone,theme:meta.theme||'auto',days:Array.isArray(meta.days)?meta.days:[],focus:meta.focus&&typeof meta.focus==='object'?meta.focus:{},read:meta.read&&typeof meta.read==='object'?meta.read:{},mot:meta.mot!==false,badges:meta.badges&&typeof meta.badges==='object'?meta.badges:null,quizzes:+meta.quizzes||0,lvl:+meta.lvl||0,gpa:Array.isArray(meta.gpa)?meta.gpa:[],gpaScale:meta.gpaScale==='4'?'4':'100',langs:Array.isArray(meta.langs)?meta.langs:[],examNote:meta.examNote||'',corn:meta.corn&&typeof meta.corn==='object'?meta.corn:{t:'',c:'',n:'',s:''}});if(S.setupDone&&!$('#setup').hidden)$('#setup').hidden=true;
+      if(meta)Object.assign(S,{exams:meta.exams||[],hours:meta.hours||2,note:meta.note||'',plan:meta.plan||null,done:meta.done||{},level:meta.level==='uni'?'uni':'school',course:meta.course||'',subjects:Array.isArray(meta.subjects)?meta.subjects:[],tier:['plus','premium'].includes(meta.tier)?meta.tier:'free',trialEnd:meta.trialEnd||'',trialUsed:!!meta.trialUsed,usage:meta.usage||null,lang:['en','ru','az'].includes(meta.lang)?meta.lang:S.lang,grade:+meta.grade||0,major:meta.major||'',year:+meta.year||1,setupDone:!!meta.setupDone,theme:meta.theme||'auto',days:Array.isArray(meta.days)?meta.days:[],focus:meta.focus&&typeof meta.focus==='object'?meta.focus:{},read:meta.read&&typeof meta.read==='object'?meta.read:{},mot:meta.mot!==false,badges:meta.badges&&typeof meta.badges==='object'?meta.badges:null,quizzes:+meta.quizzes||0,lvl:+meta.lvl||0,gpa:Array.isArray(meta.gpa)?meta.gpa:[],gpaScale:meta.gpaScale==='4'?'4':'100',langs:Array.isArray(meta.langs)?meta.langs:[],examNote:meta.examNote||'',tourDone:!!meta.tourDone,corn:meta.corn&&typeof meta.corn==='object'?meta.corn:{t:'',c:'',n:'',s:''}});if(S.setupDone&&!$('#setup').hidden)$('#setup').hidden=true;
       migrate();local();applyLang();applyTheme();route()}
     else{S.mats.forEach(saveMat);for(const k in S.decks)put('d-'+slug(k),{...S.decks[k],key:k});put('meta',metaOf())}
   }catch(e){clearTimeout(tm);toast('Couldn’t reach your saved work, so changes stay in this browser for now.')}
+})();
+
+/* ---------- UX layer: 5-tab nav labels, home continue card, account shortcuts, guided tour ---------- */
+(()=>{
+ Object.assign(L.ru,{"Study sections":"Разделы учёбы","Shortcuts":"Быстрые действия","Plans and Premium":"Тарифы и Premium","Change grade or degree":"Сменить класс или специальность","Replay the tour":"Пройти тур заново","Settings":"Настройки","Theme":"Тема",
+  "Continue where you left off":"Продолжите с того места, где остановились","Continue lesson":"Продолжить урок","Start with your grade":"Начните со своего класса","Open lessons":"Открыть уроки","Every subject for {x}, with quizzes and a final check.":"Все предметы для: {x} — с тестами и итоговой проверкой.",
+  "New: a one-minute tour of AzPrep":"Новое: минутный тур по AzPrep","Start tour":"Начать тур",
+  "Skip":"Пропустить","Back":"Назад","Next":"Далее","Finish":"Готово","Open my lessons":"Открыть мои уроки","Step {a} of {b}":"Шаг {a} из {b}","Guided tour":"Обучающий тур",
+  "Welcome to AzPrep!":"Добро пожаловать в AzPrep!","Here is a one-minute tour of the app. You can skip it and replay it any time from your account.":"Это минутный тур по приложению. Его можно пропустить и пройти заново в любой момент через аккаунт.",
+  "Full lessons for every grade and subject in Azerbaijani, Russian and English, each with quizzes and a final check.":"Полные уроки по каждому классу и предмету на азербайджанском, русском и английском — с тестами и итоговой проверкой.",
+  "Practise with quizzes and flashcards, open ready-made guides in the Toolkit, or upload your own notes to the Library.":"Практикуйтесь с тестами и карточками, открывайте готовые материалы в Учебном наборе или загружайте свои конспекты в Библиотеку.",
+  "Add your exam dates and AzPrep spreads the work over the days you have left.":"Добавьте даты экзаменов, и AzPrep распределит работу по оставшимся дням.",
+  "Stuck on something? Ask the tutor to explain it, or paste an answer to get it marked.":"Что-то непонятно? Попросите репетитора объяснить или вставьте ответ, чтобы его проверили.",
+  "Find any subject, lesson or action in a second. On a computer, press Ctrl K.":"Найдите любой предмет, урок или действие за секунду. На компьютере нажмите Ctrl K.",
+  "Focus timer":"Таймер фокуса","Study in 25-minute blocks. Focused minutes count towards your streak and level.":"Занимайтесь блоками по 25 минут. Минуты фокуса идут в вашу серию и уровень.",
+  "Switch between Azerbaijani, Russian and English at any time. Lessons switch too.":"Переключайтесь между азербайджанским, русским и английским в любой момент — уроки тоже переключатся.",
+  "Your account":"Ваш аккаунт","Log in to keep your progress on every device. Plans, settings and this tour are here too.":"Войдите, чтобы прогресс сохранялся на всех устройствах. Здесь же тарифы, настройки и этот тур.",
+  "You’re all set!":"Всё готово!","Start with a lesson from your grade. Good luck with your studies!":"Начните с урока своего класса. Удачи в учёбе!"});
+ Object.assign(L.az,{"Study sections":"Məşğələ bölmələri","Shortcuts":"Qısayollar","Plans and Premium":"Tariflər və Premium","Change grade or degree":"Sinfi və ya ixtisası dəyiş","Replay the tour":"Turu yenidən keç","Settings":"Parametrlər","Theme":"Görünüş",
+  "Continue where you left off":"Qaldığınız yerdən davam edin","Continue lesson":"Dərsə davam et","Start with your grade":"Öz sinfinizdən başlayın","Open lessons":"Dərsləri aç","Every subject for {x}, with quizzes and a final check.":"{x} üçün bütün fənlər — testlər və yekun yoxlama ilə.",
+  "New: a one-minute tour of AzPrep":"Yenilik: AzPrep-də bir dəqiqəlik tur","Start tour":"Turu başlat",
+  "Skip":"Keç","Back":"Geri","Next":"Növbəti","Finish":"Bitir","Open my lessons":"Dərslərimi aç","Step {a} of {b}":"{a}/{b} addım","Guided tour":"Bələdçi tur",
+  "Welcome to AzPrep!":"AzPrep-ə xoş gəlmisiniz!","Here is a one-minute tour of the app. You can skip it and replay it any time from your account.":"Bu, tətbiq üzrə bir dəqiqəlik turdur. Onu keçə və istənilən vaxt hesabınızdan yenidən baxa bilərsiniz.",
+  "Full lessons for every grade and subject in Azerbaijani, Russian and English, each with quizzes and a final check.":"Hər sinif və fənn üzrə Azərbaycan, rus və ingilis dillərində tam dərslər — testlər və yekun yoxlama ilə.",
+  "Practise with quizzes and flashcards, open ready-made guides in the Toolkit, or upload your own notes to the Library.":"Testlər və kartlarla məşq edin, Təhsil dəstində hazır bələdçiləri açın və ya öz qeydlərinizi Kitabxanaya yükləyin.",
+  "Add your exam dates and AzPrep spreads the work over the days you have left.":"İmtahan tarixlərinizi əlavə edin, AzPrep işi qalan günlərə bölüşdürəcək.",
+  "Stuck on something? Ask the tutor to explain it, or paste an answer to get it marked.":"Nəyisə başa düşmədiniz? Müəllimdən izah etməsini xahiş edin və ya cavabınızı yapışdırıb yoxlatdırın.",
+  "Find any subject, lesson or action in a second. On a computer, press Ctrl K.":"İstənilən fənni, dərsi və ya əməliyyatı bir saniyədə tapın. Kompüterdə Ctrl K düymələrini basın.",
+  "Focus timer":"Fokus taymeri","Study in 25-minute blocks. Focused minutes count towards your streak and level.":"25 dəqiqəlik bloklarla oxuyun. Fokus dəqiqələri seriyanıza və səviyyənizə əlavə olunur.",
+  "Switch between Azerbaijani, Russian and English at any time. Lessons switch too.":"Azərbaycan, rus və ingilis dilləri arasında istənilən vaxt keçin — dərslər də dəyişəcək.",
+  "Your account":"Hesabınız","Log in to keep your progress on every device. Plans, settings and this tour are here too.":"Bütün cihazlarda irəliləyişinizi saxlamaq üçün daxil olun. Tariflər, parametrlər və bu tur da buradadır.",
+  "You’re all set!":"Hər şey hazırdır!","Start with a lesson from your grade. Good luck with your studies!":"Sinfinizin dərsi ilə başlayın. Təhsildə uğurlar!"});
+
+ /* labels that clash with existing dictionary keys */
+ const l3=()=>{const k={en:0,ru:1,az:2}[LANG]||0;document.querySelectorAll('[data-l3]').forEach(n=>{n.textContent=n.dataset.l3.split('|')[k]})};
+ const _al=applyLang;applyLang=function(){_al.apply(this,arguments);l3();markSetup()};
+
+ /* body flag: hide the setup card in the phone header once studies are set up */
+ function markSetup(){document.body.classList.toggle('su-ok',!!S.setupDone)}
+ const _rs=renderSide;renderSide=function(){_rs.apply(this,arguments);markSetup()};
+
+ /* home: continue the last Academy lesson, or start with your grade */
+ const aca=()=>{try{return JSON.parse(localStorage.getItem('azprep-academy')||'{}')}catch(e){return{}}};
+ function homeCont(){const el=$('#homeCont');if(!el)return;const a=aca(),t=a.lastT&&(a.lastT[LANG]||a.lastT.en);
+  const school=!UNI()&&+S.grade;let h='';
+  if(a.last&&t)h=`<a class="card hcont" href="#academy/t/${encodeURIComponent(a.last)}"><span class="hci"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 19V5"/><path d="M10 8l4 3-4 3z"/></svg></span><span class="hct"><small>${esc(tr('Continue where you left off'))}</small><b class="notr">${esc(t)}</b></span><span class="btn primary sm">${esc(tr('Continue lesson'))}</span></a>`;
+  else if(school)h=`<a class="card hcont" href="#academy/school/${encodeURIComponent(a.curr||'az')}/${school}"><span class="hci"><svg viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2.4 9 2.4 12 0v-5"/></svg></span><span class="hct"><small>${esc(tr('Start with your grade'))}</small><b class="notr">${esc(tr('Every subject for {x}, with quizzes and a final check.',{x:ctxLabel()}))}</b></span><span class="btn primary sm">${esc(tr('Open lessons'))}</span></a>`;
+  el.innerHTML=h}
+ const _rh=renderHome;renderHome=function(){_rh.apply(this,arguments);homeCont()};
+
+ /* account shortcuts */
+ document.addEventListener('click',e=>{const p=e.target.closest('[data-proxy]');if(p){const t=document.querySelector(p.dataset.proxy);t&&t.click();return}
+  const b=e.target.closest('[data-x]');if(!b)return;const x=b.dataset.x;const c=document.querySelector('#acct [data-act="ac-close"]');c&&c.click();
+  if(x==='plans')go('pricing');else if(x==='setup')openSetup();else if(x==='tour')setTimeout(()=>tour(true),120)});
+
+ /* ---------- guided tour ---------- */
+ const STEPS=[
+  {t:'Welcome to AzPrep!',d:'Here is a one-minute tour of the app. You can skip it and replay it any time from your account.'},
+  {sel:'#tabs a[data-v=academy]',t:'Academy',d:'Full lessons for every grade and subject in Azerbaijani, Russian and English, each with quizzes and a final check.'},
+  {sel:'#tabs a[data-v=study]',tl:'data-l3',d:'Practise with quizzes and flashcards, open ready-made guides in the Toolkit, or upload your own notes to the Library.'},
+  {sel:'#tabs a[data-v=plan]',t:'Study plan',d:'Add your exam dates and AzPrep spreads the work over the days you have left.'},
+  {sel:'#tabs a[data-v=tutor]',t:'AI tutor',d:'Stuck on something? Ask the tutor to explain it, or paste an answer to get it marked.'},
+  {sel:'#cmdBtn',t:'Search',d:'Find any subject, lesson or action in a second. On a computer, press Ctrl K.'},
+  {sel:'#tBtn',t:'Focus timer',d:'Study in 25-minute blocks. Focused minutes count towards your streak and level.'},
+  {sel:'#lang',t:'Language',d:'Switch between Azerbaijani, Russian and English at any time. Lessons switch too.'},
+  {sel:'#acBtn',t:'Your account',d:'Log in to keep your progress on every device. Plans, settings and this tour are here too.'},
+  {t:'You’re all set!',d:'Start with a lesson from your grade. Good luck with your studies!',end:1}];
+ const shown=el=>{if(!el)return false;const r=el.getBoundingClientRect();return r.width>2&&r.height>2&&getComputedStyle(el).visibility!=='hidden'};
+ let T=null;
+ function tour(force){if(T)return;if(!force&&(S.tourDone||localStorage.getItem('azprep-tour')==='1'))return;
+  document.querySelectorAll('.modal:not([hidden])').forEach(m=>{if(m.id!=='acct')m.hidden=true});try{motHide()}catch(e){}
+  const steps=STEPS.filter(x=>!x.sel||shown(document.querySelector(x.sel)));
+  const root=document.createElement('div');root.className='tour notr';root.innerHTML='<div class="tour-hole"></div><div class="tour-card" role="dialog" aria-modal="true" aria-labelledby="tourT" aria-describedby="tourD" tabindex="-1"></div>';
+  document.body.appendChild(root);const hole=root.firstChild,card=root.lastChild;const prevFocus=document.activeElement;
+  T={i:0,steps,root};
+  const place=()=>{const st=steps[T.i],el=st.sel&&document.querySelector(st.sel),vw=innerWidth,vh=innerHeight;
+   const cw=Math.min(360,vw-24);card.style.width=cw+'px';const ch=card.offsetHeight;
+   if(!el){hole.style.cssText=`left:${vw/2}px;top:${vh/2}px;width:0;height:0`;card.style.left=(vw-cw)/2+'px';card.style.top=Math.max(12,(vh-ch)/2)+'px';root.classList.add('tour-c');return}
+   root.classList.remove('tour-c');const r=el.getBoundingClientRect(),p=6;
+   hole.style.cssText=`left:${r.left-p}px;top:${r.top-p}px;width:${r.width+p*2}px;height:${r.height+p*2}px`;
+   const cl=(v,a,b)=>Math.min(b,Math.max(a,v));let left,top;
+   if(vw>900&&r.right<vw*.35){left=r.right+p+18;top=cl(r.top+r.height/2-ch/2,12,vh-ch-12)}
+   else{left=cl(r.left+r.width/2-cw/2,12,vw-cw-12);top=r.bottom+p+12;if(top+ch>vh-12)top=r.top-p-12-ch;if(top<12)top=12}
+   card.style.left=left+'px';card.style.top=top+'px'};
+  const paint=()=>{const st=steps[T.i],n=steps.length,last=T.i===n-1;
+   const title=st.tl?(document.querySelector(st.sel+' [data-l3]')||{}).textContent||'':tr(st.t);
+   card.innerHTML=`<p class="tour-k">${esc(tr('Guided tour'))} · ${esc(tr('Step {a} of {b}',{a:T.i+1,b:n}))}</p><h3 id="tourT">${esc(title)}</h3><p id="tourD">${esc(tr(st.d))}</p>
+    <div class="tour-dots" aria-hidden="true">${steps.map((_,k)=>`<i class="${k===T.i?'on':''}"></i>`).join('')}</div>
+    <div class="tour-a">${last?'':`<button type="button" class="tour-skip" data-t="skip">${esc(tr('Skip'))}</button>`}<span></span>${T.i?`<button type="button" class="btn sm" data-t="back">${esc(tr('Back'))}</button>`:''}${last?`<button type="button" class="btn sm" data-t="skip">${esc(tr('Finish'))}</button><button type="button" class="btn primary sm" data-t="go">${esc(tr('Open my lessons'))}</button>`:`<button type="button" class="btn primary sm" data-t="next">${esc(tr('Next'))}</button>`}</div>`;
+   const el=st.sel&&document.querySelector(st.sel);if(el)el.scrollIntoView({block:'nearest',inline:'nearest'});
+   place();requestAnimationFrame(place);const f=card.querySelector('[data-t=next],[data-t=go]');f&&f.focus({preventScroll:true})};
+  const end=go2=>{S.tourDone=true;try{localStorage.setItem('azprep-tour','1')}catch(e){}saveMeta();root.classList.add('tour-out');removeEventListener('resize',place);removeEventListener('scroll',place,true);document.removeEventListener('keydown',key,true);
+   setTimeout(()=>{root.remove();T=null},220);if(go2){const g=!UNI()&&+S.grade,c=aca().curr||'az';location.hash=g?'academy/school/'+c+'/'+g:'academy'}else if(prevFocus&&prevFocus.focus)prevFocus.focus({preventScroll:true})};
+  const key=e=>{if(!T)return;if(e.key==='Escape'){e.preventDefault();e.stopPropagation();end()}else if(e.key==='ArrowRight'&&T.i<steps.length-1){T.i++;paint()}else if(e.key==='ArrowLeft'&&T.i>0){T.i--;paint()}
+   else if(e.key==='Tab'){const f=[...card.querySelectorAll('button')];if(!f.length)return;const a=f.indexOf(document.activeElement);e.preventDefault();f[(a+(e.shiftKey?-1:1)+f.length)%f.length].focus()}};
+  card.addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;const a=b.dataset.t;if(a==='next'){T.i++;paint()}else if(a==='back'){T.i--;paint()}else if(a==='skip')end();else if(a==='go')end(true)});
+  addEventListener('resize',place);addEventListener('scroll',place,true);document.addEventListener('keydown',key,true);
+  scrollTo(0,0);paint()}
+ window.azTour=tour;
+
+ /* first setup → tour instead of the welcome pop-up; existing users get a one-time offer */
+ const _fs=finishSetup;finishSetup=function(){const first=!S.setupDone;_fs.apply(this,arguments);if(first&&S.setupDone)setTimeout(()=>tour(),900)};
+ const _ms=motShow;motShow=function(){if(T||(!S.tourDone&&S.setupDone&&localStorage.getItem('azprep-tour')!=='1'&&arguments[0]==='welcome'))return;return _ms.apply(this,arguments)};
+ setTimeout(()=>{try{if(!T&&S.setupDone&&!S.tourDone&&localStorage.getItem('azprep-tour')!=='1'&&localStorage.getItem('azprep-tour-offer')!=='1'&&!document.querySelector('.modal:not([hidden])')){localStorage.setItem('azprep-tour-offer','1');toast(tr('New: a one-minute tour of AzPrep'),tr('Start tour'),()=>tour(true))}}catch(e){}},4500);
+
+ applyLang();if(cur.view==='home')homeCont();
 })();
 }
 </script>
