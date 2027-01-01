@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1030,
+ "lessons": 1031,
  "lessons_by_lang": {
-  "en": 1030,
-  "ru": 1030,
-  "az": 1030
+  "en": 1031,
+  "ru": 1031,
+  "az": 1031
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1020,6 +1020,7 @@
   "az9-tech-electronics-basics",
   "az9-tech-product-design-process",
   "m-bmath-derivatives-and-marginal-analysis",
+  "m-bmath-financial-mathematics-interest-and-annuities",
   "m-bmath-functions-and-graphs-in-economics",
   "m-bmath-matrices-in-economics",
   "m-bmath-optimisation",
