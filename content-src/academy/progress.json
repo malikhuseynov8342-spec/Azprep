@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1029,
+ "lessons": 1030,
  "lessons_by_lang": {
-  "en": 1029,
-  "ru": 1029,
-  "az": 1029
+  "en": 1030,
+  "ru": 1030,
+  "az": 1030
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1021,6 +1021,7 @@
   "az9-tech-product-design-process",
   "m-bmath-derivatives-and-marginal-analysis",
   "m-bmath-functions-and-graphs-in-economics",
+  "m-bmath-matrices-in-economics",
   "m-bmath-optimisation",
   "m-introir-realism",
   "m-macro-aggregate-demand-and-supply",
