@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1039,
+ "lessons": 1040,
  "lessons_by_lang": {
-  "en": 1039,
-  "ru": 1039,
-  "az": 1039
+  "en": 1040,
+  "ru": 1040,
+  "az": 1040
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1021,6 +1021,7 @@
   "az9-tech-product-design-process",
   "m-acwrite-note-taking-and-summarising",
   "m-acwrite-reading-academic-texts",
+  "m-acwrite-referencing-and-avoiding-plagiarism",
   "m-acwrite-structuring-an-academic-essay",
   "m-bmath-derivatives-and-marginal-analysis",
   "m-bmath-financial-mathematics-interest-and-annuities",
