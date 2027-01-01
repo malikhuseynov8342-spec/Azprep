@@ -3,11 +3,11 @@
  "uni_modules": 93,
  "uni_topics": 456,
  "majors": 99,
- "lessons": 1035,
+ "lessons": 1036,
  "lessons_by_lang": {
-  "en": 1035,
-  "ru": 1035,
-  "az": 1035
+  "en": 1036,
+  "ru": 1036,
+  "az": 1036
  },
  "lesson_ids": [
   "az1-art-drawing-from-nature",
@@ -1041,6 +1041,7 @@
   "m-micro-perfect-competition",
   "m-micro-scarcity-choice-and-opportunity-cost",
   "m-micro-supply-and-demand",
+  "m-stats1-correlation-and-regression",
   "m-stats1-descriptive-statistics",
   "m-stats1-hypothesis-testing",
   "m-stats1-probability-distributions",
